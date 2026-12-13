@@ -1,0 +1,3044 @@
+{
+  "exposure": {
+    "n_tiles": 246,
+    "n_countries": 214,
+    "n_ar6_regions": 44,
+    "network_km": 17530855.09,
+    "x1_reconciliation": {
+      "rf_mean_exposed_km": {
+        "ours": 2576783.072,
+        "x1_ref": 2576783.072,
+        "pct_diff": 0.0
+      },
+      "rf_mean_material_km": {
+        "ours": 2576783.072,
+        "x1_ref": 2576783.072,
+        "pct_diff": 0.0
+      },
+      "rf_median_exposed_km": {
+        "ours": 2138670.998,
+        "x1_ref": 2138670.998,
+        "pct_diff": 0.0
+      },
+      "eq_covered_km": {
+        "ours": 5590642.936,
+        "x1_ref": 5590642.936,
+        "pct_diff": 0.0
+      },
+      "eq_material_km": {
+        "ours": 1195683.083,
+        "x1_ref": 1195683.083,
+        "pct_diff": 0.0
+      },
+      "th_exposed_km": {
+        "ours": 5631211.113,
+        "x1_ref": 5631211.113,
+        "pct_diff": 0.0
+      },
+      "th_material_km": {
+        "ours": 2523417.199,
+        "x1_ref": 2523417.199,
+        "pct_diff": 0.0
+      },
+      "max_pct_diff": 0.0,
+      "total_network_km": 17530855.091
+    },
+    "global_landslide": {
+      "rf_mean_covered_km": 17530499.06,
+      "rf_mean_exposed_km": 2576783.07,
+      "rf_mean_exposed_pct": 14.6986,
+      "rf_mean_val_km": 55907.725,
+      "rf_mean_avg_freq_per_km2_yr": 0.003189,
+      "rf_med_exposed_km": 2138671.0,
+      "rf_med_exposed_pct": 12.1995,
+      "rf_med_val_km": 31621.258,
+      "rf_mean_to_median_ratio": 1.768,
+      "eq_covered_km": 5590642.94,
+      "eq_covered_pct": 31.8903,
+      "eq_exposed_km": 5590642.94,
+      "eq_material_km": 1195683.08,
+      "eq_material_pct_of_network": 6.8204,
+      "eq_material_pct_of_covered": 21.3872,
+      "eq_high_km": 182342.71,
+      "eq_val_km": 14839.915,
+      "eq_avg_freq_network": 0.000847,
+      "eq_avg_freq_covered": 0.002654,
+      "combined_val_km": 70747.64,
+      "rf_share_of_combined_rate_pct": 79.0242,
+      "eq_share_of_combined_rate_pct": 20.9758,
+      "th_covered_km": 17456044.71,
+      "th_any_km": 5631211.11,
+      "th_any_pct": 32.1217,
+      "th_material_km": 2523417.2,
+      "th_material_pct": 14.3941,
+      "th_high_km": 1239812.56,
+      "th_high_pct": 7.0722
+    },
+    "co_exposure_500m": {
+      "material": {
+        "landslide_km": 2523417.2,
+        "landslide_share_pct": 14.3941,
+        "ls_any_nonflood_km": 2497719.6,
+        "ls_any_nonflood_share_of_ls_pct": 98.9816,
+        "ls_wf_drought_km": 1861646.97,
+        "ls_all3_nonflood_km": 702592.23,
+        "pairs": {
+          "wildfire": {
+            "hazard_km": 15653642.25,
+            "co_exposed_km": 2269895.89,
+            "share_of_landslide_pct": 89.9533,
+            "share_of_network_pct": 12.948,
+            "dependence_ratio": 1.0074
+          },
+          "extreme_heat": {
+            "hazard_km": 10933285.94,
+            "co_exposed_km": 969370.38,
+            "share_of_landslide_pct": 38.415,
+            "share_of_network_pct": 5.5295,
+            "dependence_ratio": 0.616
+          },
+          "drought": {
+            "hazard_km": 13395551.53,
+            "co_exposed_km": 2069557.27,
+            "share_of_landslide_pct": 82.0141,
+            "share_of_network_pct": 11.8052,
+            "dependence_ratio": 1.0733
+          },
+          "fluvial_flood": {
+            "hazard_km": 1313918.0,
+            "co_exposed_km": 58598.57,
+            "share_of_landslide_pct": 2.3222,
+            "share_of_network_pct": 0.3343,
+            "dependence_ratio": 0.3098
+          },
+          "coastal_flood": {
+            "hazard_km": 110504.85,
+            "co_exposed_km": 1899.66,
+            "share_of_landslide_pct": 0.0753,
+            "share_of_network_pct": 0.0108,
+            "dependence_ratio": 0.1194
+          },
+          "glofris_flood": {
+            "hazard_km": 625153.26,
+            "co_exposed_km": 77987.9,
+            "share_of_landslide_pct": 3.0906,
+            "share_of_network_pct": 0.4449,
+            "dependence_ratio": 0.8667
+          }
+        }
+      },
+      "high": {
+        "landslide_km": 1239812.56,
+        "landslide_share_pct": 7.0722,
+        "ls_any_nonflood_km": 1053758.7,
+        "ls_any_nonflood_share_of_ls_pct": 84.9934,
+        "ls_wf_drought_km": 437774.79,
+        "ls_all3_nonflood_km": 14983.78,
+        "pairs": {
+          "wildfire": {
+            "hazard_km": 12727501.92,
+            "co_exposed_km": 837080.99,
+            "share_of_landslide_pct": 67.5167,
+            "share_of_network_pct": 4.7749,
+            "dependence_ratio": 0.93
+          },
+          "extreme_heat": {
+            "hazard_km": 3082365.31,
+            "co_exposed_km": 39336.6,
+            "share_of_landslide_pct": 3.1728,
+            "share_of_network_pct": 0.2244,
+            "dependence_ratio": 0.1805
+          },
+          "drought": {
+            "hazard_km": 7487856.83,
+            "co_exposed_km": 647355.72,
+            "share_of_landslide_pct": 52.214,
+            "share_of_network_pct": 3.6927,
+            "dependence_ratio": 1.2225
+          },
+          "fluvial_flood": {
+            "hazard_km": 1045568.1,
+            "co_exposed_km": 25752.59,
+            "share_of_landslide_pct": 2.0771,
+            "share_of_network_pct": 0.1469,
+            "dependence_ratio": 0.3483
+          },
+          "coastal_flood": {
+            "hazard_km": 88983.14,
+            "co_exposed_km": 534.79,
+            "share_of_landslide_pct": 0.0431,
+            "share_of_network_pct": 0.0031,
+            "dependence_ratio": 0.085
+          },
+          "glofris_flood": {
+            "hazard_km": 347913.69,
+            "co_exposed_km": 22856.26,
+            "share_of_landslide_pct": 1.8435,
+            "share_of_network_pct": 0.1304,
+            "dependence_ratio": 0.9289
+          }
+        }
+      }
+    },
+    "country_trigger_regimes": {
+      "Rainfall-dominated": 143,
+      "Minimal": 40,
+      "Dual-trigger": 25,
+      "Earthquake-dominated": 6
+    },
+    "tile_trigger_regimes": {
+      "Rainfall-dominated": 136,
+      "Minimal": 64,
+      "Dual-trigger": 41,
+      "Earthquake-dominated": 5
+    },
+    "top15_countries_by_combined_val_km": [
+      {
+        "iso3": "IND",
+        "income_group": "Lower middle income",
+        "network_km": 1272618.1589,
+        "rf_mean_val_km": 10297.9988,
+        "eq_val_km": 593.0235,
+        "combined_val_km": 10891.0224,
+        "rf_share_of_rate": 0.9455,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "CHN",
+        "income_group": "Upper middle income",
+        "network_km": 2956175.9595,
+        "rf_mean_val_km": 7722.2433,
+        "eq_val_km": 3090.384,
+        "combined_val_km": 10812.6273,
+        "rf_share_of_rate": 0.7142,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "TUR",
+        "income_group": "Upper middle income",
+        "network_km": 360451.8019,
+        "rf_mean_val_km": 1584.3329,
+        "eq_val_km": 2943.2974,
+        "combined_val_km": 4527.6303,
+        "rf_share_of_rate": 0.3499,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "PHL",
+        "income_group": "Upper middle income",
+        "network_km": 99011.7834,
+        "rf_mean_val_km": 4384.4956,
+        "eq_val_km": 111.1548,
+        "combined_val_km": 4495.6505,
+        "rf_share_of_rate": 0.9753,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "JPN",
+        "income_group": "High income",
+        "network_km": 364463.4987,
+        "rf_mean_val_km": 2955.6279,
+        "eq_val_km": 1066.5022,
+        "combined_val_km": 4022.13,
+        "rf_share_of_rate": 0.7348,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "MEX",
+        "income_group": "Upper middle income",
+        "network_km": 329182.773,
+        "rf_mean_val_km": 1774.5951,
+        "eq_val_km": 1344.6081,
+        "combined_val_km": 3119.2032,
+        "rf_share_of_rate": 0.5689,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "TWN",
+        "income_group": "High income",
+        "network_km": 33986.376,
+        "rf_mean_val_km": 1765.3495,
+        "eq_val_km": 689.1111,
+        "combined_val_km": 2454.4606,
+        "rf_share_of_rate": 0.7192,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "VNM",
+        "income_group": "Upper middle income",
+        "network_km": 136240.1383,
+        "rf_mean_val_km": 2343.4456,
+        "eq_val_km": 3.6829,
+        "combined_val_km": 2347.1285,
+        "rf_share_of_rate": 0.9984,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "BRA",
+        "income_group": "Upper middle income",
+        "network_km": 731552.958,
+        "rf_mean_val_km": 2248.5248,
+        "eq_val_km": 0.2041,
+        "combined_val_km": 2248.7289,
+        "rf_share_of_rate": 0.9999,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "USA",
+        "income_group": "High income",
+        "network_km": 2410133.6332,
+        "rf_mean_val_km": 1272.3341,
+        "eq_val_km": 877.6395,
+        "combined_val_km": 2149.9736,
+        "rf_share_of_rate": 0.5918,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "IDN",
+        "income_group": "Upper middle income",
+        "network_km": 235017.008,
+        "rf_mean_val_km": 1712.3799,
+        "eq_val_km": 47.2615,
+        "combined_val_km": 1759.6414,
+        "rf_share_of_rate": 0.9731,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "PER",
+        "income_group": "Upper middle income",
+        "network_km": 144661.9398,
+        "rf_mean_val_km": 947.6994,
+        "eq_val_km": 689.1769,
+        "combined_val_km": 1636.8763,
+        "rf_share_of_rate": 0.579,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "ITA",
+        "income_group": "High income",
+        "network_km": 233187.0614,
+        "rf_mean_val_km": 1155.4382,
+        "eq_val_km": 31.3022,
+        "combined_val_km": 1186.7404,
+        "rf_share_of_rate": 0.9736,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MYS",
+        "income_group": "Upper middle income",
+        "network_km": 61888.2271,
+        "rf_mean_val_km": 1149.7671,
+        "eq_val_km": 0.7403,
+        "combined_val_km": 1150.5074,
+        "rf_share_of_rate": 0.9994,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MMR",
+        "income_group": "Lower middle income",
+        "network_km": 75841.4742,
+        "rf_mean_val_km": 961.7292,
+        "eq_val_km": 107.2349,
+        "combined_val_km": 1068.9642,
+        "rf_share_of_rate": 0.8997,
+        "trigger_regime": "Rainfall-dominated"
+      }
+    ],
+    "top15_countries_by_intensity_min1000km": [
+      {
+        "iso3": "TWN",
+        "income_group": "High income",
+        "network_km": 33986.375967,
+        "combined_freq": 0.072219,
+        "mean_rf_freq": 0.051943,
+        "mean_eq_freq": 0.020276,
+        "rf_share_of_rate": 0.719241,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "PHL",
+        "income_group": "Upper middle income",
+        "network_km": 99011.783418,
+        "combined_freq": 0.045405,
+        "mean_rf_freq": 0.044283,
+        "mean_eq_freq": 0.001123,
+        "rf_share_of_rate": 0.975275,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "CRI",
+        "income_group": "High income",
+        "network_km": 9010.790858,
+        "combined_freq": 0.031493,
+        "mean_rf_freq": 0.009511,
+        "mean_eq_freq": 0.021983,
+        "rf_share_of_rate": 0.301991,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "NPL",
+        "income_group": "Lower middle income",
+        "network_km": 27627.797536,
+        "combined_freq": 0.028702,
+        "mean_rf_freq": 0.014147,
+        "mean_eq_freq": 0.014555,
+        "rf_share_of_rate": 0.492887,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "KGZ",
+        "income_group": "Lower middle income",
+        "network_km": 14973.129886,
+        "combined_freq": 0.024193,
+        "mean_rf_freq": 0.003329,
+        "mean_eq_freq": 0.020865,
+        "rf_share_of_rate": 0.137582,
+        "trigger_regime": "Earthquake-dominated"
+      },
+      {
+        "iso3": "BTN",
+        "income_group": "Lower middle income",
+        "network_km": 5649.88254,
+        "combined_freq": 0.022257,
+        "mean_rf_freq": 0.019974,
+        "mean_eq_freq": 0.002283,
+        "rf_share_of_rate": 0.897431,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MYS",
+        "income_group": "Upper middle income",
+        "network_km": 61888.227066,
+        "combined_freq": 0.01859,
+        "mean_rf_freq": 0.018578,
+        "mean_eq_freq": 1.2e-05,
+        "rf_share_of_rate": 0.999357,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "TJK",
+        "income_group": "Lower middle income",
+        "network_km": 12397.399745,
+        "combined_freq": 0.017702,
+        "mean_rf_freq": 0.004057,
+        "mean_eq_freq": 0.013645,
+        "rf_share_of_rate": 0.229191,
+        "trigger_regime": "Earthquake-dominated"
+      },
+      {
+        "iso3": "VNM",
+        "income_group": "Upper middle income",
+        "network_km": 136240.138274,
+        "combined_freq": 0.017228,
+        "mean_rf_freq": 0.017201,
+        "mean_eq_freq": 2.7e-05,
+        "rf_share_of_rate": 0.998431,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "LBR",
+        "income_group": "Low income",
+        "network_km": 6803.971796,
+        "combined_freq": 0.016271,
+        "mean_rf_freq": 0.01627,
+        "mean_eq_freq": 0.0,
+        "rf_share_of_rate": 0.999983,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MMR",
+        "income_group": "Lower middle income",
+        "network_km": 75841.4742,
+        "combined_freq": 0.014095,
+        "mean_rf_freq": 0.012681,
+        "mean_eq_freq": 0.001414,
+        "rf_share_of_rate": 0.899683,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "GTM",
+        "income_group": "Upper middle income",
+        "network_km": 20641.775728,
+        "combined_freq": 0.013587,
+        "mean_rf_freq": 0.011495,
+        "mean_eq_freq": 0.002092,
+        "rf_share_of_rate": 0.84602,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MNE",
+        "income_group": "Upper middle income",
+        "network_km": 3083.030225,
+        "combined_freq": 0.012895,
+        "mean_rf_freq": 0.012328,
+        "mean_eq_freq": 0.000567,
+        "rf_share_of_rate": 0.956034,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "HKG",
+        "income_group": "High income",
+        "network_km": 1939.602314,
+        "combined_freq": 0.012728,
+        "mean_rf_freq": 0.012728,
+        "mean_eq_freq": 0.0,
+        "rf_share_of_rate": 1.0,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "TUR",
+        "income_group": "Upper middle income",
+        "network_km": 360451.80187,
+        "combined_freq": 0.012561,
+        "mean_rf_freq": 0.004395,
+        "mean_eq_freq": 0.008166,
+        "rf_share_of_rate": 0.349925,
+        "trigger_regime": "Dual-trigger"
+      }
+    ]
+  },
+  "damage": {
+    "n_mc": 3000,
+    "seed": 20261201,
+    "n_nirandjan_road_curves": 34,
+    "w_eff_triangular_km": {
+      "low": 0.02,
+      "mode": 0.05,
+      "high": 0.12,
+      "mean": 0.06333
+    },
+    "nirandjan_class_damage_factors": {
+      "road_motorway": {
+        "n_curves": 19,
+        "mean": 0.6262,
+        "p05": 0.01,
+        "median": 0.6,
+        "p95": 1.0
+      },
+      "road_trunk": {
+        "n_curves": 20,
+        "mean": 0.6052,
+        "p05": 0.06,
+        "median": 0.6,
+        "p95": 1.0
+      },
+      "road_primary": {
+        "n_curves": 21,
+        "mean": 0.5826,
+        "p05": 0.06,
+        "median": 0.6,
+        "p95": 1.0
+      },
+      "road_secondary": {
+        "n_curves": 18,
+        "mean": 0.6604,
+        "p05": 0.2,
+        "median": 0.6,
+        "p95": 1.0
+      },
+      "road_tertiary": {
+        "n_curves": 18,
+        "mean": 0.6565,
+        "p05": 0.2,
+        "median": 0.6,
+        "p95": 1.0
+      }
+    },
+    "global_eael_mc": {
+      "total_med_km_yr": 3563.62,
+      "total_p05_km_yr": 1832.47,
+      "total_p95_km_yr": 6032.48,
+      "rf_med_km_yr": 2649.26,
+      "eq_med_km_yr": 905.59
+    },
+    "global_ead_flat_mc": {
+      "median_usd": 2164834027.12,
+      "mean_usd": 2804921482.53,
+      "p05_shared_usd": 357238022.99,
+      "p95_shared_usd": 7471913749.79,
+      "p05_indep_usd": 1793680550.45,
+      "p95_indep_usd": 4250797588.45,
+      "shared_to_indep_iq90_ratio": 2.896,
+      "mc_mean_cv": 0.01442,
+      "rf_med_usd": 1615950766.61,
+      "eq_med_usd": 545917190.49,
+      "rf_share_med_pct": 75.1,
+      "eq_share_med_pct": 24.9,
+      "rf_mean_only_med_usd": 2621170925.85,
+      "rf_med_only_med_usd": 1760690136.0
+    },
+    "global_ead_by_cost_schedule": {
+      "flat": {
+        "ead_med_usd": 2164834027.12,
+        "ead_p05_shared_usd": 357238022.99,
+        "ead_p95_shared_usd": 7471913749.79,
+        "ead_p05_indep_usd": 1793680550.45,
+        "ead_p95_indep_usd": 4250797588.45,
+        "rf_share_pct": 75.1,
+        "eq_share_pct": 24.9
+      },
+      "rocks_income_graded": {
+        "ead_med_usd": 2136703116.4,
+        "ead_p05_shared_usd": 354323506.24,
+        "ead_p95_shared_usd": 7371475504.06,
+        "ead_p05_indep_usd": 1802241081.81,
+        "ead_p95_indep_usd": 4112892210.79,
+        "rf_share_pct": 74.75,
+        "eq_share_pct": 25.25
+      },
+      "spread_2x": {
+        "ead_med_usd": 2334135311.61,
+        "ead_p05_shared_usd": 386273205.71,
+        "ead_p95_shared_usd": 8053554826.59,
+        "ead_p05_indep_usd": 1977541383.35,
+        "ead_p95_indep_usd": 4445001438.03,
+        "rf_share_pct": 74.67,
+        "eq_share_pct": 25.33
+      }
+    },
+    "road_class_ead_flat": {
+      "road_motorway": {
+        "ead_med_usd": 753388888.33,
+        "ead_p05_usd": 31697089.7,
+        "ead_p95_usd": 2587952124.51,
+        "share_of_global_ead_med_pct": 34.65
+      },
+      "road_trunk": {
+        "ead_med_usd": 627190717.25,
+        "ead_p05_usd": 90638539.41,
+        "ead_p95_usd": 2190385219.84,
+        "share_of_global_ead_med_pct": 29.51
+      },
+      "road_primary": {
+        "ead_med_usd": 329770300.13,
+        "ead_p05_usd": 47353132.48,
+        "ead_p95_usd": 1210219114.32,
+        "share_of_global_ead_med_pct": 15.73
+      },
+      "road_secondary": {
+        "ead_med_usd": 244693992.5,
+        "ead_p05_usd": 60141706.5,
+        "ead_p95_usd": 800630271.53,
+        "share_of_global_ead_med_pct": 10.83
+      },
+      "road_tertiary": {
+        "ead_med_usd": 210557123.45,
+        "ead_p05_usd": 51504111.83,
+        "ead_p95_usd": 687779630.77,
+        "share_of_global_ead_med_pct": 9.28
+      }
+    },
+    "deterministic_w_eff_sensitivity": {
+      "W_25m": {
+        "W_eff_km": 0.025,
+        "eael_rf_mean_km_yr": 1397.69,
+        "eael_rf_med_km_yr": 790.53,
+        "eael_eq_km_yr": 371.0,
+        "eael_comb_rf_mean_km_yr": 1768.69,
+        "eael_comb_rf_med_km_yr": 1161.53,
+        "ead_comb_rf_mean_mode_uc_usd": 1047964153.55,
+        "ead_comb_rf_med_mode_uc_usd": 704199524.19,
+        "ead_comb_rf_mean_mean_uc_usd": 1346315541.3,
+        "ead_rf_mean_mode_uc_usd": 829968075.28,
+        "ead_eq_mode_uc_usd": 217996078.27
+      },
+      "W_50m": {
+        "W_eff_km": 0.05,
+        "eael_rf_mean_km_yr": 2795.39,
+        "eael_rf_med_km_yr": 1581.06,
+        "eael_eq_km_yr": 742.0,
+        "eael_comb_rf_mean_km_yr": 3537.38,
+        "eael_comb_rf_med_km_yr": 2323.06,
+        "ead_comb_rf_mean_mode_uc_usd": 2095928307.11,
+        "ead_comb_rf_med_mode_uc_usd": 1408399048.39,
+        "ead_comb_rf_mean_mean_uc_usd": 2692631082.6,
+        "ead_rf_mean_mode_uc_usd": 1659936150.57,
+        "ead_eq_mode_uc_usd": 435992156.54
+      },
+      "W_100m": {
+        "W_eff_km": 0.1,
+        "eael_rf_mean_km_yr": 5590.77,
+        "eael_rf_med_km_yr": 3162.13,
+        "eael_eq_km_yr": 1483.99,
+        "eael_comb_rf_mean_km_yr": 7074.76,
+        "eael_comb_rf_med_km_yr": 4646.12,
+        "ead_comb_rf_mean_mode_uc_usd": 4191856614.22,
+        "ead_comb_rf_med_mode_uc_usd": 2816798096.77,
+        "ead_comb_rf_mean_mean_uc_usd": 5385262165.21,
+        "ead_rf_mean_mode_uc_usd": 3319872301.14,
+        "ead_eq_mode_uc_usd": 871984313.08
+      }
+    },
+    "variance_decomposition_global_pct": {
+      "unit_cost": 14.97,
+      "damage_ratio": 69.91,
+      "w_eff": 13.6,
+      "rf_freq_model": 1.53,
+      "raw_sum_first_order_pct": 104.4
+    },
+    "variance_decomposition_country_median_pct": {
+      "unit_cost": 16.08,
+      "damage_ratio": 68.03,
+      "w_eff": 14.55,
+      "rf_freq_model": 0.0,
+      "raw_sum_first_order_pct": 104.53
+    },
+    "lorenz_gini": {
+      "countries_combined_val_km": {
+        "n": 214,
+        "gini": 0.8874,
+        "top1_share_pct": 15.39,
+        "top5_share_pct": 49.12,
+        "top10_share_pct": 66.53,
+        "top20_share_pct": 82.25,
+        "top10pct_units_share_pct": 83.34
+      },
+      "countries_rf_mean_val_km": {
+        "n": 214,
+        "gini": 0.8867,
+        "top1_share_pct": 18.42,
+        "top5_share_pct": 49.55,
+        "top10_share_pct": 65.8,
+        "top20_share_pct": 82.48,
+        "top10pct_units_share_pct": 83.4
+      },
+      "countries_eq_val_km": {
+        "n": 214,
+        "gini": 0.9441,
+        "top1_share_pct": 20.82,
+        "top5_share_pct": 62.82,
+        "top10_share_pct": 82.36,
+        "top20_share_pct": 94.76,
+        "top10pct_units_share_pct": 95.15
+      },
+      "countries_ead_flat": {
+        "n": 214,
+        "gini": 0.9066,
+        "top1_share_pct": 30.3,
+        "top5_share_pct": 57.92,
+        "top10_share_pct": 71.8,
+        "top20_share_pct": 85.56,
+        "top10pct_units_share_pct": 86.28
+      },
+      "countries_ead_rocks": {
+        "n": 214,
+        "gini": 0.9082,
+        "top1_share_pct": 27.55,
+        "top5_share_pct": 56.74,
+        "top10_share_pct": 71.25,
+        "top20_share_pct": 85.54,
+        "top10pct_units_share_pct": 86.27
+      },
+      "countries_th_material_km": {
+        "n": 214,
+        "gini": 0.8529,
+        "top1_share_pct": 20.92,
+        "top5_share_pct": 44.19,
+        "top10_share_pct": 59.91,
+        "top20_share_pct": 74.99,
+        "top10pct_units_share_pct": 76.12
+      },
+      "tiles_combined_val_km": {
+        "n": 246,
+        "gini": 0.8413,
+        "top1_share_pct": 8.84,
+        "top5_share_pct": 30.05,
+        "top10_share_pct": 47.11,
+        "top20_share_pct": 66.55,
+        "top10pct_units_share_pct": 73.74
+      },
+      "tiles_rf_mean_val_km": {
+        "n": 246,
+        "gini": 0.8467,
+        "top1_share_pct": 11.19,
+        "top5_share_pct": 31.88,
+        "top10_share_pct": 50.08,
+        "top20_share_pct": 68.95,
+        "top10pct_units_share_pct": 74.64
+      },
+      "tiles_eq_val_km": {
+        "n": 246,
+        "gini": 0.9156,
+        "top1_share_pct": 12.62,
+        "top5_share_pct": 38.31,
+        "top10_share_pct": 61.98,
+        "top20_share_pct": 86.16,
+        "top10pct_units_share_pct": 91.45
+      },
+      "tiles_th_mat_km": {
+        "n": 246,
+        "gini": 0.8032,
+        "top1_share_pct": 6.7,
+        "top5_share_pct": 23.82,
+        "top10_share_pct": 38.83,
+        "top20_share_pct": 59.49,
+        "top10pct_units_share_pct": 66.85
+      }
+    },
+    "spatial_clustering_k8_999perm": {
+      "intensity_raw_moran_I": 0.097,
+      "intensity_raw_p_sim": 0.003,
+      "intensity_log1p_moran_I": 0.3629,
+      "intensity_log1p_p_sim": 0.001,
+      "intensity_log1p_z_sim": 11.717,
+      "intensity_lisa_counts": {
+        "NS": 118,
+        "LL": 44,
+        "HH": 35,
+        "HL": 10,
+        "LH": 7
+      },
+      "intensity_HH_iso3": [
+        "BGD",
+        "BRN",
+        "BTN",
+        "CHN",
+        "HKG",
+        "HND",
+        "IDN",
+        "IND",
+        "ITA",
+        "JPN",
+        "KAS",
+        "KHM",
+        "KOR",
+        "LAO",
+        "MAC",
+        "MMR",
+        "MYS",
+        "NIC",
+        "NPL",
+        "NZL",
+        "PAN",
+        "PHL",
+        "PNG",
+        "PRI",
+        "PRK",
+        "SGP",
+        "SLB",
+        "SLV",
+        "SMR",
+        "THA",
+        "TLS",
+        "TWN",
+        "VGB",
+        "VIR",
+        "VNM"
+      ],
+      "burden_log1p_moran_I": 0.2837,
+      "burden_log1p_p_sim": 0.001,
+      "burden_log1p_z_sim": 8.668,
+      "burden_lisa_counts": {
+        "NS": 121,
+        "NA": 25,
+        "LL": 25,
+        "HH": 24,
+        "LH": 13,
+        "HL": 6
+      },
+      "burden_HH_iso3": [
+        "AFG",
+        "ALB",
+        "ARM",
+        "BTN",
+        "CHN",
+        "IDN",
+        "IND",
+        "JPN",
+        "KGZ",
+        "KHM",
+        "KOR",
+        "LAO",
+        "MKD",
+        "MMR",
+        "MNG",
+        "MWI",
+        "MYS",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PHL",
+        "THA",
+        "TJK",
+        "VNM"
+      ],
+      "rf_share_moran_I": 0.2916,
+      "rf_share_p_sim": 0.001
+    },
+    "top15_countries_by_ead_flat": [
+      {
+        "iso3": "CHN",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 653303844.0916,
+        "ead_p05_shared_flat": 83235954.831,
+        "ead_p95_shared_flat": 2193819434.9048,
+        "ead_rf_share_flat": 0.6947,
+        "ead_pct_gdp_flat": 0.0034,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "IND",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 218822464.6348,
+        "ead_p05_shared_flat": 36054508.2249,
+        "ead_p95_shared_flat": 813330402.3473,
+        "ead_rf_share_flat": 0.9022,
+        "ead_pct_gdp_flat": 0.0055,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "JPN",
+        "income_group": "High income",
+        "ead_med_flat": 187486710.0926,
+        "ead_p05_shared_flat": 28189634.9023,
+        "ead_p95_shared_flat": 636748016.6056,
+        "ead_rf_share_flat": 0.6825,
+        "ead_pct_gdp_flat": 0.0042,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "USA",
+        "income_group": "High income",
+        "ead_med_flat": 95837798.2838,
+        "ead_p05_shared_flat": 15226663.0769,
+        "ead_p95_shared_flat": 320843202.9426,
+        "ead_rf_share_flat": 0.5768,
+        "ead_pct_gdp_flat": 0.0003,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "TUR",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 93496275.7003,
+        "ead_p05_shared_flat": 18992061.3476,
+        "ead_p95_shared_flat": 306595408.9616,
+        "ead_rf_share_flat": 0.3309,
+        "ead_pct_gdp_flat": 0.0059,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "VNM",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 71281391.8466,
+        "ead_p05_shared_flat": 9574668.513,
+        "ead_p95_shared_flat": 270120675.9872,
+        "ead_rf_share_flat": 0.9986,
+        "ead_pct_gdp_flat": 0.0138,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MEX",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 65532910.5755,
+        "ead_p05_shared_flat": 12681592.2861,
+        "ead_p95_shared_flat": 220665771.7573,
+        "ead_rf_share_flat": 0.5116,
+        "ead_pct_gdp_flat": 0.0036,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "PHL",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 63528334.7115,
+        "ead_p05_shared_flat": 10626956.9724,
+        "ead_p95_shared_flat": 247751034.0055,
+        "ead_rf_share_flat": 0.962,
+        "ead_pct_gdp_flat": 0.013,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "TWN",
+        "income_group": "High income",
+        "ead_med_flat": 54018202.9801,
+        "ead_p05_shared_flat": 8161032.6124,
+        "ead_p95_shared_flat": 198941464.8563,
+        "ead_rf_share_flat": 0.6039,
+        "ead_pct_gdp_flat": null,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "IDN",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 44786244.8829,
+        "ead_p05_shared_flat": 7534074.698,
+        "ead_p95_shared_flat": 159012995.2661,
+        "ead_rf_share_flat": 0.961,
+        "ead_pct_gdp_flat": 0.0031,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "BRA",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 44586533.5169,
+        "ead_p05_shared_flat": 5795144.8247,
+        "ead_p95_shared_flat": 180384633.7179,
+        "ead_rf_share_flat": 0.9999,
+        "ead_pct_gdp_flat": 0.002,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "PER",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 42382270.3274,
+        "ead_p05_shared_flat": 8053761.2751,
+        "ead_p95_shared_flat": 143368276.98,
+        "ead_rf_share_flat": 0.5704,
+        "ead_pct_gdp_flat": 0.0127,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "KOR",
+        "income_group": "High income",
+        "ead_med_flat": 38494487.8904,
+        "ead_p05_shared_flat": 5368170.6135,
+        "ead_p95_shared_flat": 135308168.1321,
+        "ead_rf_share_flat": 0.9997,
+        "ead_pct_gdp_flat": 0.0021,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "ITA",
+        "income_group": "High income",
+        "ead_med_flat": 34128809.4101,
+        "ead_p05_shared_flat": 6530379.9727,
+        "ead_p95_shared_flat": 112519314.129,
+        "ead_rf_share_flat": 0.9728,
+        "ead_pct_gdp_flat": 0.0013,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MYS",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 33872478.5805,
+        "ead_p05_shared_flat": 4257720.0305,
+        "ead_p95_shared_flat": 134977411.745,
+        "ead_rf_share_flat": 0.999,
+        "ead_pct_gdp_flat": 0.0072,
+        "trigger_regime": "Rainfall-dominated"
+      }
+    ],
+    "top15_countries_by_ead_pct_gdp_flat": [
+      {
+        "iso3": "AFG",
+        "income_group": "Low income",
+        "ead_med_flat": 11837656.68451,
+        "ead_pct_gdp_flat": 0.06658,
+        "ead_pct_gdp_rocks_income_graded": 0.02996,
+        "eael_per_10000km": 3.94454,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "BTN",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 2376123.76198,
+        "ead_pct_gdp_flat": 0.06638,
+        "ead_pct_gdp_rocks_income_graded": 0.04315,
+        "eael_per_10000km": 11.12844,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "KGZ",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 11574709.98808,
+        "ead_pct_gdp_flat": 0.05116,
+        "ead_pct_gdp_rocks_income_graded": 0.03326,
+        "eael_per_10000km": 12.09666,
+        "trigger_regime": "Earthquake-dominated"
+      },
+      {
+        "iso3": "LAO",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 6568407.01221,
+        "ead_pct_gdp_flat": 0.03589,
+        "ead_pct_gdp_rocks_income_graded": 0.02333,
+        "eael_per_10000km": 5.04717,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "NPL",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 15389249.1837,
+        "ead_pct_gdp_flat": 0.03383,
+        "ead_pct_gdp_rocks_income_graded": 0.02199,
+        "eael_per_10000km": 14.35124,
+        "trigger_regime": "Dual-trigger"
+      },
+      {
+        "iso3": "COM",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 612204.08361,
+        "ead_pct_gdp_flat": 0.03373,
+        "ead_pct_gdp_rocks_income_graded": 0.02193,
+        "eael_per_10000km": 68.20692,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "TJK",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 5908493.23762,
+        "ead_pct_gdp_flat": 0.03346,
+        "ead_pct_gdp_rocks_income_graded": 0.02175,
+        "eael_per_10000km": 8.85112,
+        "trigger_regime": "Earthquake-dominated"
+      },
+      {
+        "iso3": "MMR",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 24010582.60369,
+        "ead_pct_gdp_flat": 0.0294,
+        "ead_pct_gdp_rocks_income_graded": 0.01911,
+        "eael_per_10000km": 7.04736,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "BDI",
+        "income_group": "Low income",
+        "ead_med_flat": 875411.67508,
+        "ead_pct_gdp_flat": 0.02602,
+        "ead_pct_gdp_rocks_income_graded": 0.01171,
+        "eael_per_10000km": 1.77994,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "LBR",
+        "income_group": "Low income",
+        "ead_med_flat": 1096942.03405,
+        "ead_pct_gdp_flat": 0.02091,
+        "ead_pct_gdp_rocks_income_graded": 0.00941,
+        "eael_per_10000km": 8.13525,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "TLS",
+        "income_group": "Lower middle income",
+        "ead_med_flat": 370034.77218,
+        "ead_pct_gdp_flat": 0.01945,
+        "ead_pct_gdp_rocks_income_graded": 0.01264,
+        "eael_per_10000km": 3.71259,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "MNE",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 1311987.48711,
+        "ead_pct_gdp_flat": 0.01421,
+        "ead_pct_gdp_rocks_income_graded": 0.01279,
+        "eael_per_10000km": 6.44756,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "VNM",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 71281391.84663,
+        "ead_pct_gdp_flat": 0.01385,
+        "ead_pct_gdp_rocks_income_graded": 0.01246,
+        "eael_per_10000km": 8.61394,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "PHL",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 63528334.71155,
+        "ead_pct_gdp_flat": 0.01304,
+        "ead_pct_gdp_rocks_income_graded": 0.01174,
+        "eael_per_10000km": 22.7026,
+        "trigger_regime": "Rainfall-dominated"
+      },
+      {
+        "iso3": "PER",
+        "income_group": "Upper middle income",
+        "ead_med_flat": 42382270.32736,
+        "ead_pct_gdp_flat": 0.01266,
+        "ead_pct_gdp_rocks_income_graded": 0.01139,
+        "eael_per_10000km": 5.65759,
+        "trigger_regime": "Dual-trigger"
+      }
+    ]
+  },
+  "topology": {
+    "seed": 20261202,
+    "mc_draws": 100,
+    "w_eff_km": 0.05,
+    "n_countries_routed": 156,
+    "n_countries_skipped": 0,
+    "total_routed_network_km": 5805539.986321615,
+    "total_bridge_km": 730199.7960947838,
+    "global_bridge_len_share_pct": 12.577637873741315,
+    "median_country_bridge_len_share_pct": 21.78347586341676,
+    "median_country_bridge_load_share_pct": 1.137019189144711,
+    "mean_country_bridge_load_share_pct": 13.001516600379464,
+    "global_bridge_hazard_rate": 0.005672719483537594,
+    "global_non_bridge_hazard_rate": 0.004279771565551173,
+    "global_bridge_hazard_ratio": 1.3254724923167787,
+    "median_country_bridge_hazard_ratio": 1.0691737244029391,
+    "pct_countries_bridge_hazard_gt_1": 64.42953020134227,
+    "global_exp_iso_pop_500k_rf": 2049195.8312639983,
+    "global_exp_iso_pop_500k_eq": 365983.304184342,
+    "global_exp_iso_pop_500k_dual": 2501342.053247345,
+    "global_exp_iso_pop_500k_w25m": 946916.2402671541,
+    "global_exp_iso_pop_500k_w100m": 5351919.202216602,
+    "global_exp_iso_pop_hub_dual": 5071687.293685985,
+    "global_exp_iso_pop_hub_rf": 6267206.934865819,
+    "global_exp_iso_pop_hub_eq": 584948.905629339,
+    "global_exp_iso_pop_50k_singleton_dual": 2132545.7850592695,
+    "global_exp_iso_pop_500k_10yr": 13458508.090225069,
+    "global_exp_iso_pop_500k_50yr": 44812491.086353675,
+    "global_exp_iso_pop_hub_10yr": 34874665.26315838,
+    "global_exp_iso_pop_hub_50yr": 107806287.42601143,
+    "global_thresh_top5_iso500k": 213696593.20846522,
+    "global_thresh_top10_iso500k": 268742760.94474024,
+    "global_thresh_top20_iso500k": 335882548.72242486,
+    "global_exp_iso_person_days_500k_rf": 19914632.610534977,
+    "global_exp_iso_person_days_500k_eq": 3848074.0117820427,
+    "global_exp_iso_person_days_500k_dual": 23596015.108514156,
+    "global_exp_iso_person_days_500k_dual_low": 11798007.554257078,
+    "global_exp_iso_person_days_500k_dual_high": 41293026.43989977,
+    "global_exp_iso_person_days_hub_dual": 61079625.97860763,
+    "global_exp_iso_person_days_500k_10yr": 145106787.37434787,
+    "global_exp_iso_person_days_500k_50yr": 489999128.7797279,
+    "detour_contrast": {
+      "all_routed_median_detour_top10pct": 1.0,
+      "all_routed_median_detour_affected_top10pct": 1.0417662003616752,
+      "high_landslide_q75_n": 39,
+      "high_landslide_q75_bridge_len_share_pct": 23.580267273052907,
+      "high_landslide_q75_median_detour_affected_top10pct": 1.0367735771705278,
+      "high_landslide_q75_p90_detour_affected_top10pct": 1.1419620534963866,
+      "low_landslide_q25_n": 39,
+      "low_landslide_q25_bridge_len_share_pct": 22.9448062174212,
+      "low_landslide_q25_median_detour_affected_top10pct": 1.081454250885351
+    },
+    "flood_vs_landslide_contrast": {
+      "n_common_countries": 149,
+      "flood_rp100_pop_newly_isolated_sum": 349577429.53313804,
+      "flood_rp100_median_detour_ratio": 1.032242550812157,
+      "flood_rp100_median_pairs_severed_pct": 65.6906460067021,
+      "landslide_50yr_pop_newly_isolated_sum": 44811436.108836584,
+      "landslide_top10pct_median_detour_affected": 1.0417662003616752,
+      "spearman_rho_flood_vs_ls_annual_iso": 0.37904902832399395,
+      "spearman_p_flood_vs_ls_annual_iso": 1.8695877032118246e-06,
+      "spearman_rho_flood_vs_ls_50yr_iso": 0.4372063778655989,
+      "spearman_p_flood_vs_ls_50yr_iso": 2.4751745198984123e-08
+    },
+    "by_income_group": {
+      "High income": {
+        "n_countries": 48,
+        "network_km": 2295838.272305115,
+        "bridge_len_share_pct": 10.564111635720124,
+        "exp_iso_pop_500k_dual": 153749.459904433,
+        "exp_iso_pop_hub_dual": 346467.357036403,
+        "exp_iso_person_days_500k_dual": 461248.379713299,
+        "exp_iso_person_days_hub_dual": 1039402.0711092091,
+        "exp_iso_pop_500k_10yr": 581754.8878256408,
+        "exp_iso_pop_500k_50yr": 1332194.5906557902
+      },
+      "Low income": {
+        "n_countries": 25,
+        "network_km": 165031.90739890563,
+        "bridge_len_share_pct": 46.26073201952705,
+        "exp_iso_pop_500k_dual": 313510.549423706,
+        "exp_iso_pop_hub_dual": 1277795.566436149,
+        "exp_iso_person_days_500k_dual": 6583721.537897826,
+        "exp_iso_person_days_hub_dual": 26833706.89515913,
+        "exp_iso_pop_500k_10yr": 2432437.979880467,
+        "exp_iso_pop_500k_50yr": 9221343.982991256
+      },
+      "Lower middle income": {
+        "n_countries": 39,
+        "network_km": 795048.4816765569,
+        "bridge_len_share_pct": 16.476251850874966,
+        "exp_iso_pop_500k_dual": 724425.4878979659,
+        "exp_iso_pop_hub_dual": 2086995.131843116,
+        "exp_iso_person_days_500k_dual": 8693105.854775593,
+        "exp_iso_person_days_hub_dual": 25043941.58211739,
+        "exp_iso_pop_500k_10yr": 4927165.240007297,
+        "exp_iso_pop_500k_50yr": 14351997.952243015
+      },
+      "Unclassified": {
+        "n_countries": 1,
+        "network_km": 12035.336440119921,
+        "bridge_len_share_pct": 13.6846310403568,
+        "exp_iso_pop_500k_dual": 0.0,
+        "exp_iso_pop_hub_dual": 0.0,
+        "exp_iso_person_days_500k_dual": 0.0,
+        "exp_iso_person_days_hub_dual": 0.0,
+        "exp_iso_pop_500k_10yr": 12860.589555894,
+        "exp_iso_pop_500k_50yr": 172154.643811565
+      },
+      "Upper middle income": {
+        "n_countries": 43,
+        "network_km": 2537585.988500918,
+        "bridge_len_share_pct": 10.982040778255886,
+        "exp_iso_pop_500k_dual": 1309656.55602124,
+        "exp_iso_pop_hub_dual": 1360429.2383703177,
+        "exp_iso_person_days_500k_dual": 7857939.3361274395,
+        "exp_iso_person_days_hub_dual": 8162575.430221906,
+        "exp_iso_pop_500k_10yr": 5504289.392955769,
+        "exp_iso_pop_500k_50yr": 19734799.91665205
+      }
+    },
+    "top_10_countries_by_person_days": [
+      {
+        "iso3": "PHL",
+        "income_group": "Upper middle income",
+        "bridge_len_share": 0.43901798151669286,
+        "bridge_hazard_ratio": 1.0003494021819135,
+        "exp_iso_pop_500k_dual": 611234.997531101,
+        "exp_iso_person_days_500k_dual": 3667409.9851866057,
+        "exp_iso_pop_500k_50yr": 3600467.495410534
+      },
+      {
+        "iso3": "MMR",
+        "income_group": "Lower middle income",
+        "bridge_len_share": 0.30676452350311517,
+        "bridge_hazard_ratio": 1.1531366798485032,
+        "exp_iso_pop_500k_dual": 216858.527133453,
+        "exp_iso_person_days_500k_dual": 2602302.325601436,
+        "exp_iso_pop_500k_50yr": 6809002.318302747
+      },
+      {
+        "iso3": "NPL",
+        "income_group": "Lower middle income",
+        "bridge_len_share": 0.48812338751637324,
+        "bridge_hazard_ratio": 1.1404874442948876,
+        "exp_iso_pop_500k_dual": 165323.141693131,
+        "exp_iso_person_days_500k_dual": 1983877.700317572,
+        "exp_iso_pop_500k_50yr": 1909399.4871164742
+      },
+      {
+        "iso3": "AFG",
+        "income_group": "Low income",
+        "bridge_len_share": 0.37710109368684336,
+        "bridge_hazard_ratio": 2.618043990212871,
+        "exp_iso_pop_500k_dual": 73424.192350104,
+        "exp_iso_person_days_500k_dual": 1541908.039352184,
+        "exp_iso_pop_500k_50yr": 1692463.9823149247
+      },
+      {
+        "iso3": "BGD",
+        "income_group": "Lower middle income",
+        "bridge_len_share": 0.23983931787348878,
+        "bridge_hazard_ratio": 0.9944035461699859,
+        "exp_iso_pop_500k_dual": 112391.80531762,
+        "exp_iso_person_days_500k_dual": 1348701.66381144,
+        "exp_iso_pop_500k_50yr": 2124713.545599235
+      },
+      {
+        "iso3": "COD",
+        "income_group": "Low income",
+        "bridge_len_share": 0.8183946450933663,
+        "bridge_hazard_ratio": 1.0507550971484918,
+        "exp_iso_pop_500k_dual": 61434.459167393,
+        "exp_iso_person_days_500k_dual": 1290123.642515253,
+        "exp_iso_pop_500k_50yr": 1084646.6676645542
+      },
+      {
+        "iso3": "IDN",
+        "income_group": "Upper middle income",
+        "bridge_len_share": 0.38181389824037676,
+        "bridge_hazard_ratio": 1.21972899754161,
+        "exp_iso_pop_500k_dual": 199453.26041409,
+        "exp_iso_person_days_500k_dual": 1196719.56248454,
+        "exp_iso_pop_500k_50yr": 2501268.6552550104
+      },
+      {
+        "iso3": "KGZ",
+        "income_group": "Lower middle income",
+        "bridge_len_share": 0.5740180488887842,
+        "bridge_hazard_ratio": 1.0452366998606646,
+        "exp_iso_pop_500k_dual": 77015.844087081,
+        "exp_iso_person_days_500k_dual": 924190.129044972,
+        "exp_iso_pop_500k_50yr": 243822.67621401502
+      },
+      {
+        "iso3": "TJK",
+        "income_group": "Lower middle income",
+        "bridge_len_share": 0.6933572216272791,
+        "bridge_hazard_ratio": 3.9982520440491958,
+        "exp_iso_pop_500k_dual": 71815.207214821,
+        "exp_iso_person_days_500k_dual": 861782.4865778519,
+        "exp_iso_pop_500k_50yr": 565956.858860475
+      },
+      {
+        "iso3": "MDG",
+        "income_group": "Low income",
+        "bridge_len_share": 0.9610610942050487,
+        "bridge_hazard_ratio": 0.8776059616246532,
+        "exp_iso_pop_500k_dual": 39902.194753364995,
+        "exp_iso_person_days_500k_dual": 837946.0898206648,
+        "exp_iso_pop_500k_50yr": 423712.2051724161
+      }
+    ],
+    "n_candidate_links": 653400,
+    "n_bottleneck_links_exported": 1000,
+    "runtime_sec": 1152.63
+  },
+  "adaptation": {
+    "seed": 20261203,
+    "mc_draws": 200,
+    "n_candidate_links": 653400,
+    "n_exposed_bridges": 538922,
+    "n_bridges_with_isolation_pd": 2601,
+    "global_baseline_bridge_pd_primary": 21945520.47733629,
+    "global_baseline_bridge_pd_500k": 21854089.74453722,
+    "global_baseline_candidate_direct_ead_usd": 65386987.84557131,
+    "share_of_isolating_bridges_where_bypass_beats_stabilize_pct": 21.53018069973087,
+    "share_of_bridges_using_valley_bridge_vs_feeder_pct": 0.0,
+    "checkpoints_mixed_optimal": {
+      "$0.5B": {
+        "mode": "mixed_optimal",
+        "budget_usd": 500000000.0,
+        "budget_usd_bn": 0.5,
+        "spent_usd": 498182860.33572555,
+        "ead_avoided_usd_yr": 32410.4391185533,
+        "n_links_stabilize": 21,
+        "n_links_bypass": 100,
+        "n_links_treated": 121,
+        "spend_stabilize_usd": 25838355.33572558,
+        "spend_bypass_usd": 472344505.0,
+        "bypass_share_of_treated_pct": 82.64462809917356,
+        "bypass_share_of_spend_pct": 94.81347966922966,
+        "pd_avoided_yr": 14146682.510341482,
+        "pct_global_pd_avoided": 64.46273409168458,
+        "pct_global_ead_avoided": 0.049567108359692504,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$1B": {
+        "mode": "mixed_optimal",
+        "budget_usd": 1000000000.0,
+        "budget_usd_bn": 1.0,
+        "spent_usd": 994532560.2406644,
+        "ead_avoided_usd_yr": 53399.525192933696,
+        "n_links_stabilize": 56,
+        "n_links_bypass": 195,
+        "n_links_treated": 251,
+        "spend_stabilize_usd": 60088545.24066438,
+        "spend_bypass_usd": 934444015.0,
+        "bypass_share_of_treated_pct": 77.68924302788845,
+        "bypass_share_of_spend_pct": 93.9581118162563,
+        "pd_avoided_yr": 17613641.435104534,
+        "pct_global_pd_avoided": 80.26075960829728,
+        "pct_global_ead_avoided": 0.08166689880110523,
+        "mc_pct_pd_p05": 74.85955231802868,
+        "mc_pct_pd_p95": 84.24422735000554
+      },
+      "$2B": {
+        "mode": "mixed_optimal",
+        "budget_usd": 2000000000.0,
+        "budget_usd_bn": 2.0,
+        "spent_usd": 1990209250.4278135,
+        "ead_avoided_usd_yr": 81499.59254583152,
+        "n_links_stabilize": 180,
+        "n_links_bypass": 360,
+        "n_links_treated": 540,
+        "spend_stabilize_usd": 236022915.4278142,
+        "spend_bypass_usd": 1754186335.0,
+        "bypass_share_of_treated_pct": 66.66666666666667,
+        "bypass_share_of_spend_pct": 88.14079899502633,
+        "pd_avoided_yr": 19892941.193047505,
+        "pct_global_pd_avoided": 90.64693276968055,
+        "pct_global_ead_avoided": 0.12464191306428489,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$5B": {
+        "mode": "mixed_optimal",
+        "budget_usd": 5000000000.0,
+        "budget_usd_bn": 5.0,
+        "spent_usd": 4997592280.923266,
+        "ead_avoided_usd_yr": 87618.11635791973,
+        "n_links_stabilize": 590,
+        "n_links_bypass": 1067,
+        "n_links_treated": 1657,
+        "spend_stabilize_usd": 495208555.92326605,
+        "spend_bypass_usd": 4502383725.0,
+        "bypass_share_of_treated_pct": 64.3934821967411,
+        "bypass_share_of_spend_pct": 90.09105729145675,
+        "pd_avoided_yr": 20828018.263625197,
+        "pct_global_pd_avoided": 94.90783454024174,
+        "pct_global_ead_avoided": 0.1339993158346017,
+        "mc_pct_pd_p05": 91.73144633768415,
+        "mc_pct_pd_p95": 96.5750746021961
+      },
+      "$10B": {
+        "mode": "mixed_optimal",
+        "budget_usd": 10000000000.0,
+        "budget_usd_bn": 10.0,
+        "spent_usd": 8028403449.999999,
+        "ead_avoided_usd_yr": 82625.5062062649,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 2601,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 8028403450.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 20848244.453469377,
+        "pct_global_pd_avoided": 94.99999999999955,
+        "pct_global_ead_avoided": 0.12636383618313618,
+        "mc_pct_pd_p05": 91.77433073468556,
+        "mc_pct_pd_p95": 96.76514218060427
+      },
+      "$20B": {
+        "mode": "mixed_optimal",
+        "budget_usd": 20000000000.0,
+        "budget_usd_bn": 20.0,
+        "spent_usd": 8028403449.999999,
+        "ead_avoided_usd_yr": 82625.5062062649,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 2601,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 8028403450.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 20848244.453469377,
+        "pct_global_pd_avoided": 94.99999999999955,
+        "pct_global_ead_avoided": 0.12636383618313618,
+        "mc_pct_pd_p05": 91.77433073468556,
+        "mc_pct_pd_p95": 96.76514218060427
+      },
+      "$50B": {
+        "mode": "mixed_optimal",
+        "budget_usd": 50000000000.0,
+        "budget_usd_bn": 50.0,
+        "spent_usd": 8028403449.999999,
+        "ead_avoided_usd_yr": 82625.5062062649,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 2601,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 8028403450.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 20848244.453469377,
+        "pct_global_pd_avoided": 94.99999999999955,
+        "pct_global_ead_avoided": 0.12636383618313618,
+        "mc_pct_pd_p05": 91.77433073468556,
+        "mc_pct_pd_p95": 96.76514218060427
+      }
+    },
+    "checkpoints_stabilize_only": {
+      "$1B": {
+        "mode": "stabilize_only",
+        "budget_usd": 1000000000.0,
+        "budget_usd_bn": 1.0,
+        "spent_usd": 987292314.9058641,
+        "ead_avoided_usd_yr": 99002.16275989857,
+        "n_links_stabilize": 153,
+        "n_links_bypass": 0,
+        "n_links_treated": 153,
+        "spend_stabilize_usd": 987292314.905864,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 10081031.140774801,
+        "pct_global_pd_avoided": 45.93662360929532,
+        "pct_global_ead_avoided": 0.15140957860563695,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$5B": {
+        "mode": "stabilize_only",
+        "budget_usd": 5000000000.0,
+        "budget_usd_bn": 5.0,
+        "spent_usd": 4987621123.623107,
+        "ead_avoided_usd_yr": 344510.66183222126,
+        "n_links_stabilize": 697,
+        "n_links_bypass": 0,
+        "n_links_treated": 697,
+        "spend_stabilize_usd": 4987621123.623106,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 16667890.991258519,
+        "pct_global_pd_avoided": 75.9512220658967,
+        "pct_global_ead_avoided": 0.5268795416083004,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$10B": {
+        "mode": "stabilize_only",
+        "budget_usd": 10000000000.0,
+        "budget_usd_bn": 10.0,
+        "spent_usd": 9858764433.413559,
+        "ead_avoided_usd_yr": 440669.36643341143,
+        "n_links_stabilize": 2601,
+        "n_links_bypass": 0,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 9858764433.413555,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 17556416.38186904,
+        "pct_global_pd_avoided": 80.00000000000003,
+        "pct_global_ead_avoided": 0.673940459643391,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$20B": {
+        "mode": "stabilize_only",
+        "budget_usd": 20000000000.0,
+        "budget_usd_bn": 20.0,
+        "spent_usd": 9858764433.413559,
+        "ead_avoided_usd_yr": 440669.36643341143,
+        "n_links_stabilize": 2601,
+        "n_links_bypass": 0,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 9858764433.413555,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 17556416.38186904,
+        "pct_global_pd_avoided": 80.00000000000003,
+        "pct_global_ead_avoided": 0.673940459643391,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$50B": {
+        "mode": "stabilize_only",
+        "budget_usd": 50000000000.0,
+        "budget_usd_bn": 50.0,
+        "spent_usd": 9858764433.413559,
+        "ead_avoided_usd_yr": 440669.36643341143,
+        "n_links_stabilize": 2601,
+        "n_links_bypass": 0,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 9858764433.413555,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 17556416.38186904,
+        "pct_global_pd_avoided": 80.00000000000003,
+        "pct_global_ead_avoided": 0.673940459643391,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      }
+    },
+    "checkpoints_bypass_only": {
+      "$1B": {
+        "mode": "bypass_only",
+        "budget_usd": 1000000000.0,
+        "budget_usd_bn": 1.0,
+        "spent_usd": 996831040.0,
+        "ead_avoided_usd_yr": 51122.724769181244,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 216,
+        "n_links_treated": 216,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 996831040.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 17513549.583807625,
+        "pct_global_pd_avoided": 79.80466720711556,
+        "pct_global_ead_avoided": 0.07818485979186118,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$5B": {
+        "mode": "bypass_only",
+        "budget_usd": 5000000000.0,
+        "budget_usd_bn": 5.0,
+        "spent_usd": 4999278975.0,
+        "ead_avoided_usd_yr": 81884.13635238132,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 1239,
+        "n_links_treated": 1239,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 4999278975.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 20807497.294527393,
+        "pct_global_pd_avoided": 94.8143258484839,
+        "pct_global_ead_avoided": 0.125230017546874,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$10B": {
+        "mode": "bypass_only",
+        "budget_usd": 10000000000.0,
+        "budget_usd_bn": 10.0,
+        "spent_usd": 8028403450.0,
+        "ead_avoided_usd_yr": 82625.50620626462,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 2601,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 8028403450.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 20848244.453469533,
+        "pct_global_pd_avoided": 95.00000000000026,
+        "pct_global_ead_avoided": 0.12636383618313576,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$20B": {
+        "mode": "bypass_only",
+        "budget_usd": 20000000000.0,
+        "budget_usd_bn": 20.0,
+        "spent_usd": 8028403450.0,
+        "ead_avoided_usd_yr": 82625.50620626462,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 2601,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 8028403450.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 20848244.453469533,
+        "pct_global_pd_avoided": 95.00000000000026,
+        "pct_global_ead_avoided": 0.12636383618313576,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$50B": {
+        "mode": "bypass_only",
+        "budget_usd": 50000000000.0,
+        "budget_usd_bn": 50.0,
+        "spent_usd": 8028403450.0,
+        "ead_avoided_usd_yr": 82625.50620626462,
+        "n_links_stabilize": 0,
+        "n_links_bypass": 2601,
+        "n_links_treated": 2601,
+        "spend_stabilize_usd": 0.0,
+        "spend_bypass_usd": 8028403450.0,
+        "bypass_share_of_treated_pct": 100.0,
+        "bypass_share_of_spend_pct": 100.0,
+        "pd_avoided_yr": 20848244.453469533,
+        "pct_global_pd_avoided": 95.00000000000026,
+        "pct_global_ead_avoided": 0.12636383618313576,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      }
+    },
+    "checkpoints_ead_only": {
+      "$1B": {
+        "mode": "ead_only",
+        "budget_usd": 1000000000.0,
+        "budget_usd_bn": 1.0,
+        "spent_usd": 998576320.0,
+        "ead_avoided_usd_yr": 534294.7360590143,
+        "n_links_stabilize": 144,
+        "n_links_bypass": 0,
+        "n_links_treated": 144,
+        "spend_stabilize_usd": 998576320.0,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 0.0,
+        "pct_global_pd_avoided": 0.0,
+        "pct_global_ead_avoided": 0.8171270059432817,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$5B": {
+        "mode": "ead_only",
+        "budget_usd": 5000000000.0,
+        "budget_usd_bn": 5.0,
+        "spent_usd": 4998625304.0,
+        "ead_avoided_usd_yr": 2373417.6876538964,
+        "n_links_stabilize": 1300,
+        "n_links_bypass": 0,
+        "n_links_treated": 1300,
+        "spend_stabilize_usd": 4998625304.0,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 0.0,
+        "pct_global_pd_avoided": 0.0,
+        "pct_global_ead_avoided": 3.629801227821277,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$10B": {
+        "mode": "ead_only",
+        "budget_usd": 10000000000.0,
+        "budget_usd_bn": 10.0,
+        "spent_usd": 9994651632.0,
+        "ead_avoided_usd_yr": 4191462.12718387,
+        "n_links_stabilize": 1827,
+        "n_links_bypass": 0,
+        "n_links_treated": 1827,
+        "spend_stabilize_usd": 9994651632.0,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 38961.67947102879,
+        "pct_global_pd_avoided": 0.17753818831166718,
+        "pct_global_ead_avoided": 6.410238895058323,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$20B": {
+        "mode": "ead_only",
+        "budget_usd": 20000000000.0,
+        "budget_usd_bn": 20.0,
+        "spent_usd": 19983224632.0,
+        "ead_avoided_usd_yr": 6743272.280578568,
+        "n_links_stabilize": 3131,
+        "n_links_bypass": 0,
+        "n_links_treated": 3131,
+        "spend_stabilize_usd": 19983224632.0,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 1799058.1527774304,
+        "pct_global_pd_avoided": 8.19783770740532,
+        "pct_global_ead_avoided": 10.312865759322927,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      },
+      "$50B": {
+        "mode": "ead_only",
+        "budget_usd": 50000000000.0,
+        "budget_usd_bn": 50.0,
+        "spent_usd": 49994281104.75834,
+        "ead_avoided_usd_yr": 12283639.603360109,
+        "n_links_stabilize": 9561,
+        "n_links_bypass": 0,
+        "n_links_treated": 9561,
+        "spend_stabilize_usd": 49994281104.758224,
+        "spend_bypass_usd": 0.0,
+        "bypass_share_of_treated_pct": 0.0,
+        "bypass_share_of_spend_pct": 0.0,
+        "pd_avoided_yr": 3108987.913859021,
+        "pct_global_pd_avoided": 14.166845197723852,
+        "pct_global_ead_avoided": 18.786061276245327,
+        "mc_pct_pd_p05": null,
+        "mc_pct_pd_p95": null
+      }
+    },
+    "mc_uncertainty_bands": {
+      "$1B": {
+        "pct_pd_p05": 74.85955231802868,
+        "pct_pd_p50": 80.10204427861134,
+        "pct_pd_p95": 84.24422735000554,
+        "bypass_share_p05": 61.581785555719996,
+        "bypass_share_p95": 87.20491576434773
+      },
+      "$5B": {
+        "pct_pd_p05": 91.73144633768415,
+        "pct_pd_p50": 94.40415634021909,
+        "pct_pd_p95": 96.5750746021961,
+        "bypass_share_p05": 49.93388149298801,
+        "bypass_share_p95": 79.9586440948654
+      },
+      "$10B": {
+        "pct_pd_p05": 91.77433073468556,
+        "pct_pd_p50": 94.4973864130383,
+        "pct_pd_p95": 96.76514218060427,
+        "bypass_share_p05": 97.77124185461305,
+        "bypass_share_p95": 100.0
+      },
+      "$20B": {
+        "pct_pd_p05": 91.77433073468556,
+        "pct_pd_p50": 94.49745304130269,
+        "pct_pd_p95": 96.76514218060427,
+        "bypass_share_p05": 100.0,
+        "bypass_share_p95": 100.0
+      },
+      "$50B": {
+        "pct_pd_p05": 91.77433073468556,
+        "pct_pd_p50": 94.49745304130269,
+        "pct_pd_p95": 96.76514218060427,
+        "bypass_share_p05": 100.0,
+        "bypass_share_p95": 100.0
+      }
+    },
+    "by_income_group_at_10B": {
+      "High income": {
+        "baseline_pd": 344912.69477569486,
+        "spend_10b_usd": 1642658455.0,
+        "pd_avoided_10b": 327667.0600369101,
+        "pct_own_pd_avoided_10b": 95.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 526,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Low income": {
+        "baseline_pd": 7417236.9251005445,
+        "spend_10b_usd": 1377444330.0,
+        "pd_avoided_10b": 7046375.078845518,
+        "pct_own_pd_avoided_10b": 95.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 556,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Lower middle income": {
+        "baseline_pd": 7036458.201700472,
+        "spend_10b_usd": 2009399665.0,
+        "pd_avoided_10b": 6684635.291615448,
+        "pct_own_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 638,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Unclassified": {
+        "baseline_pd": 0.0,
+        "spend_10b_usd": 0.0,
+        "pd_avoided_10b": 0.0,
+        "pct_own_pd_avoided_10b": 0.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 0,
+        "bypass_share_10b_pct": 0.0
+      },
+      "Upper middle income": {
+        "baseline_pd": 7146912.6557595795,
+        "spend_10b_usd": 2998901000.0,
+        "pd_avoided_10b": 6789567.022971599,
+        "pct_own_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 881,
+        "bypass_share_10b_pct": 100.0
+      }
+    },
+    "by_mountain_region_at_10B": {
+      "Alps & European Mountains": {
+        "baseline_pd": 3723.235256111609,
+        "spend_10b_usd": 419307390.0,
+        "pd_avoided_10b": 3537.073493306029,
+        "pct_own_pd_avoided_10b": 95.00000000000001,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 158,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Andes (Northern & Central)": {
+        "baseline_pd": 833560.5747325313,
+        "spend_10b_usd": 467847540.0,
+        "pd_avoided_10b": 791882.5459959046,
+        "pct_own_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 107,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Andes (Southern)": {
+        "baseline_pd": 278036.6853745492,
+        "spend_10b_usd": 522130790.0,
+        "pd_avoided_10b": 264134.85110582167,
+        "pct_own_pd_avoided_10b": 94.99999999999997,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 73,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Central America & Caribbean": {
+        "baseline_pd": 644268.5636800542,
+        "spend_10b_usd": 491595195.0,
+        "pd_avoided_10b": 612055.1354960513,
+        "pct_own_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 132,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Central Asia & Iran-Zagros": {
+        "baseline_pd": 3705620.4665722256,
+        "spend_10b_usd": 475316360.0,
+        "pd_avoided_10b": 3520339.4432436135,
+        "pct_own_pd_avoided_10b": 94.99999999999997,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 200,
+        "bypass_share_10b_pct": 100.0
+      },
+      "East African Rift & Highlands": {
+        "baseline_pd": 1725551.8328818893,
+        "spend_10b_usd": 399980025.0,
+        "pd_avoided_10b": 1639274.241237795,
+        "pct_own_pd_avoided_10b": 95.00000000000001,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 138,
+        "bypass_share_10b_pct": 100.0
+      },
+      "East Asia & Pacific Rim": {
+        "baseline_pd": 225077.9259698251,
+        "spend_10b_usd": 172678140.0,
+        "pd_avoided_10b": 213824.0296713338,
+        "pct_own_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 68,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Himalaya & South Asia": {
+        "baseline_pd": 2158103.6033371324,
+        "spend_10b_usd": 380171255.0,
+        "pd_avoided_10b": 2050198.423170276,
+        "pct_own_pd_avoided_10b": 95.00000000000001,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 111,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Himalaya & Tibetan Plateau": {
+        "baseline_pd": 1622326.0382119827,
+        "spend_10b_usd": 68045770.0,
+        "pd_avoided_10b": 1541209.7363013835,
+        "pct_own_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 15,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Mediterranean & Caucasus": {
+        "baseline_pd": 50165.19489633481,
+        "spend_10b_usd": 329962720.0,
+        "pd_avoided_10b": 47656.935151518075,
+        "pct_own_pd_avoided_10b": 95.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 195,
+        "bypass_share_10b_pct": 100.0
+      },
+      "New Zealand & Oceania": {
+        "baseline_pd": 0.0,
+        "spend_10b_usd": 0.0,
+        "pd_avoided_10b": 0.0,
+        "pct_own_pd_avoided_10b": 0.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 0,
+        "bypass_share_10b_pct": 0.0
+      },
+      "Other Regions": {
+        "baseline_pd": 4386658.6741239065,
+        "spend_10b_usd": 3430533805.0,
+        "pd_avoided_10b": 4167325.7404177114,
+        "pct_own_pd_avoided_10b": 95.00000000000001,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 1196,
+        "bypass_share_10b_pct": 100.0
+      },
+      "Southeast Asia & Maritime": {
+        "baseline_pd": 6312427.682299747,
+        "spend_10b_usd": 870834460.0,
+        "pd_avoided_10b": 5996806.29818476,
+        "pct_own_pd_avoided_10b": 95.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 208,
+        "bypass_share_10b_pct": 100.0
+      }
+    },
+    "top_10_countries_at_10B": [
+      {
+        "iso3": "PHL",
+        "income_group": "Upper middle income",
+        "spend_10b_usd": 192195600.0,
+        "pd_avoided_10b": 3666378.3209167593,
+        "pct_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 38
+      },
+      {
+        "iso3": "NPL",
+        "income_group": "Lower middle income",
+        "spend_10b_usd": 68045770.0,
+        "pd_avoided_10b": 1541209.7363013835,
+        "pct_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 15
+      },
+      {
+        "iso3": "AFG",
+        "income_group": "Low income",
+        "spend_10b_usd": 123911010.0,
+        "pd_avoided_10b": 1522978.9334878994,
+        "pct_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 48
+      },
+      {
+        "iso3": "COD",
+        "income_group": "Low income",
+        "spend_10b_usd": 225973980.0,
+        "pd_avoided_10b": 1512291.3392842624,
+        "pct_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 86
+      },
+      {
+        "iso3": "BGD",
+        "income_group": "Lower middle income",
+        "spend_10b_usd": 248275690.0,
+        "pd_avoided_10b": 1429544.5744711517,
+        "pct_pd_avoided_10b": 95.00000000000001,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 62
+      },
+      {
+        "iso3": "ETH",
+        "income_group": "Low income",
+        "spend_10b_usd": 47893635.0,
+        "pd_avoided_10b": 1259555.929335645,
+        "pct_pd_avoided_10b": 95.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 18
+      },
+      {
+        "iso3": "KGZ",
+        "income_group": "Lower middle income",
+        "spend_10b_usd": 62173995.0,
+        "pd_avoided_10b": 992252.943825489,
+        "pct_pd_avoided_10b": 95.0,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 19
+      },
+      {
+        "iso3": "TJK",
+        "income_group": "Lower middle income",
+        "spend_10b_usd": 70044715.0,
+        "pd_avoided_10b": 967974.9603004165,
+        "pct_pd_avoided_10b": 95.00000000000001,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 18
+      },
+      {
+        "iso3": "MYS",
+        "income_group": "Upper middle income",
+        "spend_10b_usd": 189839500.0,
+        "pd_avoided_10b": 868533.1926404358,
+        "pct_pd_avoided_10b": 94.99999999999999,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 48
+      },
+      {
+        "iso3": "MDG",
+        "income_group": "Low income",
+        "spend_10b_usd": 64849410.0,
+        "pd_avoided_10b": 825749.8694186411,
+        "pct_pd_avoided_10b": 94.99999999999997,
+        "n_stabilize_10b": 0,
+        "n_bypass_10b": 22
+      }
+    ],
+    "runtime_sec": 10.98
+  },
+  "future": {
+    "seed": 20261204,
+    "n_countries": 214,
+    "n_ar6_regions": 44,
+    "baseline_gwl_c": 0.8,
+    "beta_central": 1.5,
+    "beta_sensitivity": [
+      1.0,
+      2.2
+    ],
+    "global_baseline_decomposition": {
+      "total_road_km": 17530855.09068565,
+      "rf_val_km": 55907.72523738126,
+      "eq_val_km": 14839.91467612637,
+      "dual_val_km": 70747.63991350762,
+      "rf_share_pct": 79.02415586686868,
+      "eq_share_pct": 20.975844133131332
+    },
+    "scenarios": {
+      "ssp245_2050": {
+        "ssp": "SSP2-4.5",
+        "year": 2050,
+        "gwl_c": 2.0,
+        "dt_above_1980_2018_c": 1.2,
+        "rf_val_km_base": 55907.72523738126,
+        "eq_val_km_fixed": 14839.91467612637,
+        "dual_val_km_base": 70747.63991350762,
+        "rf_val_km_future_med": 63568.96810153803,
+        "dual_val_km_future_med": 78408.8827776644,
+        "rf_escalation_pct_med": 13.703370744610936,
+        "dual_escalation_pct_med": 10.828973056236249,
+        "dual_escalation_pct_gcm_iqr": [
+          7.047413581858886,
+          15.074448624871655
+        ],
+        "dual_escalation_pct_beta_1p0_to_2p2": [
+          7.059558689432133,
+          16.39274472623698
+        ],
+        "base_iso_pop_500k": 2501342.0532473447,
+        "future_iso_pop_500k_med": 2780188.652317988,
+        "add_iso_pop_500k_med": 278846.59907064354,
+        "add_iso_pop_500k_gcm_iqr": [
+          180497.1596352756,
+          394460.1882108436
+        ],
+        "add_iso_pop_500k_beta_range": [
+          182013.76992040314,
+          421327.92234148644
+        ],
+        "iso_pop_escalation_pct_med": 11.147879543648719,
+        "base_iso_person_days_500k": 23596015.10851416,
+        "future_iso_person_days_500k_med": 26220481.50327827,
+        "add_iso_person_days_500k_med": 2624466.3947641104,
+        "add_iso_person_days_500k_gcm_iqr": [
+          1686476.3691562936,
+          3716307.3201941513
+        ],
+        "add_iso_person_days_500k_beta_range": [
+          1712508.1673176065,
+          3967439.504883863
+        ],
+        "iso_pd_escalation_pct_med": 11.122498365485125
+      },
+      "ssp245_2080": {
+        "ssp": "SSP2-4.5",
+        "year": 2080,
+        "gwl_c": 2.7,
+        "dt_above_1980_2018_c": 1.9000000000000001,
+        "rf_val_km_base": 55907.72523738126,
+        "eq_val_km_fixed": 14839.91467612637,
+        "dual_val_km_base": 70747.63991350762,
+        "rf_val_km_future_med": 68527.77344945396,
+        "dual_val_km_future_med": 83367.68812558033,
+        "rf_escalation_pct_med": 22.57299533917476,
+        "dual_escalation_pct_med": 17.838119020650474,
+        "dual_escalation_pct_gcm_iqr": [
+          11.46620384564116,
+          25.185858050032092
+        ],
+        "dual_escalation_pct_beta_1p0_to_2p2": [
+          11.473488000532784,
+          27.528791457999464
+        ],
+        "base_iso_pop_500k": 2501342.0532473447,
+        "future_iso_pop_500k_med": 2959597.274935888,
+        "add_iso_pop_500k_med": 458255.22168854345,
+        "add_iso_pop_500k_gcm_iqr": [
+          293061.71414321195,
+          657544.5297439946
+        ],
+        "add_iso_pop_500k_beta_range": [
+          295379.089495942,
+          704916.796919459
+        ],
+        "iso_pop_escalation_pct_med": 18.320374100520066,
+        "base_iso_person_days_500k": 23596015.10851416,
+        "future_iso_person_days_500k_med": 27911728.963191092,
+        "add_iso_person_days_500k_med": 4315713.854676932,
+        "add_iso_person_days_500k_gcm_iqr": [
+          2739190.303776391,
+          6200491.096400313
+        ],
+        "add_iso_person_days_500k_beta_range": [
+          2780228.082704883,
+          6644270.442043584
+        ],
+        "iso_pd_escalation_pct_med": 18.29001140586527
+      },
+      "ssp585_2050": {
+        "ssp": "SSP5-8.5",
+        "year": 2050,
+        "gwl_c": 2.4,
+        "dt_above_1980_2018_c": 1.5999999999999999,
+        "rf_val_km_base": 55907.72523738126,
+        "eq_val_km_fixed": 14839.91467612637,
+        "dual_val_km_base": 70747.63991350762,
+        "rf_val_km_future_med": 66355.69940495031,
+        "dual_val_km_future_med": 81195.61408107668,
+        "rf_escalation_pct_med": 18.68788995296715,
+        "dual_escalation_pct_med": 14.767947284661664,
+        "dual_escalation_pct_gcm_iqr": [
+          9.543481676250694,
+          20.723777732925978
+        ],
+        "dual_escalation_pct_beta_1p0_to_2p2": [
+          9.554035748318594,
+          22.601469901216962
+        ],
+        "base_iso_pop_500k": 2501342.0532473447,
+        "future_iso_pop_500k_med": 2881115.8960973658,
+        "add_iso_pop_500k_med": 379773.8428500211,
+        "add_iso_pop_500k_gcm_iqr": [
+          244139.17195012886,
+          541601.1272251508
+        ],
+        "add_iso_pop_500k_beta_range": [
+          246122.03308734205,
+          579699.233716195
+        ],
+        "iso_pop_escalation_pct_med": 15.18280326183231,
+        "base_iso_person_days_500k": 23596015.10851416,
+        "future_iso_person_days_500k_med": 27171647.47275114,
+        "add_iso_person_days_500k_med": 3575632.3642369807,
+        "add_iso_person_days_500k_gcm_iqr": [
+          2281570.7174527682,
+          5105151.447044428
+        ],
+        "add_iso_person_days_500k_beta_range": [
+          2316202.5551491827,
+          5461703.8798776865
+        ],
+        "iso_pd_escalation_pct_med": 15.153543290226084
+      },
+      "ssp585_2080": {
+        "ssp": "SSP5-8.5",
+        "year": 2080,
+        "gwl_c": 4.4,
+        "dt_above_1980_2018_c": 3.6000000000000005,
+        "rf_val_km_base": 55907.72523738126,
+        "eq_val_km_fixed": 14839.91467612637,
+        "dual_val_km_base": 70747.63991350762,
+        "rf_val_km_future_med": 82290.6584357091,
+        "dual_val_km_future_med": 97130.57311183546,
+        "rf_escalation_pct_med": 47.19013890532534,
+        "dual_escalation_pct_med": 37.291608922336124,
+        "dual_escalation_pct_gcm_iqr": [
+          23.236125047318335,
+          54.58822596835824
+        ],
+        "dual_escalation_pct_beta_1p0_to_2p2": [
+          23.186062575948956,
+          60.464716701233066
+        ],
+        "base_iso_pop_500k": 2501342.0532473447,
+        "future_iso_pop_500k_med": 3453146.422726623,
+        "add_iso_pop_500k_med": 951804.3694792781,
+        "add_iso_pop_500k_gcm_iqr": [
+          590661.8264465104,
+          1415256.9317462142
+        ],
+        "add_iso_pop_500k_beta_range": [
+          594577.0317506101,
+          1531453.4671096965
+        ],
+        "iso_pop_escalation_pct_med": 38.05174779049537,
+        "base_iso_person_days_500k": 23596015.10851416,
+        "future_iso_person_days_500k_med": 32574747.543814387,
+        "add_iso_person_days_500k_med": 8978732.435300227,
+        "add_iso_person_days_500k_gcm_iqr": [
+          5525971.5175621435,
+          13378966.990008168
+        ],
+        "add_iso_person_days_500k_beta_range": [
+          5602160.015306983,
+          14474009.646648787
+        ],
+        "iso_pd_escalation_pct_med": 38.05190153510466
+      }
+    },
+    "pyro_and_heat_cascades_global": [
+      {
+        "level": "high",
+        "km": 17530855.090685654,
+        "km_ls": 1239812.5622458807,
+        "km_wf": 12727501.924682986,
+        "km_ht": 3082365.309380946,
+        "km_ls_wf": 837080.9908261554,
+        "km_ls_ht": 39336.60164939004,
+        "km_ls_dr": 647355.7163902165,
+        "km_ls_wf_dr": 437774.79276952177,
+        "km_ls_wf_ht": 27750.868083440524,
+        "total_road_km": 17530855.09068565,
+        "ls_wf_expected_indep_km": 900111.0721983288,
+        "ls_wf_enrichment": 0.9299752182603022,
+        "ls_ht_expected_indep_km": 217990.23562928455,
+        "ls_ht_enrichment": 0.1804512093664878
+      },
+      {
+        "level": "material",
+        "km": 17530855.09068565,
+        "km_ls": 2523417.19855922,
+        "km_wf": 15653642.252664633,
+        "km_ht": 10933285.940067492,
+        "km_ls_wf": 2269895.885895013,
+        "km_ls_ht": 969370.3777826558,
+        "km_ls_dr": 2069557.2716636292,
+        "km_ls_wf_dr": 1861646.973512743,
+        "km_ls_wf_ht": 866585.978677452,
+        "total_road_km": 17530855.09068565,
+        "ls_wf_expected_indep_km": 2253208.407469776,
+        "ls_wf_enrichment": 1.0074060962891471,
+        "ls_ht_expected_indep_km": 1573753.3414779354,
+        "ls_ht_enrichment": 0.6159608067121277
+      },
+      {
+        "level": "presence",
+        "km": 17530855.090685654,
+        "km_ls": 17456044.707460932,
+        "km_wf": 16435251.160823412,
+        "km_ht": 17529542.510827962,
+        "km_ls_wf": 16376045.338405859,
+        "km_ls_ht": 17456044.589734986,
+        "km_ls_dr": 17393333.578267287,
+        "km_ls_wf_dr": 16331485.110087212,
+        "km_ls_wf_ht": 16376045.220679913,
+        "total_road_km": 17530855.09068565,
+        "ls_wf_expected_indep_km": 16365116.108575508,
+        "ls_wf_enrichment": 1.0006678369867859,
+        "ls_ht_expected_indep_km": 17454737.728847545,
+        "ls_ht_enrichment": 1.0000748714135808
+      }
+    ],
+    "latitude_belts_cascades": [
+      {
+        "belt": "cryosphere_gt55N",
+        "level": "high",
+        "km_ls": 23673.997055472366,
+        "km_wf": 782076.1479627291,
+        "km_ht": 0.0,
+        "km_ls_wf": 7219.008579973261,
+        "km_ls_ht": 0.0,
+        "km_ls_wf_dr": 2723.164106675724,
+        "belt_total_road_km": 1920655.0507545357
+      },
+      {
+        "belt": "cryosphere_gt55N",
+        "level": "material",
+        "km_ls": 65194.941445849574,
+        "km_wf": 1509684.9167689816,
+        "km_ht": 65888.17746977312,
+        "km_ls_wf": 35554.61055091086,
+        "km_ls_ht": 178.74036199496274,
+        "km_ls_wf_dr": 30509.96230698346,
+        "belt_total_road_km": 1920655.0507545357
+      },
+      {
+        "belt": "cryosphere_gt55N",
+        "level": "presence",
+        "km_ls": 1910912.1679200586,
+        "km_wf": 1908060.1979597341,
+        "km_ht": 1920600.2838856345,
+        "km_ls_wf": 1898931.0929681382,
+        "km_ls_ht": 1910912.0722006124,
+        "km_ls_wf_dr": 1898912.8369314685,
+        "belt_total_road_km": 1920655.0507545357
+      },
+      {
+        "belt": "high_mountain_25N_45N",
+        "level": "high",
+        "km_ls": 643313.752541007,
+        "km_wf": 5468549.099168745,
+        "km_ht": 2417934.9048174806,
+        "km_ls_wf": 428147.81724609237,
+        "km_ls_ht": 22109.522119233956,
+        "km_ls_wf_dr": 220440.84434781503,
+        "belt_total_road_km": 7201617.731601554
+      },
+      {
+        "belt": "high_mountain_25N_45N",
+        "level": "material",
+        "km_ls": 1301703.124481897,
+        "km_wf": 6467111.386039613,
+        "km_ht": 5741616.864355459,
+        "km_ls_wf": 1208174.6513524635,
+        "km_ls_ht": 637748.0093200444,
+        "km_ls_wf_dr": 990097.5461159921,
+        "belt_total_road_km": 7201617.731601554
+      },
+      {
+        "belt": "high_mountain_25N_45N",
+        "level": "presence",
+        "km_ls": 7168944.17877363,
+        "km_wf": 6505409.464156848,
+        "km_ht": 7200454.167498463,
+        "km_ls_wf": 6480670.062189359,
+        "km_ls_ht": 7168944.17877363,
+        "km_ls_wf_dr": 6477890.07054811,
+        "belt_total_road_km": 7201617.731601554
+      },
+      {
+        "belt": "other_lat",
+        "level": "high",
+        "km_ls": 272057.3346995479,
+        "km_wf": 3135150.481838387,
+        "km_ht": 7684.211377102333,
+        "km_ls_wf": 187331.1678138205,
+        "km_ls_ht": 15.006786640602844,
+        "km_ls_wf_dr": 93156.20273780313,
+        "belt_total_road_km": 4179331.096601036
+      },
+      {
+        "belt": "other_lat",
+        "level": "material",
+        "km_ls": 547412.5772040784,
+        "km_wf": 3851318.942386696,
+        "km_ht": 2199499.993510692,
+        "km_ls_wf": 493302.82522839674,
+        "km_ls_ht": 98075.92672565843,
+        "km_ls_wf_dr": 406673.6040236588,
+        "belt_total_road_km": 4179331.096601036
+      },
+      {
+        "belt": "other_lat",
+        "level": "presence",
+        "km_ls": 4161101.5765002323,
+        "km_wf": 4004933.6501728348,
+        "km_ht": 4179329.415133109,
+        "km_ls_wf": 3989155.636168972,
+        "km_ls_ht": 4161101.5544937323,
+        "km_ls_wf_dr": 3989127.213468678,
+        "belt_total_road_km": 4179331.096601036
+      },
+      {
+        "belt": "tropics_25S_25N",
+        "level": "high",
+        "km_ls": 300767.47794985346,
+        "km_wf": 3341726.195713125,
+        "km_ht": 656746.1931863633,
+        "km_ls_wf": 214382.99718626932,
+        "km_ls_ht": 17212.072743515477,
+        "km_ls_wf_dr": 121454.5815772279,
+        "belt_total_road_km": 4229251.211728526
+      },
+      {
+        "belt": "tropics_25S_25N",
+        "level": "material",
+        "km_ls": 609106.5554273949,
+        "km_wf": 3825527.007469342,
+        "km_ht": 2926280.904731569,
+        "km_ls_wf": 532863.7987632415,
+        "km_ls_ht": 233367.70137495792,
+        "km_ls_wf_dr": 434365.86106610845,
+        "belt_total_road_km": 4229251.211728526
+      },
+      {
+        "belt": "tropics_25S_25N",
+        "level": "presence",
+        "km_ls": 4215086.78426701,
+        "km_wf": 4016847.848533996,
+        "km_ht": 4229158.644310756,
+        "km_ls_wf": 4007288.5470793894,
+        "km_ls_ht": 4215086.78426701,
+        "km_ls_wf_dr": 3965554.9891389553,
+        "belt_total_road_km": 4229251.211728526
+      }
+    ],
+    "latitude_belts_b7_exposed_km": [
+      {
+        "belt": "cryosphere_gt55N",
+        "eq": 105785.73706636153,
+        "rf_mean": 62970.35553457458,
+        "rf_median": 62548.491336520674
+      },
+      {
+        "belt": "high_mountain_25N_45N",
+        "eq": 2832451.5434801956,
+        "rf_mean": 1294067.0871261442,
+        "rf_median": 1083781.2874457992
+      },
+      {
+        "belt": "other_lat",
+        "eq": 1481566.8571223123,
+        "rf_mean": 481633.88846272166,
+        "rf_median": 471480.47984752734
+      },
+      {
+        "belt": "tropics_25S_25N",
+        "eq": 1170838.7987294125,
+        "rf_mean": 738111.7408307324,
+        "rf_median": 520860.7390594304
+      }
+    ],
+    "latitude_belts_b7_val_km": [
+      {
+        "belt": "cryosphere_gt55N",
+        "eq": 40.308549287681416,
+        "rf_mean": 684.4529289536054,
+        "rf_median": 664.7971936947226
+      },
+      {
+        "belt": "high_mountain_25N_45N",
+        "eq": 9996.064813922812,
+        "rf_mean": 22095.9272806862,
+        "rf_median": 15450.716494724398
+      },
+      {
+        "belt": "other_lat",
+        "eq": 2169.3239222560346,
+        "rf_mean": 6170.777782562611,
+        "rf_median": 6024.874627951899
+      },
+      {
+        "belt": "tropics_25S_25N",
+        "eq": 2634.2173906598396,
+        "rf_mean": 26956.56724517884,
+        "rf_median": 9480.869212671334
+      }
+    ],
+    "top_15_pyro_geomorphic_countries_material": [
+      {
+        "iso3": "CHN",
+        "income_group": "Upper middle income",
+        "km_ls": 527873.056059109,
+        "km_wf": 2816345.4877665816,
+        "km_ls_wf": 515581.20018649625,
+        "km_ls_wf_dr": 403804.4589518255,
+        "km_ls_ht": 228060.9491960703,
+        "ls_wf_enrichment": 1.0252078649090073
+      },
+      {
+        "iso3": "TUR",
+        "income_group": "Upper middle income",
+        "km_ls": 188746.22541096038,
+        "km_wf": 351659.0721689925,
+        "km_ls_wf": 182668.64383441926,
+        "km_ls_wf_dr": 167224.54899108002,
+        "km_ls_ht": 68735.48936826336,
+        "ls_wf_enrichment": 0.9919987026882863
+      },
+      {
+        "iso3": "IND",
+        "income_group": "Lower middle income",
+        "km_ls": 124633.82356564328,
+        "km_wf": 1267302.6113044438,
+        "km_ls_wf": 123274.83532673233,
+        "km_ls_wf_dr": 102113.06321547364,
+        "km_ls_ht": 79416.1226205139,
+        "ls_wf_enrichment": 0.9932447964761308
+      },
+      {
+        "iso3": "USA",
+        "income_group": "High income",
+        "km_ls": 123991.30347524524,
+        "km_wf": 2355748.430211566,
+        "km_ls_wf": 118311.33846344973,
+        "km_ls_wf_dr": 91480.97947734085,
+        "km_ls_ht": 54534.51773519165,
+        "ls_wf_enrichment": 0.9762192222660694
+      },
+      {
+        "iso3": "JPN",
+        "income_group": "High income",
+        "km_ls": 149729.25032992367,
+        "km_wf": 290202.6460172174,
+        "km_ls_wf": 112301.40291685457,
+        "km_ls_wf_dr": 105638.0130643456,
+        "km_ls_ht": 108872.86180581035,
+        "ls_wf_enrichment": 0.9419572725558283
+      },
+      {
+        "iso3": "PER",
+        "income_group": "Upper middle income",
+        "km_ls": 98165.22647894261,
+        "km_wf": 137886.81879772013,
+        "km_ls_wf": 94532.66296093272,
+        "km_ls_wf_dr": 72139.28340337369,
+        "km_ls_ht": 6357.332999078797,
+        "ls_wf_enrichment": 1.0103125581787054
+      },
+      {
+        "iso3": "MEX",
+        "income_group": "Upper middle income",
+        "km_ls": 88332.75127059245,
+        "km_wf": 325867.53038522427,
+        "km_ls_wf": 87943.20197928579,
+        "km_ls_wf_dr": 83419.33792519344,
+        "km_ls_ht": 31239.2755673169,
+        "ls_wf_enrichment": 1.0057187032549042
+      },
+      {
+        "iso3": "ITA",
+        "income_group": "High income",
+        "km_ls": 80278.1385663898,
+        "km_wf": 216024.471875037,
+        "km_ls_wf": 72716.53632556918,
+        "km_ls_wf_dr": 60278.32108652788,
+        "km_ls_ht": 20035.905053080554,
+        "ls_wf_enrichment": 0.9777715301279178
+      },
+      {
+        "iso3": "FRA",
+        "income_group": "High income",
+        "km_ls": 61611.91671349091,
+        "km_wf": 470186.07450098847,
+        "km_ls_wf": 59519.68551223259,
+        "km_ls_wf_dr": 42637.98633104596,
+        "km_ls_ht": 4733.311494386283,
+        "ls_wf_enrichment": 0.9779796322784351
+      },
+      {
+        "iso3": "IRN",
+        "income_group": "Upper middle income",
+        "km_ls": 68434.38504553576,
+        "km_wf": 160803.9227936945,
+        "km_ls_wf": 49728.551284484114,
+        "km_ls_wf_dr": 21212.134676033646,
+        "km_ls_ht": 23363.154426518235,
+        "ls_wf_enrichment": 1.1997243174447931
+      },
+      {
+        "iso3": "ESP",
+        "income_group": "High income",
+        "km_ls": 46619.76054069659,
+        "km_wf": 219409.53301072348,
+        "km_ls_wf": 43031.68819147126,
+        "km_ls_wf_dr": 35855.86608431516,
+        "km_ls_ht": 5561.965677460535,
+        "ls_wf_enrichment": 0.9960811911797681
+      },
+      {
+        "iso3": "BRA",
+        "income_group": "Upper middle income",
+        "km_ls": 43621.59377773499,
+        "km_wf": 693125.1675902786,
+        "km_ls_wf": 42588.39430384102,
+        "km_ls_wf_dr": 40494.011795007566,
+        "km_ls_ht": 20134.46306573904,
+        "ls_wf_enrichment": 1.030442682258683
+      },
+      {
+        "iso3": "AFG",
+        "income_group": "Low income",
+        "km_ls": 41723.38357766892,
+        "km_wf": 89451.70982662302,
+        "km_ls_wf": 41204.78107662463,
+        "km_ls_wf_dr": 35242.087380872435,
+        "km_ls_ht": 5341.902695815273,
+        "ls_wf_enrichment": 1.1899533429227627
+      },
+      {
+        "iso3": "VNM",
+        "income_group": "Upper middle income",
+        "km_ls": 38240.181794577904,
+        "km_wf": 128575.02608612257,
+        "km_ls_wf": 36990.51067120929,
+        "km_ls_wf_dr": 28441.05615679767,
+        "km_ls_ht": 28439.090575281225,
+        "ls_wf_enrichment": 1.0249881237401346
+      },
+      {
+        "iso3": "KOR",
+        "income_group": "High income",
+        "km_ls": 35945.35882727036,
+        "km_wf": 103331.84572998712,
+        "km_ls_wf": 34397.25206364719,
+        "km_ls_wf_dr": 31214.71747564378,
+        "km_ls_ht": 31953.45523800276,
+        "ls_wf_enrichment": 1.0284045425380874
+      }
+    ],
+    "top_10_ar6_regions_ssp585_2080": [
+      {
+        "ar6": "EAS",
+        "ar6_name": "E.Asia",
+        "dual_val_km": 13409.236725182725,
+        "dual_val_km_fut_med": 18723.68594296206,
+        "dual_escalation_pct_med": 39.63274962398664,
+        "eq_tectonic_share_base_pct": 23.243978464808983,
+        "add_iso_pd_500k_med": 293901.4520504741
+      },
+      {
+        "ar6": "SAS",
+        "ar6_name": "S.Asia",
+        "dual_val_km": 11297.49081988242,
+        "dual_val_km_fut_med": 17148.804699233242,
+        "dual_escalation_pct_med": 51.79303946902185,
+        "eq_tectonic_share_base_pct": 6.388478719288513,
+        "add_iso_pd_500k_med": 1583019.3591544977
+      },
+      {
+        "ar6": "SEA",
+        "ar6_name": "S.E.Asia",
+        "dual_val_km": 10152.222566156728,
+        "dual_val_km_fut_med": 14928.628728109474,
+        "dual_escalation_pct_med": 47.04788661623012,
+        "eq_tectonic_share_base_pct": 2.332269379999112,
+        "add_iso_pd_500k_med": 3063087.3123367787
+      },
+      {
+        "ar6": "MED",
+        "ar6_name": "Mediterranean",
+        "dual_val_km": 6582.640064952882,
+        "dual_val_km_fut_med": 7792.2654790997085,
+        "dual_escalation_pct_med": 18.37599203679815,
+        "eq_tectonic_share_base_pct": 38.123293677977934,
+        "add_iso_pd_500k_med": 4768.61131981061
+      },
+      {
+        "ar6": "TIB",
+        "ar6_name": "Tibetan-Plateau",
+        "dual_val_km": 4110.9005184278685,
+        "dual_val_km_fut_med": 5774.56149424294,
+        "dual_escalation_pct_med": 40.469502201705076,
+        "eq_tectonic_share_base_pct": 25.943483391041593,
+        "add_iso_pd_500k_med": 621665.3213966822
+      },
+      {
+        "ar6": "WCA",
+        "ar6_name": "W.C.Asia",
+        "dual_val_km": 3590.1829808835196,
+        "dual_val_km_fut_med": 4247.358189845779,
+        "dual_escalation_pct_med": 18.304783139508196,
+        "eq_tectonic_share_base_pct": 57.109348466413046,
+        "add_iso_pd_500k_med": 513034.39424777
+      },
+      {
+        "ar6": "ECA",
+        "ar6_name": "E.C.Asia",
+        "dual_val_km": 2725.7455817697814,
+        "dual_val_km_fut_med": 3699.8802713866266,
+        "dual_escalation_pct_med": 35.738283724350964,
+        "eq_tectonic_share_base_pct": 31.817185194469076,
+        "add_iso_pd_500k_med": 21735.553480681097
+      },
+      {
+        "ar6": "NWS",
+        "ar6_name": "N.W.South-America",
+        "dual_val_km": 2204.0976371913744,
+        "dual_val_km_fut_med": 2917.039854078628,
+        "dual_escalation_pct_med": 32.34621755666587,
+        "eq_tectonic_share_base_pct": 30.122739696835588,
+        "add_iso_pd_500k_med": 271697.9391677402
+      },
+      {
+        "ar6": "WCE",
+        "ar6_name": "West&Central-Europe",
+        "dual_val_km": 2122.0366514091475,
+        "dual_val_km_fut_med": 2915.5914596154225,
+        "dual_escalation_pct_med": 37.395904904814515,
+        "eq_tectonic_share_base_pct": 1.8193900046058469,
+        "add_iso_pd_500k_med": 842.6404250286951
+      },
+      {
+        "ar6": "NCA",
+        "ar6_name": "N.Central-America",
+        "dual_val_km": 2469.6493735022427,
+        "dual_val_km_fut_med": 2914.2779502305402,
+        "dual_escalation_pct_med": 18.003712652446843,
+        "eq_tectonic_share_base_pct": 42.997435780710205,
+        "add_iso_pd_500k_med": 17888.50932038184
+      }
+    ],
+    "runtime_sec": 12.42
+  },
+  "validation": {
+    "seed": 20261205,
+    "n_countries_b7": 214,
+    "n_tiles_b7": 246,
+    "cross_layer_country_214": {
+      "rf_mean_vs_rf_median": {
+        "spearman_rho": 0.8652302994943889,
+        "p_value": 1.7173953920349457e-65,
+        "mean_abs_rank_shift": 20.507614213197968,
+        "median_abs_rank_shift": 14.0
+      },
+      "rf_mean_vs_eq": {
+        "spearman_rho": 0.5682491174810066,
+        "p_value": 1.067290424839926e-19,
+        "mean_abs_rank_shift": 42.07920792079208,
+        "median_abs_rank_shift": 30.0
+      },
+      "rf_mean_vs_th_material_share": {
+        "spearman_rho": 0.8459632834819083,
+        "p_value": 8.27791174362668e-60,
+        "mean_abs_rank_shift": 21.979899497487438,
+        "median_abs_rank_shift": 12.0
+      },
+      "rf_mean_vs_th_mean_rank": {
+        "spearman_rho": 0.827781331661325,
+        "p_value": 4.054060051311199e-55,
+        "mean_abs_rank_shift": 23.822429906542055,
+        "median_abs_rank_shift": 12.0
+      },
+      "rf_median_vs_th_material_share": {
+        "spearman_rho": 0.9289628609677054,
+        "p_value": 1.8695142969340067e-93,
+        "mean_abs_rank_shift": 13.702564102564102,
+        "median_abs_rank_shift": 9.0
+      },
+      "eq_vs_th_material_share": {
+        "spearman_rho": 0.743403565333444,
+        "p_value": 6.825802709561843e-39,
+        "mean_abs_rank_shift": 32.303030303030305,
+        "median_abs_rank_shift": 24.5
+      },
+      "dual_rf_eq_vs_th_material_share": {
+        "spearman_rho": 0.875691700260945,
+        "p_value": 5.853581232054608e-69,
+        "mean_abs_rank_shift": 20.396039603960396,
+        "median_abs_rank_shift": 12.5
+      }
+    },
+    "cross_layer_tile_246": {
+      "rf_mean_vs_rf_median": {
+        "spearman_rho": 0.9160821361583789,
+        "p_value": 8.133740125859942e-99
+      },
+      "rf_mean_vs_eq": {
+        "spearman_rho": 0.6598143123740061,
+        "p_value": 4.0062138987832916e-32
+      },
+      "rf_mean_vs_th_material_share": {
+        "spearman_rho": 0.8916527334364761,
+        "p_value": 6.019962949640478e-86
+      },
+      "rf_mean_vs_th_mean_rank": {
+        "spearman_rho": 0.858859861572683,
+        "p_value": 7.563263336211078e-73
+      },
+      "rf_median_vs_th_material_share": {
+        "spearman_rho": 0.9469892076170566,
+        "p_value": 2.5471158089107126e-122
+      },
+      "eq_vs_th_material_share": {
+        "spearman_rho": 0.815493022913175,
+        "p_value": 7.020939708022408e-60
+      },
+      "dual_rf_eq_vs_th_material_share": {
+        "spearman_rho": 0.9267102857899123,
+        "p_value": 1.0554035837600266e-105
+      }
+    },
+    "layer_coverage_gaps": {
+      "rf_mean": {
+        "global_nodata_pct": 0.002030856927902494,
+        "n_countries_zero_exposure": 17,
+        "n_countries_gt50pct_nodata": 0,
+        "n_tiles_gt50pct_nodata": 2
+      },
+      "rf_median": {
+        "global_nodata_pct": 0.002030856927902494,
+        "n_countries_zero_exposure": 22,
+        "n_countries_gt50pct_nodata": 0,
+        "n_tiles_gt50pct_nodata": 2
+      },
+      "eq": {
+        "global_nodata_pct": 68.10969626137256,
+        "n_countries_zero_exposure": 43,
+        "n_countries_gt50pct_nodata": 120,
+        "n_tiles_gt50pct_nodata": 176
+      },
+      "th": {
+        "global_nodata_pct": 0.42673550627013696,
+        "n_countries_zero_exposure": 19,
+        "n_countries_gt50pct_nodata": 2,
+        "n_tiles_gt50pct_nodata": 4
+      }
+    },
+    "terrain_segregation_material": {
+      "fluvial_flood": {
+        "km_coexposed": 58598.573139528045,
+        "km_expected_indep": 189127.2997961726,
+        "enrichment_ratio": 0.3098366719277505
+      },
+      "coastal_flood": {
+        "km_coexposed": 1899.6621132005969,
+        "km_expected_indep": 15906.230923143296,
+        "enrichment_ratio": 0.1194288026107191
+      },
+      "wildfire": {
+        "km_coexposed": 2269895.885895013,
+        "km_expected_indep": 2253208.407469776,
+        "enrichment_ratio": 1.0074060962891471
+      },
+      "extreme_heat": {
+        "km_coexposed": 969370.3777826556,
+        "km_expected_indep": 1573753.3414779354,
+        "enrichment_ratio": 0.6159608067121277
+      },
+      "drought": {
+        "km_coexposed": 2069557.2716636292,
+        "km_expected_indep": 1928175.491084896,
+        "enrichment_ratio": 1.073324124921422
+      },
+      "river_flood_glofris": {
+        "km_coexposed": 77987.89673837602,
+        "km_expected_indep": 89985.48386208832,
+        "enrichment_ratio": 0.8666719718693762
+      }
+    },
+    "country_level_segregation_material": {
+      "fluvial_flood": {
+        "n_countries_both_gt10km": 151,
+        "median_country_enrichment": 0.36423783253350256,
+        "pct_countries_segregated_lt_1": 86.09271523178808
+      },
+      "coastal_flood": {
+        "n_countries_both_gt10km": 76,
+        "median_country_enrichment": 0.03824518167565591,
+        "pct_countries_segregated_lt_1": 98.68421052631578
+      },
+      "wildfire": {
+        "n_countries_both_gt10km": 160,
+        "median_country_enrichment": 1.0000000000000007,
+        "pct_countries_segregated_lt_1": 45.625
+      },
+      "river_flood_glofris": {
+        "n_countries_both_gt10km": 142,
+        "median_country_enrichment": 0.6709265344988086,
+        "pct_countries_segregated_lt_1": 66.19718309859155
+      }
+    },
+    "completeness_audit_188_countries": {
+      "n_countries_matched": 184,
+      "spearman_completeness_vs_landslide_rate": 0.014562050064990215,
+      "spearman_p": 0.8444586872920962,
+      "by_income_group": {
+        "High income": {
+          "n_countries": 65,
+          "median_overture_to_grip14_ratio": 1.1173778476403289,
+          "iqr_ratio": [
+            0.7128703985430875,
+            1.3397492804835849
+          ],
+          "n_high_landslide": 12,
+          "high_landslide_median_ratio": 1.0770967041875745,
+          "mean_dual_rate": 0.0031755193281615118
+        },
+        "Low income": {
+          "n_countries": 25,
+          "median_overture_to_grip14_ratio": 0.4658692328651376,
+          "iqr_ratio": [
+            0.286306952193277,
+            0.6763318970873319
+          ],
+          "n_high_landslide": 3,
+          "high_landslide_median_ratio": 0.2411157955427734,
+          "mean_dual_rate": 0.0021887841600169173
+        },
+        "Lower middle income": {
+          "n_countries": 45,
+          "median_overture_to_grip14_ratio": 0.5275574340363938,
+          "iqr_ratio": [
+            0.355329399699771,
+            1.1216778026257677
+          ],
+          "n_high_landslide": 15,
+          "high_landslide_median_ratio": 0.6939336331433694,
+          "mean_dual_rate": 0.008246169537208416
+        },
+        "Upper middle income": {
+          "n_countries": 49,
+          "median_overture_to_grip14_ratio": 0.5758291841216919,
+          "iqr_ratio": [
+            0.3009956363807262,
+            1.186786901928892
+          ],
+          "n_high_landslide": 16,
+          "high_landslide_median_ratio": 0.6062380413097098,
+          "mean_dual_rate": 0.005361967315537146
+        }
+      },
+      "burden_gdp_pc_elasticity_unadjusted": -0.6887398392340883,
+      "burden_gdp_pc_elasticity_completeness_controlled": -0.7911060852684719,
+      "completeness_control_coef": 0.41233681862051985,
+      "raw_dual_val_km_188": 67200.72067415636,
+      "completeness_upper_bound_dual_val_km_188": 83611.12317149807,
+      "undermapping_upside_exposure_pct": 24.41997992389496,
+      "raw_iso_person_days_188": 23596015.108514156,
+      "completeness_upper_bound_iso_person_days_188": 40367705.144865826,
+      "undermapping_upside_isolation_pct": 71.0784849018847
+    },
+    "spatial_block_cv": {
+      "landslide_gdp_burden_in_sample": {
+        "n": 173,
+        "r2": 0.6899374496330426,
+        "rmse": 0.4483243886961049,
+        "mae": 0.33012593080326935,
+        "spearman_rho": 0.9546758826483077
+      },
+      "landslide_gdp_burden_spatial_oof": {
+        "n": 173,
+        "r2": 0.4525855409417473,
+        "rmse": 0.5956975853824205,
+        "mae": 0.4639627370313263,
+        "spearman_rho": 0.8310387351170104
+      },
+      "topological_isolation_in_sample": {
+        "n": 150,
+        "r2": 0.4457168702260734,
+        "rmse": 4.275092626994314,
+        "mae": 3.782274475656418,
+        "spearman_rho": 0.6614533317517454
+      },
+      "topological_isolation_spatial_oof": {
+        "n": 150,
+        "r2": 0.14676339238754732,
+        "rmse": 5.304133407784339,
+        "mae": 4.485931918279862,
+        "spearman_rho": 0.5164547475786992
+      }
+    },
+    "runtime_sec": 5.6
+  }
+}

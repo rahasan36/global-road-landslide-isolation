@@ -1,0 +1,39 @@
+{
+  "title": "Code for: Landslide isolation concentrates on single-access mountain roads",
+  "upload_type": "software",
+  "description": "<p>Code for the paper \"Landslide isolation concentrates on single-access mountain roads\", which measures the exposure of 17.53 million km of road in 214 countries and territories to rainfall-triggered and earthquake-triggered landslides, the direct damage that follows, and the urban population that landslides isolate where the strategic network offers a single route. The deposit holds the Python code of the analysis, the scripts that draw the figures, Extended Data figures and Extended Data tables of the paper with the outputs they draw and the derived data they read, the Supplementary Data, a workbook of the values plotted in every figure, and the instructions for obtaining the source data.</p><p>The deposit does not redistribute the source data (the Global Landslide Hazard Map, Overture Maps transportation segments, the GHS Urban Centre Database, GRIP4 and the JRC flood hazard tile grid), which are available from their providers under their own terms. No hazard raster and no road geometry is included. README.md gives the source and the expected location of each product.</p>",
+  "creators": [
+    {
+      "name": "Ahasan, Rakibul",
+      "affiliation": "Environmental Systems Research Institute (Esri), Redlands, CA, USA 92373; Department of Geography, Texas A&M University, College Station, TX, USA 77843",
+      "orcid": "0000-0003-4772-8499"
+    },
+    {
+      "name": "Güneralp, Inci",
+      "affiliation": "Department of Geography, Texas A&M University, College Station, TX, USA 77843"
+    },
+    {
+      "name": "Güneralp, Burak",
+      "affiliation": "Department of Geography, Texas A&M University, College Station, TX, USA 77843",
+      "orcid": "0000-0002-5825-0630"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "keywords": [
+    "landslides",
+    "road networks",
+    "network redundancy",
+    "urban isolation",
+    "infrastructure risk",
+    "climate adaptation",
+    "mountain regions"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rahasan36/global-road-landslide-isolation",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

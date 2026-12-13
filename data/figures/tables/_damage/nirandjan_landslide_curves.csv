@@ -1,0 +1,35 @@
+curve_id,excel_col,infrastructure_type,detail,hazard_header,level_labels,damage_factors,n_levels,df_low,df_central,df_high,df_mean,assigned_classes
+L7.3,7,Roads,Motorway,Magnitide of rock fall,If landslide occurs,1,1,1,1,1,1,road_motorway
+L7.4,8,Roads,Country roads,Magnitide of rock fall,If landslide occurs,1,1,1,1,1,1,road_secondary
+L7.5,10,Roads,,Categorical landslide occurrence,If landslide occurs on hill slopes,0.3,1,0.3,0.3,0.3,0.3,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.6,12,Roads,,Categorical landslide occurrence,If landslide occurs at the origin of a debris flow,1,1,1,1,1,1,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.7,14,Roads,,Categorical landslide occurrence,If landslide occurs at the deposition location of a debris flow,0.3,1,0.3,0.3,0.3,0.3,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.8,16,Roads,Motorway,Categorical landslide occurrence,If shallow landslide occurs,0.01,1,0.01,0.01,0.01,0.01,road_motorway
+L7.9,17,Roads,National roads,Categorical landslide occurrence,If shallow landslide occurs,0.06,1,0.06,0.06,0.06,0.06,road_trunk;road_primary
+L7.10,18,Roads,Regional roads,Categorical landslide occurrence,If shallow landslide occurs,0.13,1,0.13,0.13,0.13,0.13,road_primary
+L7.11,19,Roads,Local roads,Categorical landslide occurrence,If shallow landslide occurs,0.93,1,0.93,0.93,0.93,0.93,road_tertiary
+L7.12,21,Roads,Motorway,Categorical landslide occurrence,If rainfall-triggered shallow translational landslide occurs,0.6,1,0.6,0.6,0.6,0.6,road_motorway
+L7.13,22,Roads,National roads,Categorical landslide occurrence,If rainfall-triggered shallow translational landslide occurs,0.6,1,0.6,0.6,0.6,0.6,road_trunk;road_primary
+L7.14,23,Roads,County roads,Categorical landslide occurrence,If rainfall-triggered shallow translational landslide occurs,0.6,1,0.6,0.6,0.6,0.6,road_secondary
+L7.15,24,Roads,Rural roads,Categorical landslide occurrence,If rainfall-triggered shallow translational landslide occurs,0.6,1,0.6,0.6,0.6,0.6,road_tertiary
+L7.16,26,Roads,Motorway,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_motorway
+L7.17,27,Roads,National roads,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_trunk;road_primary
+L7.18,28,Roads,County roads,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_secondary
+L7.19,29,Roads,Rural roads,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_tertiary
+L7.20,31,Roads,Motorway,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_motorway
+L7.21,32,Roads,National roads,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_trunk;road_primary
+L7.22,33,Roads,County roads,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_secondary
+L7.23,34,Roads,Rural roads,Categorical landslide occurrence,If translational or rotational landslide occurs,1,1,1,1,1,1,road_tertiary
+L7.24,36,Roads,,Magnitide of debris flow,Low | Medium | High,0.2 | 0.4 | 0.6,3,0.2,0.4,0.6,0.4,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.25,38,Roads,,Magnitide of rockfall,Low | Medium | High,0.2 | 0.2 | 0.4,3,0.2,0.2,0.4,0.266667,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.26a,40,Roads,,Damage intensity,"1 (Slight damage of road) | 2 (Damage of roadway, reparation using 10th m^3 material) | 3 (Damage of roadway, reparation using 100th m^3 material) | 4 (Destruction of roadway)",0.05 | 0.3 | 0.5 | 0.8,4,0.05,0.4,0.8,0.4125,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.26b,41,Roads,,Damage intensity,"1 (Slight damage of road) | 2 (Damage of roadway, reparation using 10th m^3 material) | 3 (Damage of roadway, reparation using 100th m^3 material) | 4 (Destruction of roadway)",0.3 | 0.6 | 0.8 | 1,4,0.3,0.7,1,0.675,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.27,43,Roads,Asphalt roads at cut slopes,Magnitude of landslide,Low | Medium | High,0.2 | 0.4 | 0.8,3,0.2,0.4,0.8,0.466667,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.28,45,Roads,,Magnitude of rapid debris slide in inititation area of landslide,Low | Medium | High,0.6 | 1 | 1,3,0.6,1,1,0.866667,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.28a,46,Roads,,Magnitude of rapid debris slide in inititation area of landslide,Low | Medium | High,0.3 | 1 | 1,3,0.3,1,1,0.766667,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.28b,47,Roads,,Magnitude of rapid debris slide in inititation area of landslide,Low | Medium | High,1 | 1 | 1,3,1,1,1,1,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.29,49,Roads,,Magnitude of rapid debris slide in run-out path of landslide,Low | Medium | High,0.3 | 0.6 | 1,3,0.3,0.6,1,0.633333,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.29a,50,Roads,,Magnitude of rapid debris slide in run-out path of landslide,Low | Medium | High,0.2 | 0.4 | 0.8,3,0.2,0.4,0.8,0.466667,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.29b,51,Roads,,Magnitude of rapid debris slide in run-out path of landslide,Low | Medium | High,0.4 | 0.8 | 1,3,0.4,0.8,1,0.733333,road_motorway;road_trunk;road_primary;road_secondary;road_tertiary
+L7.30,53,Roads,National highway in mountainuous area,Magnitude of debris slide,Magnitude 1 | Magnitude 2 | Magnitude 3,0.07 | 0.6 | 0.9,3,0.07,0.6,0.9,0.523333,road_trunk;road_primary
+L7.31,55,Roads,National highway in mountainuous area,Magnitude of rock slide,Magnitude 1 | Magnitude 2 | Magnitude 3,0.3 | 0.7 | 0.9,3,0.3,0.7,0.9,0.633333,road_trunk;road_primary

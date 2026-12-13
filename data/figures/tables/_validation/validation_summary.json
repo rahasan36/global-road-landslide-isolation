@@ -1,0 +1,70 @@
+{
+  "seed": 20261205,
+  "n_countries_b7": 214,
+  "n_tiles_b7": 246,
+  "cross_layer_country_214": {
+    "rf_mean_vs_rf_median": {"spearman_rho": 0.8652302994943889, "p_value": 1.7173953920349457e-65, "mean_abs_rank_shift": 20.507614213197968, "median_abs_rank_shift": 14.0},
+    "rf_mean_vs_eq": {"spearman_rho": 0.5682491174810066, "p_value": 1.067290424839926e-19, "mean_abs_rank_shift": 42.07920792079208, "median_abs_rank_shift": 30.0},
+    "rf_mean_vs_th_material_share": {"spearman_rho": 0.8459632834819083, "p_value": 8.27791174362668e-60, "mean_abs_rank_shift": 21.979899497487438, "median_abs_rank_shift": 12.0},
+    "rf_mean_vs_th_mean_rank": {"spearman_rho": 0.827781331661325, "p_value": 4.054060051311199e-55, "mean_abs_rank_shift": 23.822429906542055, "median_abs_rank_shift": 12.0},
+    "rf_median_vs_th_material_share": {"spearman_rho": 0.9289628609677054, "p_value": 1.8695142969340067e-93, "mean_abs_rank_shift": 13.702564102564102, "median_abs_rank_shift": 9.0},
+    "eq_vs_th_material_share": {"spearman_rho": 0.743403565333444, "p_value": 6.825802709561843e-39, "mean_abs_rank_shift": 32.303030303030305, "median_abs_rank_shift": 24.5},
+    "dual_rf_eq_vs_th_material_share": {"spearman_rho": 0.875691700260945, "p_value": 5.853581232054608e-69, "mean_abs_rank_shift": 20.396039603960396, "median_abs_rank_shift": 12.5}
+  },
+  "cross_layer_tile_246": {
+    "rf_mean_vs_rf_median": {"spearman_rho": 0.9160821361583789, "p_value": 8.133740125859942e-99},
+    "rf_mean_vs_eq": {"spearman_rho": 0.6598143123740061, "p_value": 4.0062138987832916e-32},
+    "rf_mean_vs_th_material_share": {"spearman_rho": 0.8916527334364761, "p_value": 6.019962949640478e-86},
+    "rf_mean_vs_th_mean_rank": {"spearman_rho": 0.858859861572683, "p_value": 7.563263336211078e-73},
+    "rf_median_vs_th_material_share": {"spearman_rho": 0.9469892076170566, "p_value": 2.5471158089107126e-122},
+    "eq_vs_th_material_share": {"spearman_rho": 0.815493022913175, "p_value": 7.020939708022408e-60},
+    "dual_rf_eq_vs_th_material_share": {"spearman_rho": 0.9267102857899123, "p_value": 1.0554035837600266e-105}
+  },
+  "layer_coverage_gaps": {
+    "rf_mean": {"global_nodata_pct": 0.002030856927902494, "n_countries_zero_exposure": 17, "n_countries_gt50pct_nodata": 0, "n_tiles_gt50pct_nodata": 2},
+    "rf_median": {"global_nodata_pct": 0.002030856927902494, "n_countries_zero_exposure": 22, "n_countries_gt50pct_nodata": 0, "n_tiles_gt50pct_nodata": 2},
+    "eq": {"global_nodata_pct": 68.10969626137256, "n_countries_zero_exposure": 43, "n_countries_gt50pct_nodata": 120, "n_tiles_gt50pct_nodata": 176},
+    "th": {"global_nodata_pct": 0.42673550627013696, "n_countries_zero_exposure": 19, "n_countries_gt50pct_nodata": 2, "n_tiles_gt50pct_nodata": 4}
+  },
+  "terrain_segregation_material": {
+    "fluvial_flood": {"km_coexposed": 58598.573139528045, "km_expected_indep": 189127.2997961726, "enrichment_ratio": 0.3098366719277505},
+    "coastal_flood": {"km_coexposed": 1899.6621132005969, "km_expected_indep": 15906.230923143296, "enrichment_ratio": 0.1194288026107191},
+    "wildfire": {"km_coexposed": 2269895.885895013, "km_expected_indep": 2253208.407469776, "enrichment_ratio": 1.0074060962891471},
+    "extreme_heat": {"km_coexposed": 969370.3777826556, "km_expected_indep": 1573753.3414779354, "enrichment_ratio": 0.6159608067121277},
+    "drought": {"km_coexposed": 2069557.2716636292, "km_expected_indep": 1928175.491084896, "enrichment_ratio": 1.073324124921422},
+    "river_flood_glofris": {"km_coexposed": 77987.89673837602, "km_expected_indep": 89985.48386208832, "enrichment_ratio": 0.8666719718693762}
+  },
+  "country_level_segregation_material": {
+    "fluvial_flood": {"n_countries_both_gt10km": 151, "median_country_enrichment": 0.36423783253350256, "pct_countries_segregated_lt_1": 86.09271523178808},
+    "coastal_flood": {"n_countries_both_gt10km": 76, "median_country_enrichment": 0.03824518167565591, "pct_countries_segregated_lt_1": 98.68421052631578},
+    "wildfire": {"n_countries_both_gt10km": 160, "median_country_enrichment": 1.0000000000000007, "pct_countries_segregated_lt_1": 45.625},
+    "river_flood_glofris": {"n_countries_both_gt10km": 142, "median_country_enrichment": 0.6709265344988086, "pct_countries_segregated_lt_1": 66.19718309859155}
+  },
+  "completeness_audit_188_countries": {
+    "n_countries_matched": 184,
+    "spearman_completeness_vs_landslide_rate": 0.014562050064990215,
+    "spearman_p": 0.8444586872920962,
+    "by_income_group": {
+      "High income": {"n_countries": 65, "median_overture_to_grip14_ratio": 1.1173778476403289, "iqr_ratio": [0.7128703985430875, 1.3397492804835849], "n_high_landslide": 12, "high_landslide_median_ratio": 1.0770967041875745, "mean_dual_rate": 0.0031755193281615118},
+      "Low income": {"n_countries": 25, "median_overture_to_grip14_ratio": 0.4658692328651376, "iqr_ratio": [0.286306952193277, 0.6763318970873319], "n_high_landslide": 3, "high_landslide_median_ratio": 0.2411157955427734, "mean_dual_rate": 0.0021887841600169173},
+      "Lower middle income": {"n_countries": 45, "median_overture_to_grip14_ratio": 0.5275574340363938, "iqr_ratio": [0.355329399699771, 1.1216778026257677], "n_high_landslide": 15, "high_landslide_median_ratio": 0.6939336331433694, "mean_dual_rate": 0.008246169537208416},
+      "Upper middle income": {"n_countries": 49, "median_overture_to_grip14_ratio": 0.5758291841216919, "iqr_ratio": [0.3009956363807262, 1.186786901928892], "n_high_landslide": 16, "high_landslide_median_ratio": 0.6062380413097098, "mean_dual_rate": 0.005361967315537146}
+    },
+    "burden_gdp_pc_elasticity_unadjusted": -0.6887398392340883,
+    "burden_gdp_pc_elasticity_completeness_controlled": -0.7911060852684719,
+    "completeness_control_coef": 0.41233681862051985,
+    "raw_dual_val_km_188": 67200.72067415636,
+    "completeness_upper_bound_dual_val_km_188": 83611.12317149807,
+    "undermapping_upside_exposure_pct": 24.41997992389496,
+    "raw_iso_person_days_188": 23596015.108514156,
+    "completeness_upper_bound_iso_person_days_188": 40367705.144865826,
+    "undermapping_upside_isolation_pct": 71.0784849018847
+  },
+  "spatial_block_cv": {
+    "landslide_gdp_burden_in_sample": {"n": 173, "r2": 0.6899374496330426, "rmse": 0.4483243886961049, "mae": 0.33012593080326935, "spearman_rho": 0.9546758826483077},
+    "landslide_gdp_burden_spatial_oof": {"n": 173, "r2": 0.4525855409417473, "rmse": 0.5956975853824205, "mae": 0.4639627370313263, "spearman_rho": 0.8310387351170104},
+    "topological_isolation_in_sample": {"n": 150, "r2": 0.4457168702260734, "rmse": 4.275092626994314, "mae": 3.782274475656418, "spearman_rho": 0.6614533317517454},
+    "topological_isolation_spatial_oof": {"n": 150, "r2": 0.14676339238754732, "rmse": 5.304133407784339, "mae": 4.485931918279862, "spearman_rho": 0.5164547475786992}
+  },
+  "runtime_sec": 5.6
+}

@@ -1,0 +1,658 @@
+{
+  "n_mc": 3000,
+  "seed": 20261201,
+  "n_nirandjan_road_curves": 34,
+  "w_eff_triangular_km": {
+    "low": 0.02,
+    "mode": 0.05,
+    "high": 0.12,
+    "mean": 0.06333
+  },
+  "nirandjan_class_damage_factors": {
+    "road_motorway": {
+      "n_curves": 19,
+      "mean": 0.6262,
+      "p05": 0.01,
+      "median": 0.6,
+      "p95": 1.0
+    },
+    "road_trunk": {
+      "n_curves": 20,
+      "mean": 0.6052,
+      "p05": 0.06,
+      "median": 0.6,
+      "p95": 1.0
+    },
+    "road_primary": {
+      "n_curves": 21,
+      "mean": 0.5826,
+      "p05": 0.06,
+      "median": 0.6,
+      "p95": 1.0
+    },
+    "road_secondary": {
+      "n_curves": 18,
+      "mean": 0.6604,
+      "p05": 0.2,
+      "median": 0.6,
+      "p95": 1.0
+    },
+    "road_tertiary": {
+      "n_curves": 18,
+      "mean": 0.6565,
+      "p05": 0.2,
+      "median": 0.6,
+      "p95": 1.0
+    }
+  },
+  "global_eael_mc": {
+    "total_med_km_yr": 3563.62,
+    "total_p05_km_yr": 1832.47,
+    "total_p95_km_yr": 6032.48,
+    "rf_med_km_yr": 2649.26,
+    "eq_med_km_yr": 905.59
+  },
+  "global_ead_flat_mc": {
+    "median_usd": 2164834027.12,
+    "mean_usd": 2804921482.53,
+    "p05_shared_usd": 357238022.99,
+    "p95_shared_usd": 7471913749.79,
+    "p05_indep_usd": 1793680550.45,
+    "p95_indep_usd": 4250797588.45,
+    "shared_to_indep_iq90_ratio": 2.896,
+    "mc_mean_cv": 0.01442,
+    "rf_med_usd": 1615950766.61,
+    "eq_med_usd": 545917190.49,
+    "rf_share_med_pct": 75.1,
+    "eq_share_med_pct": 24.9,
+    "rf_mean_only_med_usd": 2621170925.85,
+    "rf_med_only_med_usd": 1760690136.0
+  },
+  "global_ead_by_cost_schedule": {
+    "flat": {
+      "ead_med_usd": 2164834027.12,
+      "ead_p05_shared_usd": 357238022.99,
+      "ead_p95_shared_usd": 7471913749.79,
+      "ead_p05_indep_usd": 1793680550.45,
+      "ead_p95_indep_usd": 4250797588.45,
+      "rf_share_pct": 75.1,
+      "eq_share_pct": 24.9
+    },
+    "rocks_income_graded": {
+      "ead_med_usd": 2136703116.4,
+      "ead_p05_shared_usd": 354323506.24,
+      "ead_p95_shared_usd": 7371475504.06,
+      "ead_p05_indep_usd": 1802241081.81,
+      "ead_p95_indep_usd": 4112892210.79,
+      "rf_share_pct": 74.75,
+      "eq_share_pct": 25.25
+    },
+    "spread_2x": {
+      "ead_med_usd": 2334135311.61,
+      "ead_p05_shared_usd": 386273205.71,
+      "ead_p95_shared_usd": 8053554826.59,
+      "ead_p05_indep_usd": 1977541383.35,
+      "ead_p95_indep_usd": 4445001438.03,
+      "rf_share_pct": 74.67,
+      "eq_share_pct": 25.33
+    }
+  },
+  "road_class_ead_flat": {
+    "road_motorway": {
+      "ead_med_usd": 753388888.33,
+      "ead_p05_usd": 31697089.7,
+      "ead_p95_usd": 2587952124.51,
+      "share_of_global_ead_med_pct": 34.65
+    },
+    "road_trunk": {
+      "ead_med_usd": 627190717.25,
+      "ead_p05_usd": 90638539.41,
+      "ead_p95_usd": 2190385219.84,
+      "share_of_global_ead_med_pct": 29.51
+    },
+    "road_primary": {
+      "ead_med_usd": 329770300.13,
+      "ead_p05_usd": 47353132.48,
+      "ead_p95_usd": 1210219114.32,
+      "share_of_global_ead_med_pct": 15.73
+    },
+    "road_secondary": {
+      "ead_med_usd": 244693992.5,
+      "ead_p05_usd": 60141706.5,
+      "ead_p95_usd": 800630271.53,
+      "share_of_global_ead_med_pct": 10.83
+    },
+    "road_tertiary": {
+      "ead_med_usd": 210557123.45,
+      "ead_p05_usd": 51504111.83,
+      "ead_p95_usd": 687779630.77,
+      "share_of_global_ead_med_pct": 9.28
+    }
+  },
+  "deterministic_w_eff_sensitivity": {
+    "W_25m": {
+      "W_eff_km": 0.025,
+      "eael_rf_mean_km_yr": 1397.69,
+      "eael_rf_med_km_yr": 790.53,
+      "eael_eq_km_yr": 371.0,
+      "eael_comb_rf_mean_km_yr": 1768.69,
+      "eael_comb_rf_med_km_yr": 1161.53,
+      "ead_comb_rf_mean_mode_uc_usd": 1047964153.55,
+      "ead_comb_rf_med_mode_uc_usd": 704199524.19,
+      "ead_comb_rf_mean_mean_uc_usd": 1346315541.3,
+      "ead_rf_mean_mode_uc_usd": 829968075.28,
+      "ead_eq_mode_uc_usd": 217996078.27
+    },
+    "W_50m": {
+      "W_eff_km": 0.05,
+      "eael_rf_mean_km_yr": 2795.39,
+      "eael_rf_med_km_yr": 1581.06,
+      "eael_eq_km_yr": 742.0,
+      "eael_comb_rf_mean_km_yr": 3537.38,
+      "eael_comb_rf_med_km_yr": 2323.06,
+      "ead_comb_rf_mean_mode_uc_usd": 2095928307.11,
+      "ead_comb_rf_med_mode_uc_usd": 1408399048.39,
+      "ead_comb_rf_mean_mean_uc_usd": 2692631082.6,
+      "ead_rf_mean_mode_uc_usd": 1659936150.57,
+      "ead_eq_mode_uc_usd": 435992156.54
+    },
+    "W_100m": {
+      "W_eff_km": 0.1,
+      "eael_rf_mean_km_yr": 5590.77,
+      "eael_rf_med_km_yr": 3162.13,
+      "eael_eq_km_yr": 1483.99,
+      "eael_comb_rf_mean_km_yr": 7074.76,
+      "eael_comb_rf_med_km_yr": 4646.12,
+      "ead_comb_rf_mean_mode_uc_usd": 4191856614.22,
+      "ead_comb_rf_med_mode_uc_usd": 2816798096.77,
+      "ead_comb_rf_mean_mean_uc_usd": 5385262165.21,
+      "ead_rf_mean_mode_uc_usd": 3319872301.14,
+      "ead_eq_mode_uc_usd": 871984313.08
+    }
+  },
+  "variance_decomposition_global_pct": {
+    "unit_cost": 14.97,
+    "damage_ratio": 69.91,
+    "w_eff": 13.6,
+    "rf_freq_model": 1.53,
+    "raw_sum_first_order_pct": 104.4
+  },
+  "variance_decomposition_country_median_pct": {
+    "unit_cost": 16.08,
+    "damage_ratio": 68.03,
+    "w_eff": 14.55,
+    "rf_freq_model": 0.0,
+    "raw_sum_first_order_pct": 104.53
+  },
+  "lorenz_gini": {
+    "countries_combined_val_km": {
+      "n": 214,
+      "gini": 0.8874,
+      "top1_share_pct": 15.39,
+      "top5_share_pct": 49.12,
+      "top10_share_pct": 66.53,
+      "top20_share_pct": 82.25,
+      "top10pct_units_share_pct": 83.34
+    },
+    "countries_rf_mean_val_km": {
+      "n": 214,
+      "gini": 0.8867,
+      "top1_share_pct": 18.42,
+      "top5_share_pct": 49.55,
+      "top10_share_pct": 65.8,
+      "top20_share_pct": 82.48,
+      "top10pct_units_share_pct": 83.4
+    },
+    "countries_eq_val_km": {
+      "n": 214,
+      "gini": 0.9441,
+      "top1_share_pct": 20.82,
+      "top5_share_pct": 62.82,
+      "top10_share_pct": 82.36,
+      "top20_share_pct": 94.76,
+      "top10pct_units_share_pct": 95.15
+    },
+    "countries_ead_flat": {
+      "n": 214,
+      "gini": 0.9066,
+      "top1_share_pct": 30.3,
+      "top5_share_pct": 57.92,
+      "top10_share_pct": 71.8,
+      "top20_share_pct": 85.56,
+      "top10pct_units_share_pct": 86.28
+    },
+    "countries_ead_rocks": {
+      "n": 214,
+      "gini": 0.9082,
+      "top1_share_pct": 27.55,
+      "top5_share_pct": 56.74,
+      "top10_share_pct": 71.25,
+      "top20_share_pct": 85.54,
+      "top10pct_units_share_pct": 86.27
+    },
+    "countries_th_material_km": {
+      "n": 214,
+      "gini": 0.8529,
+      "top1_share_pct": 20.92,
+      "top5_share_pct": 44.19,
+      "top10_share_pct": 59.91,
+      "top20_share_pct": 74.99,
+      "top10pct_units_share_pct": 76.12
+    },
+    "tiles_combined_val_km": {
+      "n": 246,
+      "gini": 0.8413,
+      "top1_share_pct": 8.84,
+      "top5_share_pct": 30.05,
+      "top10_share_pct": 47.11,
+      "top20_share_pct": 66.55,
+      "top10pct_units_share_pct": 73.74
+    },
+    "tiles_rf_mean_val_km": {
+      "n": 246,
+      "gini": 0.8467,
+      "top1_share_pct": 11.19,
+      "top5_share_pct": 31.88,
+      "top10_share_pct": 50.08,
+      "top20_share_pct": 68.95,
+      "top10pct_units_share_pct": 74.64
+    },
+    "tiles_eq_val_km": {
+      "n": 246,
+      "gini": 0.9156,
+      "top1_share_pct": 12.62,
+      "top5_share_pct": 38.31,
+      "top10_share_pct": 61.98,
+      "top20_share_pct": 86.16,
+      "top10pct_units_share_pct": 91.45
+    },
+    "tiles_th_mat_km": {
+      "n": 246,
+      "gini": 0.8032,
+      "top1_share_pct": 6.7,
+      "top5_share_pct": 23.82,
+      "top10_share_pct": 38.83,
+      "top20_share_pct": 59.49,
+      "top10pct_units_share_pct": 66.85
+    }
+  },
+  "spatial_clustering_k8_999perm": {
+    "intensity_raw_moran_I": 0.097,
+    "intensity_raw_p_sim": 0.003,
+    "intensity_log1p_moran_I": 0.3629,
+    "intensity_log1p_p_sim": 0.001,
+    "intensity_log1p_z_sim": 11.717,
+    "intensity_lisa_counts": {
+      "NS": 118,
+      "LL": 44,
+      "HH": 35,
+      "HL": 10,
+      "LH": 7
+    },
+    "intensity_HH_iso3": [
+      "BGD",
+      "BRN",
+      "BTN",
+      "CHN",
+      "HKG",
+      "HND",
+      "IDN",
+      "IND",
+      "ITA",
+      "JPN",
+      "KAS",
+      "KHM",
+      "KOR",
+      "LAO",
+      "MAC",
+      "MMR",
+      "MYS",
+      "NIC",
+      "NPL",
+      "NZL",
+      "PAN",
+      "PHL",
+      "PNG",
+      "PRI",
+      "PRK",
+      "SGP",
+      "SLB",
+      "SLV",
+      "SMR",
+      "THA",
+      "TLS",
+      "TWN",
+      "VGB",
+      "VIR",
+      "VNM"
+    ],
+    "burden_log1p_moran_I": 0.2837,
+    "burden_log1p_p_sim": 0.001,
+    "burden_log1p_z_sim": 8.668,
+    "burden_lisa_counts": {
+      "NS": 121,
+      "NA": 25,
+      "LL": 25,
+      "HH": 24,
+      "LH": 13,
+      "HL": 6
+    },
+    "burden_HH_iso3": [
+      "AFG",
+      "ALB",
+      "ARM",
+      "BTN",
+      "CHN",
+      "IDN",
+      "IND",
+      "JPN",
+      "KGZ",
+      "KHM",
+      "KOR",
+      "LAO",
+      "MKD",
+      "MMR",
+      "MNG",
+      "MWI",
+      "MYS",
+      "NPL",
+      "NZL",
+      "PAK",
+      "PHL",
+      "THA",
+      "TJK",
+      "VNM"
+    ],
+    "rf_share_moran_I": 0.2916,
+    "rf_share_p_sim": 0.001
+  },
+  "top15_countries_by_ead_flat": [
+    {
+      "iso3": "CHN",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 653303844.0916,
+      "ead_p05_shared_flat": 83235954.831,
+      "ead_p95_shared_flat": 2193819434.9048,
+      "ead_rf_share_flat": 0.6947,
+      "ead_pct_gdp_flat": 0.0034,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "IND",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 218822464.6348,
+      "ead_p05_shared_flat": 36054508.2249,
+      "ead_p95_shared_flat": 813330402.3473,
+      "ead_rf_share_flat": 0.9022,
+      "ead_pct_gdp_flat": 0.0055,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "JPN",
+      "income_group": "High income",
+      "ead_med_flat": 187486710.0926,
+      "ead_p05_shared_flat": 28189634.9023,
+      "ead_p95_shared_flat": 636748016.6056,
+      "ead_rf_share_flat": 0.6825,
+      "ead_pct_gdp_flat": 0.0042,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "USA",
+      "income_group": "High income",
+      "ead_med_flat": 95837798.2838,
+      "ead_p05_shared_flat": 15226663.0769,
+      "ead_p95_shared_flat": 320843202.9426,
+      "ead_rf_share_flat": 0.5768,
+      "ead_pct_gdp_flat": 0.0003,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "TUR",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 93496275.7003,
+      "ead_p05_shared_flat": 18992061.3476,
+      "ead_p95_shared_flat": 306595408.9616,
+      "ead_rf_share_flat": 0.3309,
+      "ead_pct_gdp_flat": 0.0059,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "VNM",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 71281391.8466,
+      "ead_p05_shared_flat": 9574668.513,
+      "ead_p95_shared_flat": 270120675.9872,
+      "ead_rf_share_flat": 0.9986,
+      "ead_pct_gdp_flat": 0.0138,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MEX",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 65532910.5755,
+      "ead_p05_shared_flat": 12681592.2861,
+      "ead_p95_shared_flat": 220665771.7573,
+      "ead_rf_share_flat": 0.5116,
+      "ead_pct_gdp_flat": 0.0036,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "PHL",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 63528334.7115,
+      "ead_p05_shared_flat": 10626956.9724,
+      "ead_p95_shared_flat": 247751034.0055,
+      "ead_rf_share_flat": 0.962,
+      "ead_pct_gdp_flat": 0.013,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "TWN",
+      "income_group": "High income",
+      "ead_med_flat": 54018202.9801,
+      "ead_p05_shared_flat": 8161032.6124,
+      "ead_p95_shared_flat": 198941464.8563,
+      "ead_rf_share_flat": 0.6039,
+      "ead_pct_gdp_flat": null,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "IDN",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 44786244.8829,
+      "ead_p05_shared_flat": 7534074.698,
+      "ead_p95_shared_flat": 159012995.2661,
+      "ead_rf_share_flat": 0.961,
+      "ead_pct_gdp_flat": 0.0031,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "BRA",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 44586533.5169,
+      "ead_p05_shared_flat": 5795144.8247,
+      "ead_p95_shared_flat": 180384633.7179,
+      "ead_rf_share_flat": 0.9999,
+      "ead_pct_gdp_flat": 0.002,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "PER",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 42382270.3274,
+      "ead_p05_shared_flat": 8053761.2751,
+      "ead_p95_shared_flat": 143368276.98,
+      "ead_rf_share_flat": 0.5704,
+      "ead_pct_gdp_flat": 0.0127,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "KOR",
+      "income_group": "High income",
+      "ead_med_flat": 38494487.8904,
+      "ead_p05_shared_flat": 5368170.6135,
+      "ead_p95_shared_flat": 135308168.1321,
+      "ead_rf_share_flat": 0.9997,
+      "ead_pct_gdp_flat": 0.0021,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "ITA",
+      "income_group": "High income",
+      "ead_med_flat": 34128809.4101,
+      "ead_p05_shared_flat": 6530379.9727,
+      "ead_p95_shared_flat": 112519314.129,
+      "ead_rf_share_flat": 0.9728,
+      "ead_pct_gdp_flat": 0.0013,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MYS",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 33872478.5805,
+      "ead_p05_shared_flat": 4257720.0305,
+      "ead_p95_shared_flat": 134977411.745,
+      "ead_rf_share_flat": 0.999,
+      "ead_pct_gdp_flat": 0.0072,
+      "trigger_regime": "Rainfall-dominated"
+    }
+  ],
+  "top15_countries_by_ead_pct_gdp_flat": [
+    {
+      "iso3": "AFG",
+      "income_group": "Low income",
+      "ead_med_flat": 11837656.68451,
+      "ead_pct_gdp_flat": 0.06658,
+      "ead_pct_gdp_rocks_income_graded": 0.02996,
+      "eael_per_10000km": 3.94454,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "BTN",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 2376123.76198,
+      "ead_pct_gdp_flat": 0.06638,
+      "ead_pct_gdp_rocks_income_graded": 0.04315,
+      "eael_per_10000km": 11.12844,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "KGZ",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 11574709.98808,
+      "ead_pct_gdp_flat": 0.05116,
+      "ead_pct_gdp_rocks_income_graded": 0.03326,
+      "eael_per_10000km": 12.09666,
+      "trigger_regime": "Earthquake-dominated"
+    },
+    {
+      "iso3": "LAO",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 6568407.01221,
+      "ead_pct_gdp_flat": 0.03589,
+      "ead_pct_gdp_rocks_income_graded": 0.02333,
+      "eael_per_10000km": 5.04717,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "NPL",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 15389249.1837,
+      "ead_pct_gdp_flat": 0.03383,
+      "ead_pct_gdp_rocks_income_graded": 0.02199,
+      "eael_per_10000km": 14.35124,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "COM",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 612204.08361,
+      "ead_pct_gdp_flat": 0.03373,
+      "ead_pct_gdp_rocks_income_graded": 0.02193,
+      "eael_per_10000km": 68.20692,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "TJK",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 5908493.23762,
+      "ead_pct_gdp_flat": 0.03346,
+      "ead_pct_gdp_rocks_income_graded": 0.02175,
+      "eael_per_10000km": 8.85112,
+      "trigger_regime": "Earthquake-dominated"
+    },
+    {
+      "iso3": "MMR",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 24010582.60369,
+      "ead_pct_gdp_flat": 0.0294,
+      "ead_pct_gdp_rocks_income_graded": 0.01911,
+      "eael_per_10000km": 7.04736,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "BDI",
+      "income_group": "Low income",
+      "ead_med_flat": 875411.67508,
+      "ead_pct_gdp_flat": 0.02602,
+      "ead_pct_gdp_rocks_income_graded": 0.01171,
+      "eael_per_10000km": 1.77994,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "LBR",
+      "income_group": "Low income",
+      "ead_med_flat": 1096942.03405,
+      "ead_pct_gdp_flat": 0.02091,
+      "ead_pct_gdp_rocks_income_graded": 0.00941,
+      "eael_per_10000km": 8.13525,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "TLS",
+      "income_group": "Lower middle income",
+      "ead_med_flat": 370034.77218,
+      "ead_pct_gdp_flat": 0.01945,
+      "ead_pct_gdp_rocks_income_graded": 0.01264,
+      "eael_per_10000km": 3.71259,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MNE",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 1311987.48711,
+      "ead_pct_gdp_flat": 0.01421,
+      "ead_pct_gdp_rocks_income_graded": 0.01279,
+      "eael_per_10000km": 6.44756,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "VNM",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 71281391.84663,
+      "ead_pct_gdp_flat": 0.01385,
+      "ead_pct_gdp_rocks_income_graded": 0.01246,
+      "eael_per_10000km": 8.61394,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "PHL",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 63528334.71155,
+      "ead_pct_gdp_flat": 0.01304,
+      "ead_pct_gdp_rocks_income_graded": 0.01174,
+      "eael_per_10000km": 22.7026,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "PER",
+      "income_group": "Upper middle income",
+      "ead_med_flat": 42382270.32736,
+      "ead_pct_gdp_flat": 0.01266,
+      "ead_pct_gdp_rocks_income_graded": 0.01139,
+      "eael_per_10000km": 5.65759,
+      "trigger_regime": "Dual-trigger"
+    }
+  ]
+}

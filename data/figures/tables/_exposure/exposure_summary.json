@@ -1,0 +1,498 @@
+{
+  "n_tiles": 246,
+  "n_countries": 214,
+  "n_ar6_regions": 44,
+  "network_km": 17530855.09,
+  "x1_reconciliation": {
+    "rf_mean_exposed_km": {
+      "ours": 2576783.072,
+      "x1_ref": 2576783.072,
+      "pct_diff": 0.0
+    },
+    "rf_mean_material_km": {
+      "ours": 2576783.072,
+      "x1_ref": 2576783.072,
+      "pct_diff": 0.0
+    },
+    "rf_median_exposed_km": {
+      "ours": 2138670.998,
+      "x1_ref": 2138670.998,
+      "pct_diff": 0.0
+    },
+    "eq_covered_km": {
+      "ours": 5590642.936,
+      "x1_ref": 5590642.936,
+      "pct_diff": 0.0
+    },
+    "eq_material_km": {
+      "ours": 1195683.083,
+      "x1_ref": 1195683.083,
+      "pct_diff": 0.0
+    },
+    "th_exposed_km": {
+      "ours": 5631211.113,
+      "x1_ref": 5631211.113,
+      "pct_diff": 0.0
+    },
+    "th_material_km": {
+      "ours": 2523417.199,
+      "x1_ref": 2523417.199,
+      "pct_diff": 0.0
+    },
+    "max_pct_diff": 0.0,
+    "total_network_km": 17530855.091
+  },
+  "global_landslide": {
+    "rf_mean_covered_km": 17530499.06,
+    "rf_mean_exposed_km": 2576783.07,
+    "rf_mean_exposed_pct": 14.6986,
+    "rf_mean_val_km": 55907.725,
+    "rf_mean_avg_freq_per_km2_yr": 0.003189,
+    "rf_med_exposed_km": 2138671.0,
+    "rf_med_exposed_pct": 12.1995,
+    "rf_med_val_km": 31621.258,
+    "rf_mean_to_median_ratio": 1.768,
+    "eq_covered_km": 5590642.94,
+    "eq_covered_pct": 31.8903,
+    "eq_exposed_km": 5590642.94,
+    "eq_material_km": 1195683.08,
+    "eq_material_pct_of_network": 6.8204,
+    "eq_material_pct_of_covered": 21.3872,
+    "eq_high_km": 182342.71,
+    "eq_val_km": 14839.915,
+    "eq_avg_freq_network": 0.000847,
+    "eq_avg_freq_covered": 0.002654,
+    "combined_val_km": 70747.64,
+    "rf_share_of_combined_rate_pct": 79.0242,
+    "eq_share_of_combined_rate_pct": 20.9758,
+    "th_covered_km": 17456044.71,
+    "th_any_km": 5631211.11,
+    "th_any_pct": 32.1217,
+    "th_material_km": 2523417.2,
+    "th_material_pct": 14.3941,
+    "th_high_km": 1239812.56,
+    "th_high_pct": 7.0722
+  },
+  "co_exposure_500m": {
+    "material": {
+      "landslide_km": 2523417.2,
+      "landslide_share_pct": 14.3941,
+      "ls_any_nonflood_km": 2497719.6,
+      "ls_any_nonflood_share_of_ls_pct": 98.9816,
+      "ls_wf_drought_km": 1861646.97,
+      "ls_all3_nonflood_km": 702592.23,
+      "pairs": {
+        "wildfire": {
+          "hazard_km": 15653642.25,
+          "co_exposed_km": 2269895.89,
+          "share_of_landslide_pct": 89.9533,
+          "share_of_network_pct": 12.948,
+          "dependence_ratio": 1.0074
+        },
+        "extreme_heat": {
+          "hazard_km": 10933285.94,
+          "co_exposed_km": 969370.38,
+          "share_of_landslide_pct": 38.415,
+          "share_of_network_pct": 5.5295,
+          "dependence_ratio": 0.616
+        },
+        "drought": {
+          "hazard_km": 13395551.53,
+          "co_exposed_km": 2069557.27,
+          "share_of_landslide_pct": 82.0141,
+          "share_of_network_pct": 11.8052,
+          "dependence_ratio": 1.0733
+        },
+        "fluvial_flood": {
+          "hazard_km": 1313918.0,
+          "co_exposed_km": 58598.57,
+          "share_of_landslide_pct": 2.3222,
+          "share_of_network_pct": 0.3343,
+          "dependence_ratio": 0.3098
+        },
+        "coastal_flood": {
+          "hazard_km": 110504.85,
+          "co_exposed_km": 1899.66,
+          "share_of_landslide_pct": 0.0753,
+          "share_of_network_pct": 0.0108,
+          "dependence_ratio": 0.1194
+        },
+        "glofris_flood": {
+          "hazard_km": 625153.26,
+          "co_exposed_km": 77987.9,
+          "share_of_landslide_pct": 3.0906,
+          "share_of_network_pct": 0.4449,
+          "dependence_ratio": 0.8667
+        }
+      }
+    },
+    "high": {
+      "landslide_km": 1239812.56,
+      "landslide_share_pct": 7.0722,
+      "ls_any_nonflood_km": 1053758.7,
+      "ls_any_nonflood_share_of_ls_pct": 84.9934,
+      "ls_wf_drought_km": 437774.79,
+      "ls_all3_nonflood_km": 14983.78,
+      "pairs": {
+        "wildfire": {
+          "hazard_km": 12727501.92,
+          "co_exposed_km": 837080.99,
+          "share_of_landslide_pct": 67.5167,
+          "share_of_network_pct": 4.7749,
+          "dependence_ratio": 0.93
+        },
+        "extreme_heat": {
+          "hazard_km": 3082365.31,
+          "co_exposed_km": 39336.6,
+          "share_of_landslide_pct": 3.1728,
+          "share_of_network_pct": 0.2244,
+          "dependence_ratio": 0.1805
+        },
+        "drought": {
+          "hazard_km": 7487856.83,
+          "co_exposed_km": 647355.72,
+          "share_of_landslide_pct": 52.214,
+          "share_of_network_pct": 3.6927,
+          "dependence_ratio": 1.2225
+        },
+        "fluvial_flood": {
+          "hazard_km": 1045568.1,
+          "co_exposed_km": 25752.59,
+          "share_of_landslide_pct": 2.0771,
+          "share_of_network_pct": 0.1469,
+          "dependence_ratio": 0.3483
+        },
+        "coastal_flood": {
+          "hazard_km": 88983.14,
+          "co_exposed_km": 534.79,
+          "share_of_landslide_pct": 0.0431,
+          "share_of_network_pct": 0.0031,
+          "dependence_ratio": 0.085
+        },
+        "glofris_flood": {
+          "hazard_km": 347913.69,
+          "co_exposed_km": 22856.26,
+          "share_of_landslide_pct": 1.8435,
+          "share_of_network_pct": 0.1304,
+          "dependence_ratio": 0.9289
+        }
+      }
+    }
+  },
+  "country_trigger_regimes": {
+    "Rainfall-dominated": 143,
+    "Minimal": 40,
+    "Dual-trigger": 25,
+    "Earthquake-dominated": 6
+  },
+  "tile_trigger_regimes": {
+    "Rainfall-dominated": 136,
+    "Minimal": 64,
+    "Dual-trigger": 41,
+    "Earthquake-dominated": 5
+  },
+  "top15_countries_by_combined_val_km": [
+    {
+      "iso3": "IND",
+      "income_group": "Lower middle income",
+      "network_km": 1272618.1589,
+      "rf_mean_val_km": 10297.9988,
+      "eq_val_km": 593.0235,
+      "combined_val_km": 10891.0224,
+      "rf_share_of_rate": 0.9455,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "CHN",
+      "income_group": "Upper middle income",
+      "network_km": 2956175.9595,
+      "rf_mean_val_km": 7722.2433,
+      "eq_val_km": 3090.384,
+      "combined_val_km": 10812.6273,
+      "rf_share_of_rate": 0.7142,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "TUR",
+      "income_group": "Upper middle income",
+      "network_km": 360451.8019,
+      "rf_mean_val_km": 1584.3329,
+      "eq_val_km": 2943.2974,
+      "combined_val_km": 4527.6303,
+      "rf_share_of_rate": 0.3499,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "PHL",
+      "income_group": "Upper middle income",
+      "network_km": 99011.7834,
+      "rf_mean_val_km": 4384.4956,
+      "eq_val_km": 111.1548,
+      "combined_val_km": 4495.6505,
+      "rf_share_of_rate": 0.9753,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "JPN",
+      "income_group": "High income",
+      "network_km": 364463.4987,
+      "rf_mean_val_km": 2955.6279,
+      "eq_val_km": 1066.5022,
+      "combined_val_km": 4022.13,
+      "rf_share_of_rate": 0.7348,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "MEX",
+      "income_group": "Upper middle income",
+      "network_km": 329182.773,
+      "rf_mean_val_km": 1774.5951,
+      "eq_val_km": 1344.6081,
+      "combined_val_km": 3119.2032,
+      "rf_share_of_rate": 0.5689,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "TWN",
+      "income_group": "High income",
+      "network_km": 33986.376,
+      "rf_mean_val_km": 1765.3495,
+      "eq_val_km": 689.1111,
+      "combined_val_km": 2454.4606,
+      "rf_share_of_rate": 0.7192,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "VNM",
+      "income_group": "Upper middle income",
+      "network_km": 136240.1383,
+      "rf_mean_val_km": 2343.4456,
+      "eq_val_km": 3.6829,
+      "combined_val_km": 2347.1285,
+      "rf_share_of_rate": 0.9984,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "BRA",
+      "income_group": "Upper middle income",
+      "network_km": 731552.958,
+      "rf_mean_val_km": 2248.5248,
+      "eq_val_km": 0.2041,
+      "combined_val_km": 2248.7289,
+      "rf_share_of_rate": 0.9999,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "USA",
+      "income_group": "High income",
+      "network_km": 2410133.6332,
+      "rf_mean_val_km": 1272.3341,
+      "eq_val_km": 877.6395,
+      "combined_val_km": 2149.9736,
+      "rf_share_of_rate": 0.5918,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "IDN",
+      "income_group": "Upper middle income",
+      "network_km": 235017.008,
+      "rf_mean_val_km": 1712.3799,
+      "eq_val_km": 47.2615,
+      "combined_val_km": 1759.6414,
+      "rf_share_of_rate": 0.9731,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "PER",
+      "income_group": "Upper middle income",
+      "network_km": 144661.9398,
+      "rf_mean_val_km": 947.6994,
+      "eq_val_km": 689.1769,
+      "combined_val_km": 1636.8763,
+      "rf_share_of_rate": 0.579,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "ITA",
+      "income_group": "High income",
+      "network_km": 233187.0614,
+      "rf_mean_val_km": 1155.4382,
+      "eq_val_km": 31.3022,
+      "combined_val_km": 1186.7404,
+      "rf_share_of_rate": 0.9736,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MYS",
+      "income_group": "Upper middle income",
+      "network_km": 61888.2271,
+      "rf_mean_val_km": 1149.7671,
+      "eq_val_km": 0.7403,
+      "combined_val_km": 1150.5074,
+      "rf_share_of_rate": 0.9994,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MMR",
+      "income_group": "Lower middle income",
+      "network_km": 75841.4742,
+      "rf_mean_val_km": 961.7292,
+      "eq_val_km": 107.2349,
+      "combined_val_km": 1068.9642,
+      "rf_share_of_rate": 0.8997,
+      "trigger_regime": "Rainfall-dominated"
+    }
+  ],
+  "top15_countries_by_intensity_min1000km": [
+    {
+      "iso3": "TWN",
+      "income_group": "High income",
+      "network_km": 33986.375967,
+      "combined_freq": 0.072219,
+      "mean_rf_freq": 0.051943,
+      "mean_eq_freq": 0.020276,
+      "rf_share_of_rate": 0.719241,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "PHL",
+      "income_group": "Upper middle income",
+      "network_km": 99011.783418,
+      "combined_freq": 0.045405,
+      "mean_rf_freq": 0.044283,
+      "mean_eq_freq": 0.001123,
+      "rf_share_of_rate": 0.975275,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "CRI",
+      "income_group": "High income",
+      "network_km": 9010.790858,
+      "combined_freq": 0.031493,
+      "mean_rf_freq": 0.009511,
+      "mean_eq_freq": 0.021983,
+      "rf_share_of_rate": 0.301991,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "NPL",
+      "income_group": "Lower middle income",
+      "network_km": 27627.797536,
+      "combined_freq": 0.028702,
+      "mean_rf_freq": 0.014147,
+      "mean_eq_freq": 0.014555,
+      "rf_share_of_rate": 0.492887,
+      "trigger_regime": "Dual-trigger"
+    },
+    {
+      "iso3": "KGZ",
+      "income_group": "Lower middle income",
+      "network_km": 14973.129886,
+      "combined_freq": 0.024193,
+      "mean_rf_freq": 0.003329,
+      "mean_eq_freq": 0.020865,
+      "rf_share_of_rate": 0.137582,
+      "trigger_regime": "Earthquake-dominated"
+    },
+    {
+      "iso3": "BTN",
+      "income_group": "Lower middle income",
+      "network_km": 5649.88254,
+      "combined_freq": 0.022257,
+      "mean_rf_freq": 0.019974,
+      "mean_eq_freq": 0.002283,
+      "rf_share_of_rate": 0.897431,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MYS",
+      "income_group": "Upper middle income",
+      "network_km": 61888.227066,
+      "combined_freq": 0.01859,
+      "mean_rf_freq": 0.018578,
+      "mean_eq_freq": 1.2e-05,
+      "rf_share_of_rate": 0.999357,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "TJK",
+      "income_group": "Lower middle income",
+      "network_km": 12397.399745,
+      "combined_freq": 0.017702,
+      "mean_rf_freq": 0.004057,
+      "mean_eq_freq": 0.013645,
+      "rf_share_of_rate": 0.229191,
+      "trigger_regime": "Earthquake-dominated"
+    },
+    {
+      "iso3": "VNM",
+      "income_group": "Upper middle income",
+      "network_km": 136240.138274,
+      "combined_freq": 0.017228,
+      "mean_rf_freq": 0.017201,
+      "mean_eq_freq": 2.7e-05,
+      "rf_share_of_rate": 0.998431,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "LBR",
+      "income_group": "Low income",
+      "network_km": 6803.971796,
+      "combined_freq": 0.016271,
+      "mean_rf_freq": 0.01627,
+      "mean_eq_freq": 0.0,
+      "rf_share_of_rate": 0.999983,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MMR",
+      "income_group": "Lower middle income",
+      "network_km": 75841.4742,
+      "combined_freq": 0.014095,
+      "mean_rf_freq": 0.012681,
+      "mean_eq_freq": 0.001414,
+      "rf_share_of_rate": 0.899683,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "GTM",
+      "income_group": "Upper middle income",
+      "network_km": 20641.775728,
+      "combined_freq": 0.013587,
+      "mean_rf_freq": 0.011495,
+      "mean_eq_freq": 0.002092,
+      "rf_share_of_rate": 0.84602,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "MNE",
+      "income_group": "Upper middle income",
+      "network_km": 3083.030225,
+      "combined_freq": 0.012895,
+      "mean_rf_freq": 0.012328,
+      "mean_eq_freq": 0.000567,
+      "rf_share_of_rate": 0.956034,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "HKG",
+      "income_group": "High income",
+      "network_km": 1939.602314,
+      "combined_freq": 0.012728,
+      "mean_rf_freq": 0.012728,
+      "mean_eq_freq": 0.0,
+      "rf_share_of_rate": 1.0,
+      "trigger_regime": "Rainfall-dominated"
+    },
+    {
+      "iso3": "TUR",
+      "income_group": "Upper middle income",
+      "network_km": 360451.80187,
+      "combined_freq": 0.012561,
+      "mean_rf_freq": 0.004395,
+      "mean_eq_freq": 0.008166,
+      "rf_share_of_rate": 0.349925,
+      "trigger_regime": "Dual-trigger"
+    }
+  ]
+}

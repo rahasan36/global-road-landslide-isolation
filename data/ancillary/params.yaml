@@ -1,0 +1,89 @@
+# Model parameters. Everything here that is uncertain is sampled, not fixed.
+
+monte_carlo:
+  n_realizations: 1000        # set empirically in the pilot from the CV criterion
+  seed: 20260823
+  convergence_cv_target: 0.01
+
+sampling:
+  segment_max_length_m: 500   # linear assets split to this before hazard sampling
+  extrapolate_tail: false     # do not invent loss beyond the longest return period
+
+# Damage state to central damage ratio. HAZUS convention, which most of the
+# underlying curves inherit. Sampled as a named uncertainty dimension.
+damage_state_ratios:
+  slight:    {low: 0.02, mode: 0.05, high: 0.10}
+  minor:     {low: 0.02, mode: 0.05, high: 0.10}
+  moderate:  {low: 0.10, mode: 0.20, high: 0.35}
+  extensive: {low: 0.40, mode: 0.55, high: 0.75}
+  complete:  {low: 1.00, mode: 1.00, high: 1.00}
+
+# Reconstruction cost, USD per km for linear assets, per asset for point assets.
+# Central values are placeholders pending the ROCKS extraction; the ranges are
+# what the Monte Carlo actually uses and they are deliberately wide because
+# reconstruction cost drove up to 60% of bridge loss variance in Koks et al. 2019.
+unit_costs:
+  road_motorway:   {unit: km, low: 2.0e+6, mode: 5.0e+6, high: 1.2e+7}
+  road_trunk:      {unit: km, low: 8.0e+5, mode: 2.0e+6, high: 5.0e+6}
+  road_primary:    {unit: km, low: 4.0e+5, mode: 1.0e+6, high: 2.5e+6}
+  road_secondary:  {unit: km, low: 2.0e+5, mode: 5.0e+5, high: 1.2e+6}
+  road_tertiary:   {unit: km, low: 8.0e+4, mode: 2.0e+5, high: 5.0e+5}
+  road_other:      {unit: km, low: 3.0e+4, mode: 8.0e+4, high: 2.0e+5}
+  rail_track:      {unit: km, low: 1.0e+6, mode: 3.0e+6, high: 8.0e+6}
+  rail_electrified: {unit: km, low: 2.0e+6, mode: 5.0e+6, high: 1.2e+7}
+  bridge_road:     {unit: count, low: 5.0e+5, mode: 2.0e+6, high: 1.0e+7}
+  tunnel:          {unit: count, low: 2.0e+6, mode: 1.0e+7, high: 5.0e+7}
+
+# Service loss currency.
+service:
+  disruption_threshold: {low: 0.05, mode: 0.15, high: 0.35}
+  unreachable_penalty_h: 24.0
+  destination_classes: [health_facility, education, urban_centre, port_airport]
+  urban_centre_min_pop: 50000
+  repair_duration_days:      # multiplied by sqrt(damage ratio)
+    flood: 14
+    coastal_flood: 21
+    earthquake: 60
+    windstorm: 7
+    landslide: 30
+
+# Adaptation appraisal.
+adaptation:
+  discount_rates:            # cost of capital by income group, Koks et al. 2019
+    Low income: 0.12
+    Lower middle income: 0.09
+    Upper middle income: 0.06
+    High income: 0.03
+  design_life_years:
+    road_motorway: 20
+    road_trunk: 20
+    road_primary: 20
+    road_secondary: 15
+    road_tertiary: 6
+    rail_track: 30
+  maintenance_fraction: 0.005    # periodic + routine, annualized
+  options: [raise_design_standard, protect_in_place, harden_asset,
+            add_redundancy, accept_and_budget]
+
+# Aggregation.
+aggregation:
+  admin_levels: [1, 2]
+  income_groups: [Low income, Lower middle income, Upper middle income, High income]
+  regional_schemes: [ipcc_ar6, ssp]
+  report_quantiles: [0.05, 0.5, 0.95]
+
+# Pilot phase. Five contrasting countries; DesInventar coverage must be
+# confirmed for each BEFORE it is committed to.
+pilot:
+  countries:
+    - {iso3: BGD, name: Bangladesh,  rationale: "lower-middle income, extreme flood exposure, dense rural network"}
+    - {iso3: JPN, name: Japan,       rationale: "high income, multi-hazard, high-quality validation data"}
+    - {iso3: BRA, name: Brazil,      rationale: "upper-middle income, landslide plus flood, large network"}
+    - {iso3: MOZ, name: Mozambique,  rationale: "low income, cyclone plus flood, weak network redundancy"}
+    - {iso3: FJI, name: Fiji,        rationale: "small island developing state, cyclone dominant"}
+  aoi_bbox:
+    BGD: [88.0, 20.5, 92.7, 26.7]
+    JPN: [122.9, 24.0, 146.0, 45.6]
+    BRA: [-74.0, -33.8, -34.8, 5.3]
+    MOZ: [30.2, -26.9, 40.9, -10.4]
+    FJI: [176.9, -19.2, -178.2, -15.7]

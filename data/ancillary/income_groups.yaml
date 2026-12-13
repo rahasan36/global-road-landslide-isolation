@@ -1,0 +1,165 @@
+# World Bank income classification, FY2025 (2023 GNI per capita, Atlas method).
+#
+# Natural Earth carries an INCOME_GRP field but it is ~2015 vintage and
+# misclassifies a long list of countries that have since moved group, including
+# Bangladesh, Nepal, Kenya, Cambodia and Myanmar (all now lower-middle, listed
+# as low) and Romania, Chile, Panama, Bulgaria, Croatia and Guyana (all now high
+# income). Income group drives BOTH the discount rate and the protection
+# standard, so a stale value propagates into every downstream result. This file
+# is the authoritative mapping for the project.
+#
+# Territories and dependencies that Natural Earth carries but the World Bank
+# does not classify are assigned the group of their administering state, or
+# omitted, in which case the combine step assigns them "Lower middle income"
+# and flags them in `unclassified_iso3`.
+
+low_income: [AFG, BDI, CAF, TCD, COD, ERI, ETH, GMB, GNB, LBR, MDG, MWI, MLI,
+             MOZ, NER, RWA, SLE, SOM, SSD, SDN, SYR, TGO, UGA, YEM, PRK, BFA]
+
+lower_middle_income: [AGO, BGD, BEN, BTN, BOL, CPV, KHM, CMR, COM, COG, CIV,
+                      DJI, EGY, SLV, SWZ, GHA, GIN, HTI, HND, IND, IRN, JOR,
+                      KEN, KIR, KGZ, LAO, LSO, MRT, FSM, MAR, MMR, NPL, NIC,
+                      NGA, PAK, PNG, PHL, WSM, STP, SEN, SLB, LKA, TZA, TJK,
+                      TLS, TUN, UKR, UZB, VUT, VNM, PSE, ZMB, ZWE]
+
+upper_middle_income: [ALB, DZA, ARG, ARM, AZE, BLR, BLZ, BIH, BWA, BRA, CHN,
+                      COL, CRI, CUB, DMA, DOM, ECU, GNQ, FJI, GAB, GEO, GRD,
+                      IDN, IRQ, JAM, KAZ, LBN, LBY, MYS, MDV, MHL, MUS, MEX,
+                      MDA, MNG, MNE, NAM, MKD, PRY, PER, RUS, LCA, VCT, SRB,
+                      ZAF, SUR, THA, TON, TUR, TKM, TUV, VEN]
+
+high_income: [AND, ATG, ARE, AUS, AUT, BHS, BHR, BRB, BEL, BMU, BGR, CAN, CYM,
+              CHL, HRV, CYP, CZE, DNK, EST, FRO, FIN, FRA, PYF, DEU, GRC, GRL,
+              GUM, GUY, HKG, HUN, ISL, IRL, ISR, ITA, JPN, KWT, LVA, LIE, LTU,
+              LUX, MAC, MLT, MCO, NCL, NLD, NZL, NOR, OMN, PLW, PAN, POL, PRT,
+              PRI, QAT, ROU, SMR, SAU, SYC, SGP, SVK, SVN, KOR, ESP, KNA, SXM,
+              SWE, CHE, TWN, TTO, GBR, USA, URY, VGB, VIR, NRU, CUW, ABW, ALA,
+              IMN, JEY, GGY, MNP, ASM, GIB, MTQ, GLP, REU, MYT, SPM, WLF, BLM,
+              MAF, ATF, SJM, FLK, SHN, MSR, TCA, AIA, VAT, NIU, COK, TKL, NFK,
+              CXR, CCK, HMD, IOT, PCN, SGS, ATA, UMI, BVT]
+
+# Paved share of the total road network, where a national figure is available.
+# Sources are CIA World Factbook roadways entries and national statistical
+# offices. Countries absent here fall back to the income-group median, which is
+# stated in the methods as an assumption and is a sampled parameter.
+paved_fraction_default_by_group:
+  Low income: 0.20
+  Lower middle income: 0.45
+  Upper middle income: 0.55
+  High income: 0.85
+
+paved_fraction:
+  AFG: 0.29
+  AGO: 0.11
+  ALB: 0.39
+  ARE: 1.00
+  ARG: 0.31
+  AUS: 0.44
+  AUT: 1.00
+  BDI: 0.10
+  BEL: 1.00
+  BEN: 0.10
+  BFA: 0.24
+  BGD: 0.45
+  BGR: 0.99
+  BOL: 0.11
+  BRA: 0.14
+  BTN: 0.62
+  BWA: 0.33
+  CAN: 0.40
+  CHE: 1.00
+  CHL: 0.25
+  CHN: 0.72
+  CIV: 0.08
+  CMR: 0.10
+  COD: 0.03
+  COG: 0.10
+  COL: 0.28
+  CRI: 0.26
+  CZE: 1.00
+  DEU: 1.00
+  DNK: 1.00
+  DOM: 0.50
+  DZA: 0.77
+  ECU: 0.20
+  EGY: 0.90
+  ESP: 1.00
+  ETH: 0.14
+  FIN: 0.65
+  FRA: 1.00
+  GBR: 1.00
+  GHA: 0.24
+  GIN: 0.10
+  GRC: 0.92
+  GTM: 0.45
+  HND: 0.21
+  HRV: 1.00
+  HUN: 0.40
+  IDN: 0.57
+  IND: 0.63
+  IRL: 1.00
+  IRN: 0.79
+  IRQ: 0.84
+  ISR: 1.00
+  ITA: 1.00
+  JAM: 0.73
+  JPN: 0.83
+  KAZ: 0.89
+  KEN: 0.22
+  KHM: 0.28
+  KOR: 0.84
+  LAO: 0.14
+  LKA: 0.81
+  MAR: 0.70
+  MDG: 0.11
+  MEX: 0.38
+  MLI: 0.20
+  MMR: 0.37
+  MNG: 0.11
+  MOZ: 0.21
+  MWI: 0.45
+  MYS: 0.82
+  NAM: 0.14
+  NER: 0.21
+  NGA: 0.15
+  NLD: 0.90
+  NOR: 0.81
+  NPL: 0.54
+  NZL: 0.66
+  PAK: 0.72
+  PER: 0.17
+  PHL: 0.60
+  PNG: 0.04
+  POL: 0.71
+  PRT: 0.86
+  PRY: 0.51
+  ROU: 0.51
+  RUS: 0.71
+  RWA: 0.25
+  SAU: 0.22
+  SDN: 0.04
+  SEN: 0.35
+  SLE: 0.08
+  SOM: 0.12
+  SRB: 0.64
+  SSD: 0.02
+  SVK: 0.87
+  SWE: 0.80
+  SYR: 0.20
+  TCD: 0.01
+  TGO: 0.32
+  THA: 0.83
+  TUN: 0.76
+  TUR: 0.51
+  TZA: 0.08
+  UGA: 0.23
+  UKR: 0.97
+  URY: 0.10
+  USA: 0.67
+  UZB: 0.87
+  VEN: 0.34
+  VNM: 0.58
+  YEM: 0.09
+  ZAF: 0.22
+  ZMB: 0.22
+  ZWE: 0.19

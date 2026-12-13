@@ -1,0 +1,685 @@
+{
+  "seed": 20261204,
+  "n_countries": 214,
+  "n_ar6_regions": 44,
+  "baseline_gwl_c": 0.8,
+  "beta_central": 1.5,
+  "beta_sensitivity": [
+    1.0,
+    2.2
+  ],
+  "global_baseline_decomposition": {
+    "total_road_km": 17530855.09068565,
+    "rf_val_km": 55907.72523738126,
+    "eq_val_km": 14839.91467612637,
+    "dual_val_km": 70747.63991350762,
+    "rf_share_pct": 79.02415586686868,
+    "eq_share_pct": 20.975844133131332
+  },
+  "scenarios": {
+    "ssp245_2050": {
+      "ssp": "SSP2-4.5",
+      "year": 2050,
+      "gwl_c": 2.0,
+      "dt_above_1980_2018_c": 1.2,
+      "rf_val_km_base": 55907.72523738126,
+      "eq_val_km_fixed": 14839.91467612637,
+      "dual_val_km_base": 70747.63991350762,
+      "rf_val_km_future_med": 63568.96810153803,
+      "dual_val_km_future_med": 78408.8827776644,
+      "rf_escalation_pct_med": 13.703370744610936,
+      "dual_escalation_pct_med": 10.828973056236249,
+      "dual_escalation_pct_gcm_iqr": [
+        7.047413581858886,
+        15.074448624871655
+      ],
+      "dual_escalation_pct_beta_1p0_to_2p2": [
+        7.059558689432133,
+        16.39274472623698
+      ],
+      "base_iso_pop_500k": 2501342.0532473447,
+      "future_iso_pop_500k_med": 2780188.652317988,
+      "add_iso_pop_500k_med": 278846.59907064354,
+      "add_iso_pop_500k_gcm_iqr": [
+        180497.1596352756,
+        394460.1882108436
+      ],
+      "add_iso_pop_500k_beta_range": [
+        182013.76992040314,
+        421327.92234148644
+      ],
+      "iso_pop_escalation_pct_med": 11.147879543648719,
+      "base_iso_person_days_500k": 23596015.10851416,
+      "future_iso_person_days_500k_med": 26220481.50327827,
+      "add_iso_person_days_500k_med": 2624466.3947641104,
+      "add_iso_person_days_500k_gcm_iqr": [
+        1686476.3691562936,
+        3716307.3201941513
+      ],
+      "add_iso_person_days_500k_beta_range": [
+        1712508.1673176065,
+        3967439.504883863
+      ],
+      "iso_pd_escalation_pct_med": 11.122498365485125
+    },
+    "ssp245_2080": {
+      "ssp": "SSP2-4.5",
+      "year": 2080,
+      "gwl_c": 2.7,
+      "dt_above_1980_2018_c": 1.9000000000000001,
+      "rf_val_km_base": 55907.72523738126,
+      "eq_val_km_fixed": 14839.91467612637,
+      "dual_val_km_base": 70747.63991350762,
+      "rf_val_km_future_med": 68527.77344945396,
+      "dual_val_km_future_med": 83367.68812558033,
+      "rf_escalation_pct_med": 22.57299533917476,
+      "dual_escalation_pct_med": 17.838119020650474,
+      "dual_escalation_pct_gcm_iqr": [
+        11.46620384564116,
+        25.185858050032092
+      ],
+      "dual_escalation_pct_beta_1p0_to_2p2": [
+        11.473488000532784,
+        27.528791457999464
+      ],
+      "base_iso_pop_500k": 2501342.0532473447,
+      "future_iso_pop_500k_med": 2959597.274935888,
+      "add_iso_pop_500k_med": 458255.22168854345,
+      "add_iso_pop_500k_gcm_iqr": [
+        293061.71414321195,
+        657544.5297439946
+      ],
+      "add_iso_pop_500k_beta_range": [
+        295379.089495942,
+        704916.796919459
+      ],
+      "iso_pop_escalation_pct_med": 18.320374100520066,
+      "base_iso_person_days_500k": 23596015.10851416,
+      "future_iso_person_days_500k_med": 27911728.963191092,
+      "add_iso_person_days_500k_med": 4315713.854676932,
+      "add_iso_person_days_500k_gcm_iqr": [
+        2739190.303776391,
+        6200491.096400313
+      ],
+      "add_iso_person_days_500k_beta_range": [
+        2780228.082704883,
+        6644270.442043584
+      ],
+      "iso_pd_escalation_pct_med": 18.29001140586527
+    },
+    "ssp585_2050": {
+      "ssp": "SSP5-8.5",
+      "year": 2050,
+      "gwl_c": 2.4,
+      "dt_above_1980_2018_c": 1.5999999999999999,
+      "rf_val_km_base": 55907.72523738126,
+      "eq_val_km_fixed": 14839.91467612637,
+      "dual_val_km_base": 70747.63991350762,
+      "rf_val_km_future_med": 66355.69940495031,
+      "dual_val_km_future_med": 81195.61408107668,
+      "rf_escalation_pct_med": 18.68788995296715,
+      "dual_escalation_pct_med": 14.767947284661664,
+      "dual_escalation_pct_gcm_iqr": [
+        9.543481676250694,
+        20.723777732925978
+      ],
+      "dual_escalation_pct_beta_1p0_to_2p2": [
+        9.554035748318594,
+        22.601469901216962
+      ],
+      "base_iso_pop_500k": 2501342.0532473447,
+      "future_iso_pop_500k_med": 2881115.8960973658,
+      "add_iso_pop_500k_med": 379773.8428500211,
+      "add_iso_pop_500k_gcm_iqr": [
+        244139.17195012886,
+        541601.1272251508
+      ],
+      "add_iso_pop_500k_beta_range": [
+        246122.03308734205,
+        579699.233716195
+      ],
+      "iso_pop_escalation_pct_med": 15.18280326183231,
+      "base_iso_person_days_500k": 23596015.10851416,
+      "future_iso_person_days_500k_med": 27171647.47275114,
+      "add_iso_person_days_500k_med": 3575632.3642369807,
+      "add_iso_person_days_500k_gcm_iqr": [
+        2281570.7174527682,
+        5105151.447044428
+      ],
+      "add_iso_person_days_500k_beta_range": [
+        2316202.5551491827,
+        5461703.8798776865
+      ],
+      "iso_pd_escalation_pct_med": 15.153543290226084
+    },
+    "ssp585_2080": {
+      "ssp": "SSP5-8.5",
+      "year": 2080,
+      "gwl_c": 4.4,
+      "dt_above_1980_2018_c": 3.6000000000000005,
+      "rf_val_km_base": 55907.72523738126,
+      "eq_val_km_fixed": 14839.91467612637,
+      "dual_val_km_base": 70747.63991350762,
+      "rf_val_km_future_med": 82290.6584357091,
+      "dual_val_km_future_med": 97130.57311183546,
+      "rf_escalation_pct_med": 47.19013890532534,
+      "dual_escalation_pct_med": 37.291608922336124,
+      "dual_escalation_pct_gcm_iqr": [
+        23.236125047318335,
+        54.58822596835824
+      ],
+      "dual_escalation_pct_beta_1p0_to_2p2": [
+        23.186062575948956,
+        60.464716701233066
+      ],
+      "base_iso_pop_500k": 2501342.0532473447,
+      "future_iso_pop_500k_med": 3453146.422726623,
+      "add_iso_pop_500k_med": 951804.3694792781,
+      "add_iso_pop_500k_gcm_iqr": [
+        590661.8264465104,
+        1415256.9317462142
+      ],
+      "add_iso_pop_500k_beta_range": [
+        594577.0317506101,
+        1531453.4671096965
+      ],
+      "iso_pop_escalation_pct_med": 38.05174779049537,
+      "base_iso_person_days_500k": 23596015.10851416,
+      "future_iso_person_days_500k_med": 32574747.543814387,
+      "add_iso_person_days_500k_med": 8978732.435300227,
+      "add_iso_person_days_500k_gcm_iqr": [
+        5525971.5175621435,
+        13378966.990008168
+      ],
+      "add_iso_person_days_500k_beta_range": [
+        5602160.015306983,
+        14474009.646648787
+      ],
+      "iso_pd_escalation_pct_med": 38.05190153510466
+    }
+  },
+  "pyro_and_heat_cascades_global": [
+    {
+      "level": "high",
+      "km": 17530855.090685654,
+      "km_ls": 1239812.5622458807,
+      "km_wf": 12727501.924682986,
+      "km_ht": 3082365.309380946,
+      "km_ls_wf": 837080.9908261554,
+      "km_ls_ht": 39336.60164939004,
+      "km_ls_dr": 647355.7163902165,
+      "km_ls_wf_dr": 437774.79276952177,
+      "km_ls_wf_ht": 27750.868083440524,
+      "total_road_km": 17530855.09068565,
+      "ls_wf_expected_indep_km": 900111.0721983288,
+      "ls_wf_enrichment": 0.9299752182603022,
+      "ls_ht_expected_indep_km": 217990.23562928455,
+      "ls_ht_enrichment": 0.1804512093664878
+    },
+    {
+      "level": "material",
+      "km": 17530855.09068565,
+      "km_ls": 2523417.19855922,
+      "km_wf": 15653642.252664633,
+      "km_ht": 10933285.940067492,
+      "km_ls_wf": 2269895.885895013,
+      "km_ls_ht": 969370.3777826558,
+      "km_ls_dr": 2069557.2716636292,
+      "km_ls_wf_dr": 1861646.973512743,
+      "km_ls_wf_ht": 866585.978677452,
+      "total_road_km": 17530855.09068565,
+      "ls_wf_expected_indep_km": 2253208.407469776,
+      "ls_wf_enrichment": 1.0074060962891471,
+      "ls_ht_expected_indep_km": 1573753.3414779354,
+      "ls_ht_enrichment": 0.6159608067121277
+    },
+    {
+      "level": "presence",
+      "km": 17530855.090685654,
+      "km_ls": 17456044.707460932,
+      "km_wf": 16435251.160823412,
+      "km_ht": 17529542.510827962,
+      "km_ls_wf": 16376045.338405859,
+      "km_ls_ht": 17456044.589734986,
+      "km_ls_dr": 17393333.578267287,
+      "km_ls_wf_dr": 16331485.110087212,
+      "km_ls_wf_ht": 16376045.220679913,
+      "total_road_km": 17530855.09068565,
+      "ls_wf_expected_indep_km": 16365116.108575508,
+      "ls_wf_enrichment": 1.0006678369867859,
+      "ls_ht_expected_indep_km": 17454737.728847545,
+      "ls_ht_enrichment": 1.0000748714135808
+    }
+  ],
+  "latitude_belts_cascades": [
+    {
+      "belt": "cryosphere_gt55N",
+      "level": "high",
+      "km_ls": 23673.997055472366,
+      "km_wf": 782076.1479627291,
+      "km_ht": 0.0,
+      "km_ls_wf": 7219.008579973261,
+      "km_ls_ht": 0.0,
+      "km_ls_wf_dr": 2723.164106675724,
+      "belt_total_road_km": 1920655.0507545357
+    },
+    {
+      "belt": "cryosphere_gt55N",
+      "level": "material",
+      "km_ls": 65194.941445849574,
+      "km_wf": 1509684.9167689816,
+      "km_ht": 65888.17746977312,
+      "km_ls_wf": 35554.61055091086,
+      "km_ls_ht": 178.74036199496274,
+      "km_ls_wf_dr": 30509.96230698346,
+      "belt_total_road_km": 1920655.0507545357
+    },
+    {
+      "belt": "cryosphere_gt55N",
+      "level": "presence",
+      "km_ls": 1910912.1679200586,
+      "km_wf": 1908060.1979597341,
+      "km_ht": 1920600.2838856345,
+      "km_ls_wf": 1898931.0929681382,
+      "km_ls_ht": 1910912.0722006124,
+      "km_ls_wf_dr": 1898912.8369314685,
+      "belt_total_road_km": 1920655.0507545357
+    },
+    {
+      "belt": "high_mountain_25N_45N",
+      "level": "high",
+      "km_ls": 643313.752541007,
+      "km_wf": 5468549.099168745,
+      "km_ht": 2417934.9048174806,
+      "km_ls_wf": 428147.81724609237,
+      "km_ls_ht": 22109.522119233956,
+      "km_ls_wf_dr": 220440.84434781503,
+      "belt_total_road_km": 7201617.731601554
+    },
+    {
+      "belt": "high_mountain_25N_45N",
+      "level": "material",
+      "km_ls": 1301703.124481897,
+      "km_wf": 6467111.386039613,
+      "km_ht": 5741616.864355459,
+      "km_ls_wf": 1208174.6513524635,
+      "km_ls_ht": 637748.0093200444,
+      "km_ls_wf_dr": 990097.5461159921,
+      "belt_total_road_km": 7201617.731601554
+    },
+    {
+      "belt": "high_mountain_25N_45N",
+      "level": "presence",
+      "km_ls": 7168944.17877363,
+      "km_wf": 6505409.464156848,
+      "km_ht": 7200454.167498463,
+      "km_ls_wf": 6480670.062189359,
+      "km_ls_ht": 7168944.17877363,
+      "km_ls_wf_dr": 6477890.07054811,
+      "belt_total_road_km": 7201617.731601554
+    },
+    {
+      "belt": "other_lat",
+      "level": "high",
+      "km_ls": 272057.3346995479,
+      "km_wf": 3135150.481838387,
+      "km_ht": 7684.211377102333,
+      "km_ls_wf": 187331.1678138205,
+      "km_ls_ht": 15.006786640602844,
+      "km_ls_wf_dr": 93156.20273780313,
+      "belt_total_road_km": 4179331.096601036
+    },
+    {
+      "belt": "other_lat",
+      "level": "material",
+      "km_ls": 547412.5772040784,
+      "km_wf": 3851318.942386696,
+      "km_ht": 2199499.993510692,
+      "km_ls_wf": 493302.82522839674,
+      "km_ls_ht": 98075.92672565843,
+      "km_ls_wf_dr": 406673.6040236588,
+      "belt_total_road_km": 4179331.096601036
+    },
+    {
+      "belt": "other_lat",
+      "level": "presence",
+      "km_ls": 4161101.5765002323,
+      "km_wf": 4004933.6501728348,
+      "km_ht": 4179329.415133109,
+      "km_ls_wf": 3989155.636168972,
+      "km_ls_ht": 4161101.5544937323,
+      "km_ls_wf_dr": 3989127.213468678,
+      "belt_total_road_km": 4179331.096601036
+    },
+    {
+      "belt": "tropics_25S_25N",
+      "level": "high",
+      "km_ls": 300767.47794985346,
+      "km_wf": 3341726.195713125,
+      "km_ht": 656746.1931863633,
+      "km_ls_wf": 214382.99718626932,
+      "km_ls_ht": 17212.072743515477,
+      "km_ls_wf_dr": 121454.5815772279,
+      "belt_total_road_km": 4229251.211728526
+    },
+    {
+      "belt": "tropics_25S_25N",
+      "level": "material",
+      "km_ls": 609106.5554273949,
+      "km_wf": 3825527.007469342,
+      "km_ht": 2926280.904731569,
+      "km_ls_wf": 532863.7987632415,
+      "km_ls_ht": 233367.70137495792,
+      "km_ls_wf_dr": 434365.86106610845,
+      "belt_total_road_km": 4229251.211728526
+    },
+    {
+      "belt": "tropics_25S_25N",
+      "level": "presence",
+      "km_ls": 4215086.78426701,
+      "km_wf": 4016847.848533996,
+      "km_ht": 4229158.644310756,
+      "km_ls_wf": 4007288.5470793894,
+      "km_ls_ht": 4215086.78426701,
+      "km_ls_wf_dr": 3965554.9891389553,
+      "belt_total_road_km": 4229251.211728526
+    }
+  ],
+  "latitude_belts_b7_exposed_km": [
+    {
+      "belt": "cryosphere_gt55N",
+      "eq": 105785.73706636153,
+      "rf_mean": 62970.35553457458,
+      "rf_median": 62548.491336520674
+    },
+    {
+      "belt": "high_mountain_25N_45N",
+      "eq": 2832451.5434801956,
+      "rf_mean": 1294067.0871261442,
+      "rf_median": 1083781.2874457992
+    },
+    {
+      "belt": "other_lat",
+      "eq": 1481566.8571223123,
+      "rf_mean": 481633.88846272166,
+      "rf_median": 471480.47984752734
+    },
+    {
+      "belt": "tropics_25S_25N",
+      "eq": 1170838.7987294125,
+      "rf_mean": 738111.7408307324,
+      "rf_median": 520860.7390594304
+    }
+  ],
+  "latitude_belts_b7_val_km": [
+    {
+      "belt": "cryosphere_gt55N",
+      "eq": 40.308549287681416,
+      "rf_mean": 684.4529289536054,
+      "rf_median": 664.7971936947226
+    },
+    {
+      "belt": "high_mountain_25N_45N",
+      "eq": 9996.064813922812,
+      "rf_mean": 22095.9272806862,
+      "rf_median": 15450.716494724398
+    },
+    {
+      "belt": "other_lat",
+      "eq": 2169.3239222560346,
+      "rf_mean": 6170.777782562611,
+      "rf_median": 6024.874627951899
+    },
+    {
+      "belt": "tropics_25S_25N",
+      "eq": 2634.2173906598396,
+      "rf_mean": 26956.56724517884,
+      "rf_median": 9480.869212671334
+    }
+  ],
+  "top_15_pyro_geomorphic_countries_material": [
+    {
+      "iso3": "CHN",
+      "income_group": "Upper middle income",
+      "km_ls": 527873.056059109,
+      "km_wf": 2816345.4877665816,
+      "km_ls_wf": 515581.20018649625,
+      "km_ls_wf_dr": 403804.4589518255,
+      "km_ls_ht": 228060.9491960703,
+      "ls_wf_enrichment": 1.0252078649090073
+    },
+    {
+      "iso3": "TUR",
+      "income_group": "Upper middle income",
+      "km_ls": 188746.22541096038,
+      "km_wf": 351659.0721689925,
+      "km_ls_wf": 182668.64383441926,
+      "km_ls_wf_dr": 167224.54899108002,
+      "km_ls_ht": 68735.48936826336,
+      "ls_wf_enrichment": 0.9919987026882863
+    },
+    {
+      "iso3": "IND",
+      "income_group": "Lower middle income",
+      "km_ls": 124633.82356564328,
+      "km_wf": 1267302.6113044438,
+      "km_ls_wf": 123274.83532673233,
+      "km_ls_wf_dr": 102113.06321547364,
+      "km_ls_ht": 79416.1226205139,
+      "ls_wf_enrichment": 0.9932447964761308
+    },
+    {
+      "iso3": "USA",
+      "income_group": "High income",
+      "km_ls": 123991.30347524524,
+      "km_wf": 2355748.430211566,
+      "km_ls_wf": 118311.33846344973,
+      "km_ls_wf_dr": 91480.97947734085,
+      "km_ls_ht": 54534.51773519165,
+      "ls_wf_enrichment": 0.9762192222660694
+    },
+    {
+      "iso3": "JPN",
+      "income_group": "High income",
+      "km_ls": 149729.25032992367,
+      "km_wf": 290202.6460172174,
+      "km_ls_wf": 112301.40291685457,
+      "km_ls_wf_dr": 105638.0130643456,
+      "km_ls_ht": 108872.86180581035,
+      "ls_wf_enrichment": 0.9419572725558283
+    },
+    {
+      "iso3": "PER",
+      "income_group": "Upper middle income",
+      "km_ls": 98165.22647894261,
+      "km_wf": 137886.81879772013,
+      "km_ls_wf": 94532.66296093272,
+      "km_ls_wf_dr": 72139.28340337369,
+      "km_ls_ht": 6357.332999078797,
+      "ls_wf_enrichment": 1.0103125581787054
+    },
+    {
+      "iso3": "MEX",
+      "income_group": "Upper middle income",
+      "km_ls": 88332.75127059245,
+      "km_wf": 325867.53038522427,
+      "km_ls_wf": 87943.20197928579,
+      "km_ls_wf_dr": 83419.33792519344,
+      "km_ls_ht": 31239.2755673169,
+      "ls_wf_enrichment": 1.0057187032549042
+    },
+    {
+      "iso3": "ITA",
+      "income_group": "High income",
+      "km_ls": 80278.1385663898,
+      "km_wf": 216024.471875037,
+      "km_ls_wf": 72716.53632556918,
+      "km_ls_wf_dr": 60278.32108652788,
+      "km_ls_ht": 20035.905053080554,
+      "ls_wf_enrichment": 0.9777715301279178
+    },
+    {
+      "iso3": "FRA",
+      "income_group": "High income",
+      "km_ls": 61611.91671349091,
+      "km_wf": 470186.07450098847,
+      "km_ls_wf": 59519.68551223259,
+      "km_ls_wf_dr": 42637.98633104596,
+      "km_ls_ht": 4733.311494386283,
+      "ls_wf_enrichment": 0.9779796322784351
+    },
+    {
+      "iso3": "IRN",
+      "income_group": "Upper middle income",
+      "km_ls": 68434.38504553576,
+      "km_wf": 160803.9227936945,
+      "km_ls_wf": 49728.551284484114,
+      "km_ls_wf_dr": 21212.134676033646,
+      "km_ls_ht": 23363.154426518235,
+      "ls_wf_enrichment": 1.1997243174447931
+    },
+    {
+      "iso3": "ESP",
+      "income_group": "High income",
+      "km_ls": 46619.76054069659,
+      "km_wf": 219409.53301072348,
+      "km_ls_wf": 43031.68819147126,
+      "km_ls_wf_dr": 35855.86608431516,
+      "km_ls_ht": 5561.965677460535,
+      "ls_wf_enrichment": 0.9960811911797681
+    },
+    {
+      "iso3": "BRA",
+      "income_group": "Upper middle income",
+      "km_ls": 43621.59377773499,
+      "km_wf": 693125.1675902786,
+      "km_ls_wf": 42588.39430384102,
+      "km_ls_wf_dr": 40494.011795007566,
+      "km_ls_ht": 20134.46306573904,
+      "ls_wf_enrichment": 1.030442682258683
+    },
+    {
+      "iso3": "AFG",
+      "income_group": "Low income",
+      "km_ls": 41723.38357766892,
+      "km_wf": 89451.70982662302,
+      "km_ls_wf": 41204.78107662463,
+      "km_ls_wf_dr": 35242.087380872435,
+      "km_ls_ht": 5341.902695815273,
+      "ls_wf_enrichment": 1.1899533429227627
+    },
+    {
+      "iso3": "VNM",
+      "income_group": "Upper middle income",
+      "km_ls": 38240.181794577904,
+      "km_wf": 128575.02608612257,
+      "km_ls_wf": 36990.51067120929,
+      "km_ls_wf_dr": 28441.05615679767,
+      "km_ls_ht": 28439.090575281225,
+      "ls_wf_enrichment": 1.0249881237401346
+    },
+    {
+      "iso3": "KOR",
+      "income_group": "High income",
+      "km_ls": 35945.35882727036,
+      "km_wf": 103331.84572998712,
+      "km_ls_wf": 34397.25206364719,
+      "km_ls_wf_dr": 31214.71747564378,
+      "km_ls_ht": 31953.45523800276,
+      "ls_wf_enrichment": 1.0284045425380874
+    }
+  ],
+  "top_10_ar6_regions_ssp585_2080": [
+    {
+      "ar6": "EAS",
+      "ar6_name": "E.Asia",
+      "dual_val_km": 13409.236725182725,
+      "dual_val_km_fut_med": 18723.68594296206,
+      "dual_escalation_pct_med": 39.63274962398664,
+      "eq_tectonic_share_base_pct": 23.243978464808983,
+      "add_iso_pd_500k_med": 293901.4520504741
+    },
+    {
+      "ar6": "SAS",
+      "ar6_name": "S.Asia",
+      "dual_val_km": 11297.49081988242,
+      "dual_val_km_fut_med": 17148.804699233242,
+      "dual_escalation_pct_med": 51.79303946902185,
+      "eq_tectonic_share_base_pct": 6.388478719288513,
+      "add_iso_pd_500k_med": 1583019.3591544977
+    },
+    {
+      "ar6": "SEA",
+      "ar6_name": "S.E.Asia",
+      "dual_val_km": 10152.222566156728,
+      "dual_val_km_fut_med": 14928.628728109474,
+      "dual_escalation_pct_med": 47.04788661623012,
+      "eq_tectonic_share_base_pct": 2.332269379999112,
+      "add_iso_pd_500k_med": 3063087.3123367787
+    },
+    {
+      "ar6": "MED",
+      "ar6_name": "Mediterranean",
+      "dual_val_km": 6582.640064952882,
+      "dual_val_km_fut_med": 7792.2654790997085,
+      "dual_escalation_pct_med": 18.37599203679815,
+      "eq_tectonic_share_base_pct": 38.123293677977934,
+      "add_iso_pd_500k_med": 4768.61131981061
+    },
+    {
+      "ar6": "TIB",
+      "ar6_name": "Tibetan-Plateau",
+      "dual_val_km": 4110.9005184278685,
+      "dual_val_km_fut_med": 5774.56149424294,
+      "dual_escalation_pct_med": 40.469502201705076,
+      "eq_tectonic_share_base_pct": 25.943483391041593,
+      "add_iso_pd_500k_med": 621665.3213966822
+    },
+    {
+      "ar6": "WCA",
+      "ar6_name": "W.C.Asia",
+      "dual_val_km": 3590.1829808835196,
+      "dual_val_km_fut_med": 4247.358189845779,
+      "dual_escalation_pct_med": 18.304783139508196,
+      "eq_tectonic_share_base_pct": 57.109348466413046,
+      "add_iso_pd_500k_med": 513034.39424777
+    },
+    {
+      "ar6": "ECA",
+      "ar6_name": "E.C.Asia",
+      "dual_val_km": 2725.7455817697814,
+      "dual_val_km_fut_med": 3699.8802713866266,
+      "dual_escalation_pct_med": 35.738283724350964,
+      "eq_tectonic_share_base_pct": 31.817185194469076,
+      "add_iso_pd_500k_med": 21735.553480681097
+    },
+    {
+      "ar6": "NWS",
+      "ar6_name": "N.W.South-America",
+      "dual_val_km": 2204.0976371913744,
+      "dual_val_km_fut_med": 2917.039854078628,
+      "dual_escalation_pct_med": 32.34621755666587,
+      "eq_tectonic_share_base_pct": 30.122739696835588,
+      "add_iso_pd_500k_med": 271697.9391677402
+    },
+    {
+      "ar6": "WCE",
+      "ar6_name": "West&Central-Europe",
+      "dual_val_km": 2122.0366514091475,
+      "dual_val_km_fut_med": 2915.5914596154225,
+      "dual_escalation_pct_med": 37.395904904814515,
+      "eq_tectonic_share_base_pct": 1.8193900046058469,
+      "add_iso_pd_500k_med": 842.6404250286951
+    },
+    {
+      "ar6": "NCA",
+      "ar6_name": "N.Central-America",
+      "dual_val_km": 2469.6493735022427,
+      "dual_val_km_fut_med": 2914.2779502305402,
+      "dual_escalation_pct_med": 18.003712652446843,
+      "eq_tectonic_share_base_pct": 42.997435780710205,
+      "add_iso_pd_500k_med": 17888.50932038184
+    }
+  ],
+  "runtime_sec": 12.42
+}

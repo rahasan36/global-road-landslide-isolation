@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Landslide isolation concentrates on single-access mountain roads"
+type: software
+authors:
+  - family-names: Ahasan
+    given-names: Rakibul
+    affiliation: "Environmental Systems Research Institute (Esri), Redlands, CA, USA 92373; Department of Geography, Texas A&M University, College Station, TX, USA 77843"
+    orcid: "https://orcid.org/0000-0003-4772-8499"
+  - family-names: Güneralp
+    given-names: Inci
+    affiliation: "Department of Geography, Texas A&M University, College Station, TX, USA 77843"
+  - family-names: Güneralp
+    given-names: Burak
+    affiliation: "Department of Geography, Texas A&M University, College Station, TX, USA 77843"
+    orcid: "https://orcid.org/0000-0002-5825-0630"
+repository-code: "https://github.com/rahasan36/global-road-landslide-isolation"
+license: CC-BY-NC-ND-4.0
+keywords:
+  - landslides
+  - road networks
+  - network redundancy
+  - urban isolation
+  - infrastructure risk
+  - climate adaptation
+  - mountain regions
