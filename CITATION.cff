@@ -7,13 +7,6 @@ authors:
     given-names: Rakibul
     affiliation: "Environmental Systems Research Institute (Esri), Redlands, CA, USA 92373; Department of Geography, Texas A&M University, College Station, TX, USA 77843"
     orcid: "https://orcid.org/0000-0003-4772-8499"
-  - family-names: Güneralp
-    given-names: Inci
-    affiliation: "Department of Geography, Texas A&M University, College Station, TX, USA 77843"
-  - family-names: Güneralp
-    given-names: Burak
-    affiliation: "Department of Geography, Texas A&M University, College Station, TX, USA 77843"
-    orcid: "https://orcid.org/0000-0002-5825-0630"
 repository-code: "https://github.com/rahasan36/global-road-landslide-isolation"
 license: CC-BY-NC-ND-4.0
 keywords:

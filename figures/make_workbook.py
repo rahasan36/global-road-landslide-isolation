@@ -43,7 +43,7 @@ def build_source_data_workbook():
     ws0.cell(1, 1, "Source Data for Figures and Extended Data Figures").font = title_font
     readme = [
         ("Project", "Landslide isolation concentrates on single-access mountain roads"),
-        ("Authors", "Rakibul Ahasan, Inci Güneralp, Burak Güneralp"),
+        ("Author", "Rakibul Ahasan"),
         ("Structure", "One sheet per figure (Fig1-Fig4, EDFig1-EDFig8) plus Contents and Inputs sheets"),
         ("Source data policy", "Derived summary values only. No hazard raster or road geometry is included"),
     ]
