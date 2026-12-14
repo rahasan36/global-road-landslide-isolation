@@ -24,7 +24,8 @@ REPO = Path(__file__).resolve().parents[1]
 SEED = 20261202
 MIN_NODES = 50
 MIN_CENTERS = 2
-MAX_CENTERS = 150
+MAX_CENTERS = 10**9
+ROUTE_SOURCES = 150
 MAX_EDGES = 3_500_000
 MAX_ATTACH_KM = 25.0
 MAX_ATTACH_DEG = MAX_ATTACH_KM / 111.32
@@ -693,7 +694,8 @@ def analyze_country(
     n_u = len(u_cnode)
     d0_mat = np.full((n_u, n_u), np.inf, dtype=np.float64)
 
-    for s_idx in range(n_u):
+    route_sources = np.argsort(u_pop, kind="stable")[::-1][:ROUTE_SOURCES]
+    for s_idx in route_sources:
         src = int(u_cnode[s_idx])
         dist, pred = dijkstra(G_intact, directed=False, indices=src, return_predecessors=True)
         d_sub = dist[u_cnode]
@@ -967,7 +969,7 @@ def analyze_country(
         else:
             thresh_res[pct] = {"iso500": 0.0, "isohub": 0.0, "disc_share": 0.0, "cut_km": 0.0}
 
-    det_sources = np.argsort(u_pop)[::-1][: (50 if cn > 50_000 else n_u)]
+    det_sources = route_sources[: (50 if cn > 50_000 else n_u)]
 
     def compute_detour(cut_edges_bool: np.ndarray):
         alive_e = ~cut_edges_bool

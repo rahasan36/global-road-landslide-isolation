@@ -25,42 +25,42 @@
       "rf_val_km_base": 55907.72523738126,
       "eq_val_km_fixed": 14839.91467612637,
       "dual_val_km_base": 70747.63991350762,
-      "rf_val_km_future_med": 63568.96810153803,
-      "dual_val_km_future_med": 78408.8827776644,
-      "rf_escalation_pct_med": 13.703370744610936,
-      "dual_escalation_pct_med": 10.828973056236249,
+      "rf_val_km_future_med": 61681.52119571005,
+      "dual_val_km_future_med": 76521.43587183641,
+      "rf_escalation_pct_med": 10.327366985177012,
+      "dual_escalation_pct_med": 8.161114583309818,
       "dual_escalation_pct_gcm_iqr": [
-        7.047413581858886,
-        15.074448624871655
+        3.5151935015224414,
+        12.289727053709475
       ],
       "dual_escalation_pct_beta_1p0_to_2p2": [
-        7.059558689432133,
-        16.39274472623698
+        5.342877433268547,
+        12.280454991762129
       ],
-      "base_iso_pop_500k": 2501342.0532473447,
-      "future_iso_pop_500k_med": 2780188.652317988,
-      "add_iso_pop_500k_med": 278846.59907064354,
+      "base_iso_pop_500k": 819968.3521577622,
+      "future_iso_pop_500k_med": 894043.5587651168,
+      "add_iso_pop_500k_med": 74075.20660735469,
       "add_iso_pop_500k_gcm_iqr": [
-        180497.1596352756,
-        394460.1882108436
+        31251.51253078063,
+        114807.05920327001
       ],
       "add_iso_pop_500k_beta_range": [
-        182013.76992040314,
-        421327.92234148644
+        48589.06137505884,
+        111146.87262654852
       ],
-      "iso_pop_escalation_pct_med": 11.147879543648719,
-      "base_iso_person_days_500k": 23596015.10851416,
-      "future_iso_person_days_500k_med": 26220481.50327827,
-      "add_iso_person_days_500k_med": 2624466.3947641104,
+      "iso_pop_escalation_pct_med": 9.033910444521961,
+      "base_iso_person_days_500k": 2443256.389918492,
+      "future_iso_person_days_500k_med": 2663779.606814648,
+      "add_iso_person_days_500k_med": 220523.21689615585,
       "add_iso_person_days_500k_gcm_iqr": [
-        1686476.3691562936,
-        3716307.3201941513
+        92503.32917578612,
+        342091.9097188106
       ],
       "add_iso_person_days_500k_beta_range": [
-        1712508.1673176065,
-        3967439.504883863
+        144652.13549767993,
+        330880.7471505231
       ],
-      "iso_pd_escalation_pct_med": 11.122498365485125
+      "iso_pd_escalation_pct_med": 9.025791063356744
     },
     "ssp245_2080": {
       "ssp": "SSP2-4.5",
@@ -70,42 +70,42 @@
       "rf_val_km_base": 55907.72523738126,
       "eq_val_km_fixed": 14839.91467612637,
       "dual_val_km_base": 70747.63991350762,
-      "rf_val_km_future_med": 68527.77344945396,
-      "dual_val_km_future_med": 83367.68812558033,
-      "rf_escalation_pct_med": 22.57299533917476,
-      "dual_escalation_pct_med": 17.838119020650474,
+      "rf_val_km_future_med": 65143.61700281342,
+      "dual_val_km_future_med": 79983.53167893979,
+      "rf_escalation_pct_med": 16.519884731881064,
+      "dual_escalation_pct_med": 13.054699459548743,
       "dual_escalation_pct_gcm_iqr": [
-        11.46620384564116,
-        25.185858050032092
+        5.598725881661392,
+        19.748736462291212
       ],
       "dual_escalation_pct_beta_1p0_to_2p2": [
-        11.473488000532784,
-        27.528791457999464
+        8.459555936008508,
+        19.933855018662992
       ],
-      "base_iso_pop_500k": 2501342.0532473447,
-      "future_iso_pop_500k_med": 2959597.274935888,
-      "add_iso_pop_500k_med": 458255.22168854345,
+      "base_iso_pop_500k": 819968.3521577622,
+      "future_iso_pop_500k_med": 937975.9703253418,
+      "add_iso_pop_500k_med": 118007.61816757964,
       "add_iso_pop_500k_gcm_iqr": [
-        293061.71414321195,
-        657544.5297439946
+        49646.10224619636,
+        183399.94277467707
       ],
       "add_iso_pop_500k_beta_range": [
-        295379.089495942,
-        704916.796919459
+        76714.71820411226,
+        179319.17881750595
       ],
-      "iso_pop_escalation_pct_med": 18.320374100520066,
-      "base_iso_person_days_500k": 23596015.10851416,
-      "future_iso_person_days_500k_med": 27911728.963191092,
-      "add_iso_person_days_500k_med": 4315713.854676932,
+      "iso_pop_escalation_pct_med": 14.391728395009437,
+      "base_iso_person_days_500k": 2443256.389918492,
+      "future_iso_person_days_500k_med": 2794558.2147736205,
+      "add_iso_person_days_500k_med": 351301.8248551283,
       "add_iso_person_days_500k_gcm_iqr": [
-        2739190.303776391,
-        6200491.096400313
+        146942.51202721475,
+        546465.8044387596
       ],
       "add_iso_person_days_500k_beta_range": [
-        2780228.082704883,
-        6644270.442043584
+        228379.55372414365,
+        533807.6211520312
       ],
-      "iso_pd_escalation_pct_med": 18.29001140586527
+      "iso_pd_escalation_pct_med": 14.3784265255456
     },
     "ssp585_2050": {
       "ssp": "SSP5-8.5",
@@ -115,42 +115,42 @@
       "rf_val_km_base": 55907.72523738126,
       "eq_val_km_fixed": 14839.91467612637,
       "dual_val_km_base": 70747.63991350762,
-      "rf_val_km_future_med": 66355.69940495031,
-      "dual_val_km_future_med": 81195.61408107668,
-      "rf_escalation_pct_med": 18.68788995296715,
-      "dual_escalation_pct_med": 14.767947284661664,
+      "rf_val_km_future_med": 63651.513127202714,
+      "dual_val_km_future_med": 78491.42780332909,
+      "rf_escalation_pct_med": 13.851015860405228,
+      "dual_escalation_pct_med": 10.94564836267135,
       "dual_escalation_pct_gcm_iqr": [
-        9.543481676250694,
-        20.723777732925978
+        4.702829109023106,
+        16.526467066740405
       ],
       "dual_escalation_pct_beta_1p0_to_2p2": [
-        9.554035748318594,
-        22.601469901216962
+        7.1238365776913755,
+        16.609346069727827
       ],
-      "base_iso_pop_500k": 2501342.0532473447,
-      "future_iso_pop_500k_med": 2881115.8960973658,
-      "add_iso_pop_500k_med": 379773.8428500211,
+      "base_iso_pop_500k": 819968.3521577622,
+      "future_iso_pop_500k_med": 919086.1795405676,
+      "add_iso_pop_500k_med": 99117.82738280541,
       "add_iso_pop_500k_gcm_iqr": [
-        244139.17195012886,
-        541601.1272251508
+        41748.25146970118,
+        153868.07682184328
       ],
       "add_iso_pop_500k_beta_range": [
-        246122.03308734205,
-        579699.233716195
+        64680.34345239343,
+        149809.527767129
       ],
-      "iso_pop_escalation_pct_med": 15.18280326183231,
-      "base_iso_person_days_500k": 23596015.10851416,
-      "future_iso_person_days_500k_med": 27171647.47275114,
-      "add_iso_person_days_500k_med": 3575632.3642369807,
+      "iso_pop_escalation_pct_med": 12.08800646049021,
+      "base_iso_person_days_500k": 2443256.389918492,
+      "future_iso_person_days_500k_med": 2738327.6547223763,
+      "add_iso_person_days_500k_med": 295071.2648038841,
       "add_iso_person_days_500k_gcm_iqr": [
-        2281570.7174527682,
-        5105151.447044428
+        123569.37395225093,
+        458476.28302492807
       ],
       "add_iso_person_days_500k_beta_range": [
-        2316202.5551491827,
-        5461703.8798776865
+        192554.72852779087,
+        445968.85654722387
       ],
-      "iso_pd_escalation_pct_med": 15.153543290226084
+      "iso_pd_escalation_pct_med": 12.076966871811917
     },
     "ssp585_2080": {
       "ssp": "SSP5-8.5",
@@ -160,42 +160,42 @@
       "rf_val_km_base": 55907.72523738126,
       "eq_val_km_fixed": 14839.91467612637,
       "dual_val_km_base": 70747.63991350762,
-      "rf_val_km_future_med": 82290.6584357091,
-      "dual_val_km_future_med": 97130.57311183546,
-      "rf_escalation_pct_med": 47.19013890532534,
-      "dual_escalation_pct_med": 37.291608922336124,
+      "rf_val_km_future_med": 73830.05304791158,
+      "dual_val_km_future_med": 88669.96772403795,
+      "rf_escalation_pct_med": 32.05697912843541,
+      "dual_escalation_pct_med": 25.332757152664367,
       "dual_escalation_pct_gcm_iqr": [
-        23.236125047318335,
-        54.58822596835824
+        10.758240407053426,
+        38.709109431421915
       ],
       "dual_escalation_pct_beta_1p0_to_2p2": [
-        23.186062575948956,
-        60.464716701233066
+        16.02863229980558,
+        40.04471652332983
       ],
-      "base_iso_pop_500k": 2501342.0532473447,
-      "future_iso_pop_500k_med": 3453146.422726623,
-      "add_iso_pop_500k_med": 951804.3694792781,
+      "base_iso_pop_500k": 819968.3521577622,
+      "future_iso_pop_500k_med": 1046625.9586363432,
+      "add_iso_pop_500k_med": 226657.6064785811,
       "add_iso_pop_500k_gcm_iqr": [
-        590661.8264465104,
-        1415256.9317462142
+        94794.26257566537,
+        354136.2299180903
       ],
       "add_iso_pop_500k_beta_range": [
-        594577.0317506101,
-        1531453.4671096965
+        144365.42233615625,
+        354485.55307006196
       ],
-      "iso_pop_escalation_pct_med": 38.05174779049537,
-      "base_iso_person_days_500k": 23596015.10851416,
-      "future_iso_person_days_500k_med": 32574747.543814387,
-      "add_iso_person_days_500k_med": 8978732.435300227,
+      "iso_pop_escalation_pct_med": 27.642238372020984,
+      "base_iso_person_days_500k": 2443256.389918492,
+      "future_iso_person_days_500k_med": 3117959.50816966,
+      "add_iso_person_days_500k_med": 674703.1182511677,
       "add_iso_person_days_500k_gcm_iqr": [
-        5525971.5175621435,
-        13378966.990008168
+        280535.18935014866,
+        1055130.2554454948
       ],
       "add_iso_person_days_500k_beta_range": [
-        5602160.015306983,
-        14474009.646648787
+        429756.91548599117,
+        1055147.921161572
       ],
-      "iso_pd_escalation_pct_med": 38.05190153510466
+      "iso_pd_escalation_pct_med": 27.614912664719398
     }
   },
   "pyro_and_heat_cascades_global": [
@@ -594,92 +594,92 @@
       "ar6": "EAS",
       "ar6_name": "E.Asia",
       "dual_val_km": 13409.236725182725,
-      "dual_val_km_fut_med": 18723.68594296206,
-      "dual_escalation_pct_med": 39.63274962398664,
+      "dual_val_km_fut_med": 16869.651882215923,
+      "dual_escalation_pct_med": 25.806205289332333,
       "eq_tectonic_share_base_pct": 23.243978464808983,
-      "add_iso_pd_500k_med": 293901.4520504741
+      "add_iso_pd_500k_med": 1072.974191909489
     },
     {
       "ar6": "SAS",
       "ar6_name": "S.Asia",
       "dual_val_km": 11297.49081988242,
-      "dual_val_km_fut_med": 17148.804699233242,
-      "dual_escalation_pct_med": 51.79303946902185,
+      "dual_val_km_fut_med": 16033.54073039247,
+      "dual_escalation_pct_med": 41.92125478141651,
       "eq_tectonic_share_base_pct": 6.388478719288513,
-      "add_iso_pd_500k_med": 1583019.3591544977
+      "add_iso_pd_500k_med": 193311.01846622338
     },
     {
       "ar6": "SEA",
       "ar6_name": "S.E.Asia",
       "dual_val_km": 10152.222566156728,
-      "dual_val_km_fut_med": 14928.628728109474,
-      "dual_escalation_pct_med": 47.04788661623012,
+      "dual_val_km_fut_med": 13190.308316571824,
+      "dual_escalation_pct_med": 29.925326504787286,
       "eq_tectonic_share_base_pct": 2.332269379999112,
-      "add_iso_pd_500k_med": 3063087.3123367787
+      "add_iso_pd_500k_med": 300688.003498382
     },
     {
       "ar6": "MED",
       "ar6_name": "Mediterranean",
       "dual_val_km": 6582.640064952882,
-      "dual_val_km_fut_med": 7792.2654790997085,
-      "dual_escalation_pct_med": 18.37599203679815,
+      "dual_val_km_fut_med": 7171.038712452152,
+      "dual_escalation_pct_med": 8.938642272604367,
       "eq_tectonic_share_base_pct": 38.123293677977934,
-      "add_iso_pd_500k_med": 4768.61131981061
+      "add_iso_pd_500k_med": 300.4827000461726
     },
     {
       "ar6": "TIB",
       "ar6_name": "Tibetan-Plateau",
       "dual_val_km": 4110.9005184278685,
-      "dual_val_km_fut_med": 5774.56149424294,
-      "dual_escalation_pct_med": 40.469502201705076,
+      "dual_val_km_fut_med": 5287.775780970036,
+      "dual_escalation_pct_med": 28.628162060030583,
       "eq_tectonic_share_base_pct": 25.943483391041593,
-      "add_iso_pd_500k_med": 621665.3213966822
+      "add_iso_pd_500k_med": 3800.025504699387
     },
     {
       "ar6": "WCA",
       "ar6_name": "W.C.Asia",
       "dual_val_km": 3590.1829808835196,
-      "dual_val_km_fut_med": 4247.358189845779,
-      "dual_escalation_pct_med": 18.304783139508196,
+      "dual_val_km_fut_med": 4058.9471734448016,
+      "dual_escalation_pct_med": 13.05683289841462,
       "eq_tectonic_share_base_pct": 57.109348466413046,
-      "add_iso_pd_500k_med": 513034.39424777
+      "add_iso_pd_500k_med": 50591.89860556205
     },
     {
       "ar6": "ECA",
       "ar6_name": "E.C.Asia",
       "dual_val_km": 2725.7455817697814,
-      "dual_val_km_fut_med": 3699.8802713866266,
-      "dual_escalation_pct_med": 35.738283724350964,
+      "dual_val_km_fut_med": 3365.2810993157423,
+      "dual_escalation_pct_med": 23.46277370211203,
       "eq_tectonic_share_base_pct": 31.817185194469076,
-      "add_iso_pd_500k_med": 21735.553480681097
-    },
-    {
-      "ar6": "NWS",
-      "ar6_name": "N.W.South-America",
-      "dual_val_km": 2204.0976371913744,
-      "dual_val_km_fut_med": 2917.039854078628,
-      "dual_escalation_pct_med": 32.34621755666587,
-      "eq_tectonic_share_base_pct": 30.122739696835588,
-      "add_iso_pd_500k_med": 271697.9391677402
-    },
-    {
-      "ar6": "WCE",
-      "ar6_name": "West&Central-Europe",
-      "dual_val_km": 2122.0366514091475,
-      "dual_val_km_fut_med": 2915.5914596154225,
-      "dual_escalation_pct_med": 37.395904904814515,
-      "eq_tectonic_share_base_pct": 1.8193900046058469,
-      "add_iso_pd_500k_med": 842.6404250286951
+      "add_iso_pd_500k_med": 1448.9137966422231
     },
     {
       "ar6": "NCA",
       "ar6_name": "N.Central-America",
       "dual_val_km": 2469.6493735022427,
-      "dual_val_km_fut_med": 2914.2779502305402,
-      "dual_escalation_pct_med": 18.003712652446843,
+      "dual_val_km_fut_med": 2715.0675085395314,
+      "dual_escalation_pct_med": 9.937367533645395,
       "eq_tectonic_share_base_pct": 42.997435780710205,
-      "add_iso_pd_500k_med": 17888.50932038184
+      "add_iso_pd_500k_med": 0.0
+    },
+    {
+      "ar6": "NWS",
+      "ar6_name": "N.W.South-America",
+      "dual_val_km": 2204.0976371913744,
+      "dual_val_km_fut_med": 2653.923095589824,
+      "dual_escalation_pct_med": 20.40859945622239,
+      "eq_tectonic_share_base_pct": 30.122739696835588,
+      "add_iso_pd_500k_med": 18140.56498060541
+    },
+    {
+      "ar6": "WCE",
+      "ar6_name": "West&Central-Europe",
+      "dual_val_km": 2122.0366514091475,
+      "dual_val_km_fut_med": 2587.2138851234977,
+      "dual_escalation_pct_med": 21.921262924721272,
+      "eq_tectonic_share_base_pct": 1.8193900046058469,
+      "add_iso_pd_500k_med": 110.15107475480293
     }
   ],
-  "runtime_sec": 12.42
+  "runtime_sec": 2.42
 }

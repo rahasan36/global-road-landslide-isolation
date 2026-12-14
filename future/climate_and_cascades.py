@@ -29,54 +29,20 @@ BETA_CENTRAL = 1.5
 BETA_LOW = 1.0
 BETA_HIGH = 2.2
 
-AR6_RX1DAY_SCALING = {
-    "GIC": (0.070, 0.095, 0.125),
-    "NWN": (0.060, 0.085, 0.110),
-    "NEN": (0.060, 0.085, 0.110),
-    "WNA": (0.045, 0.065, 0.090),
-    "CNA": (0.040, 0.065, 0.090),
-    "ENA": (0.045, 0.070, 0.095),
-    "NCA": (0.020, 0.050, 0.080),
-    "SCA": (0.025, 0.055, 0.085),
-    "CAR": (0.025, 0.055, 0.085),
-    "NWS": (0.050, 0.075, 0.105),
-    "NSA": (0.045, 0.075, 0.105),
-    "NES": (0.020, 0.050, 0.085),
-    "SAM": (0.040, 0.065, 0.095),
-    "SWS": (0.015, 0.040, 0.065),
-    "SES": (0.045, 0.070, 0.095),
-    "SSA": (0.025, 0.050, 0.075),
-    "NEU": (0.050, 0.070, 0.095),
-    "WCE": (0.045, 0.065, 0.085),
-    "EEU": (0.045, 0.070, 0.095),
-    "MED": (0.020, 0.045, 0.070),
-    "SAH": (0.020, 0.065, 0.110),
-    "WAF": (0.040, 0.070, 0.105),
-    "CAF": (0.050, 0.075, 0.105),
-    "NEAF": (0.055, 0.085, 0.120),
-    "SEAF": (0.045, 0.070, 0.100),
-    "WSAF": (0.015, 0.040, 0.070),
-    "ESAF": (0.025, 0.055, 0.085),
-    "MDG": (0.030, 0.060, 0.090),
-    "RAR": (0.065, 0.090, 0.120),
-    "WSB": (0.055, 0.080, 0.105),
-    "ESB": (0.060, 0.085, 0.110),
-    "RFE": (0.060, 0.085, 0.110),
-    "WCA": (0.045, 0.070, 0.095),
-    "ECA": (0.050, 0.075, 0.100),
-    "TIB": (0.065, 0.090, 0.120),
-    "EAS": (0.055, 0.080, 0.105),
-    "ARP": (0.040, 0.080, 0.120),
-    "SAS": (0.060, 0.085, 0.115),
-    "SEA": (0.050, 0.075, 0.105),
-    "NAU": (0.035, 0.065, 0.095),
-    "CAU": (0.025, 0.055, 0.085),
-    "EAU": (0.035, 0.060, 0.090),
-    "SAU": (0.015, 0.045, 0.075),
-    "NZ": (0.045, 0.070, 0.095),
-    "EAN": (0.055, 0.080, 0.105),
-    "WAN": (0.055, 0.080, 0.105),
-}
+RX1DAY_METRIC = "rx1day_pct_per_degC"
+
+
+def load_rx1day_scaling(path: Path) -> dict[str, tuple[float, float, float]]:
+    d = pd.read_csv(path)
+    d = d[d["metric"] == RX1DAY_METRIC]
+    return {
+        str(r.region_code): (float(r.value_low) / 100.0, float(r.value_median) / 100.0, float(r.value_high) / 100.0)
+        for r in d.itertuples(index=False)
+    }
+
+
+def rx1day_ratio(slope: float, gwl_c: float) -> float:
+    return (1.0 + slope * gwl_c) / (1.0 + slope * BASE_GWL_C)
 
 BIT_FLUVIAL = 1 << 0
 BIT_COASTAL = 1 << 1
@@ -264,7 +230,14 @@ def main() -> int:
     ap.add_argument("--results-zip", type=Path, default=REPO / "data" / "raw" / "flood_coexposure" / "grfc_processed_results.zip")
     ap.add_argument("--code-zip", type=Path, default=REPO / "data" / "raw" / "flood_coexposure" / "grfc_code.zip")
     ap.add_argument("--out-dir", type=Path, default=REPO / "data" / "processed" / "_future")
+    ap.add_argument("--rx1day-csv", type=Path, default=REPO / "data" / "ancillary" / "rx1day_scaling_by_ar6_region.csv")
+    ap.add_argument("--parameters", type=Path, default=REPO / "data" / "ancillary" / "isolation_parameters.json")
     args = ap.parse_args()
+    global W_EFF_KM
+    if args.parameters.exists():
+        W_EFF_KM = float(json.loads(args.parameters.read_text())["w_eff_km"])
+    rx1day_scaling = load_rx1day_scaling(args.rx1day_csv)
+    fb_lo, fb_md, fb_hi = (float(np.median([v[i] for v in rx1day_scaling.values()])) for i in range(3))
 
     t0 = time.time()
     args.out_dir.mkdir(parents=True, exist_ok=True)
@@ -299,12 +272,12 @@ def main() -> int:
     ar6_w["w_norm"] = np.where(w_sum > 0, ar6_w["weight"] / w_sum, 0.0)
 
     ar6_mult_rows = []
-    for reg, (s_lo, s_md, s_hi) in AR6_RX1DAY_SCALING.items():
+    for reg, (s_lo, s_md, s_hi) in rx1day_scaling.items():
         for sc_key, sc in SCENARIOS.items():
             dt = sc["dt_c"]
-            p_lo = (1.0 + s_lo) ** dt
-            p_md = (1.0 + s_md) ** dt
-            p_hi = (1.0 + s_hi) ** dt
+            p_lo = rx1day_ratio(s_lo, sc["gwl_c"])
+            p_md = rx1day_ratio(s_md, sc["gwl_c"])
+            p_hi = rx1day_ratio(s_hi, sc["gwl_c"])
             ar6_mult_rows.append(
                 {
                     "ar6": reg,
@@ -346,13 +319,13 @@ def main() -> int:
 
         c_df = cty_ls.merge(cm, on="iso3", how="left")
         dt = sc["dt_c"]
-        fallback_p = (1.0 + 0.07) ** dt
+        fallback_p = rx1day_ratio(fb_md, sc["gwl_c"])
         c_df["rx1day_mult_med"] = c_df["rx1day_mult_med"].fillna(fallback_p)
-        c_df["rx1day_mult_low"] = c_df["rx1day_mult_low"].fillna((1.0 + 0.045) ** dt)
-        c_df["rx1day_mult_high"] = c_df["rx1day_mult_high"].fillna((1.0 + 0.095) ** dt)
+        c_df["rx1day_mult_low"] = c_df["rx1day_mult_low"].fillna(rx1day_ratio(fb_lo, sc["gwl_c"]))
+        c_df["rx1day_mult_high"] = c_df["rx1day_mult_high"].fillna(rx1day_ratio(fb_hi, sc["gwl_c"]))
         c_df["rf_mult_med_b15"] = c_df["rf_mult_med_b15"].fillna(fallback_p ** BETA_CENTRAL)
-        c_df["rf_mult_low_b15"] = c_df["rf_mult_low_b15"].fillna(((1.0 + 0.045) ** dt) ** BETA_CENTRAL)
-        c_df["rf_mult_high_b15"] = c_df["rf_mult_high_b15"].fillna(((1.0 + 0.095) ** dt) ** BETA_CENTRAL)
+        c_df["rf_mult_low_b15"] = c_df["rf_mult_low_b15"].fillna(rx1day_ratio(fb_lo, sc["gwl_c"]) ** BETA_CENTRAL)
+        c_df["rf_mult_high_b15"] = c_df["rf_mult_high_b15"].fillna(rx1day_ratio(fb_hi, sc["gwl_c"]) ** BETA_CENTRAL)
         c_df["rf_mult_med_b10"] = c_df["rf_mult_med_b10"].fillna(fallback_p ** BETA_LOW)
         c_df["rf_mult_med_b22"] = c_df["rf_mult_med_b22"].fillna(fallback_p ** BETA_HIGH)
 

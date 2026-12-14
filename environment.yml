@@ -16,3 +16,9 @@ dependencies:
   - esda
   - openpyxl>=3.1
   - pyyaml>=6.0
+  - rasterio>=1.4
+  - python-duckdb>=1.1
+  - python-igraph>=0.11
+  - pyshp>=2.3
+  - pyogrio>=0.10
+  - affine>=2.4

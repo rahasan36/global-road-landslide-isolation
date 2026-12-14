@@ -1,0 +1,17 @@
+{
+  "w_eff_km": 0.070,
+  "w_eff_km_low": 0.030,
+  "w_eff_km_high": 0.220,
+  "cluster_multiplier_10yr": 3.0,
+  "cluster_multiplier_50yr": 5.0,
+  "clearance_days": {
+    "High income": 1.0,
+    "Upper middle income": 3.0,
+    "Lower middle income": 3.0,
+    "Low income": 3.0
+  },
+  "clearance_days_default": 3.0,
+  "clearance_low_multiplier": 0.5,
+  "clearance_high_multiplier": 2.3333333333,
+  "evidence_table": "data/ancillary/parameter_evidence.csv"
+}

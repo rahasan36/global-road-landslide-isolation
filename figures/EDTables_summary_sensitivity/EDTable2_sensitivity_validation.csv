@@ -1,0 +1,12 @@
+Variation or test,Quantity,Result
+"Unit construction cost: uniform, graded by income, doubled spread",Expected annual damage,"USD 2.16, 2.14 and 2.33 billion"
+Rainfall frequency layer: mean and median,Expected annual damage,"USD 2.62 and 1.76 billion, with 2.58 and 2.14 million km at nonzero frequency"
+"Corridor width: 30, 70 and 220 m","Isolated residents per year, five road classes","0.34, 0.82 and 2.01 million"
+"Clearance time: 0.5, 1 and 2.3 times the central values","Isolated person-days per year, five road classes","1.22, 2.44 and 5.70 million"
+"Road classes counted: strategic, five classes, plus local roads, plus service roads and tracks",Isolated residents per year,"5.78, 0.82, 0.41 and 0.38 million"
+Earlier assumed constants on strategic roads alone,Isolated residents and person-days per year,4.01 and 42.68 million
+"Mapped length scaled to the GRIP4 inventory, 184 countries",Change in exposure and in isolated person-days,24.4% and 83.9% higher
+Each continent held out in turn,Rank correlation for damage burden and for isolation,0.831 and 0.560
+"Landslides on roads dated 2019 or later: Italy, Alaska, Nepal",Probability that an event segment outranks a random network kilometer,"0.713 (0.701 to 0.725), 0.719 (0.692 to 0.746) and 0.609 (0.588 to 0.631)"
+Draws of treatment effectiveness at USD 1.0 billion,Isolation removed,95.0% (91.8 to 96.8%)
+"Rainfall elasticity of 1.0, 1.5 and 2.2, SSP5-8.5 by 2080",Change in combined landslide rate,"16.0%, 25.3% and 40.0%"

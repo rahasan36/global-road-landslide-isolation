@@ -247,7 +247,11 @@ def main() -> int:
     ap.add_argument("--topo-dir", type=Path, default=REPO / "data" / "processed" / "_topology")
     ap.add_argument("--results-zip", type=Path, default=REPO / "data" / "raw" / "flood_coexposure" / "grfc_processed_results.zip")
     ap.add_argument("--out-dir", type=Path, default=REPO / "data" / "processed" / "_topology")
+    ap.add_argument("--parameters", type=Path, default=REPO / "data" / "ancillary" / "isolation_parameters.json")
     args = ap.parse_args()
+    global W_EFF_KM
+    if args.parameters.exists():
+        W_EFF_KM = float(json.loads(args.parameters.read_text())["w_eff_km"])
 
     t0 = time.time()
     args.out_dir.mkdir(parents=True, exist_ok=True)

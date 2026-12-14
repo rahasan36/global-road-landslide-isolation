@@ -44,7 +44,7 @@ def build_source_data_workbook():
     readme = [
         ("Project", "Landslide isolation concentrates on single-access mountain roads"),
         ("Author", "Rakibul Ahasan"),
-        ("Structure", "One sheet per figure (Fig1-Fig4, EDFig1-EDFig8) plus Contents and Inputs sheets"),
+        ("Structure", "One sheet per figure input table (Fig1-Fig4, EDFig1-EDFig8) plus Contents and Inputs sheets"),
         ("Source data policy", "Derived summary values only. No hazard raster or road geometry is included"),
     ]
     for k, v in readme:
@@ -56,12 +56,8 @@ def build_source_data_workbook():
 
     ce = pd.read_csv(DATA_FIG / "_exposure" / "country_exposure.csv")
     cd = pd.read_csv(DATA_FIG / "_damage" / "country_damage.csv")
-    ct = pd.read_csv(DATA_FIG / "_topology" / "country_topology_isolation.csv")
-    bot = pd.read_csv(DATA_FIG / "_topology" / "global_bottleneck_links_top250.csv")
-    ad_c = pd.read_csv(DATA_FIG / "_topology" / "adaptation_frontier_curve.csv")
-    ad_cty = pd.read_csv(DATA_FIG / "_topology" / "adaptation_by_country.csv")
-    fut_c = pd.read_csv(DATA_FIG / "_future" / "future_country_scenarios.csv")
-    fut_a = pd.read_csv(DATA_FIG / "_future" / "future_ar6_scenarios.csv")
+    topo, fut, ada = DATA_FIG / "_topology_all_centers", DATA_FIG / "_future_all_centers", DATA_FIG / "_adaptation_all_centers"
+    links = pd.read_csv(topo / "isolation_links.csv")
     tiles = pd.read_csv(DATA_FIG / "_exposure" / "tile_landslide.csv")
     curves = pd.read_csv(DATA_FIG / "_damage" / "nirandjan_landslide_curves.csv")
     reg = pd.read_csv(DATA_FIG / "_damage" / "burden_regression.csv")
@@ -70,17 +66,24 @@ def build_source_data_workbook():
     cv = pd.read_csv(DATA_FIG / "_validation" / "spatial_block_cv.csv")
 
     add_sheet("Fig1", "Source data for Figure 1 (n = 214 countries)", cd[["iso3", "income_group", "network_km", "rf_mean_val_km", "eq_val_km", "combined_val_km", "trigger_regime", "ead_med_flat", "ead_p05_shared_flat", "ead_p95_shared_flat"]])
-    add_sheet("Fig2", "Source data for Figure 2 (n = 156 routed countries)", ct[["iso3", "income_group", "network_km", "bridge_len_share", "bridge_hazard_ratio", "exp_iso_pop_500k_dual", "exp_iso_person_days_500k_dual"]])
-    add_sheet("Fig3", "Source data for Figure 3 (SSP5-8.5 2080 AR6 regions & countries)", fut_a[fut_a["scenario"] == "ssp585_2080"][["ar6", "ar6_name", "dual_val_km", "dual_val_km_fut_med", "dual_escalation_pct_med", "eq_tectonic_share_base_pct", "add_iso_pd_500k_med"]])
-    add_sheet("Fig4", "Source data for Figure 4 (Global Stabilize-vs-Bypass frontier)", ad_c)
+    add_sheet("Fig2_links", "Source data for Figure 2 (isolating links under four road sets)", links)
+    add_sheet("Fig2_countries", "Source data for Figure 2 (isolation by country under four road sets)", pd.read_csv(topo / "isolation_by_country.csv"))
+    add_sheet("Fig2_road_sets", "Source data for Figure 2 (totals by road set)", pd.read_csv(topo / "isolation_scenarios.csv"))
+    add_sheet("Fig3_countries", "Source data for Figure 3 (rate change by country, SSP5-8.5 by 2080)", pd.read_csv(fut / "country_rate_change_ssp585_2080.csv"))
+    add_sheet("Fig3_scenarios", "Source data for Figure 3 (added isolation by scenario)", pd.read_csv(fut / "added_isolation_by_scenario.csv"))
+    add_sheet("Fig3_regions", "Source data for Figure 3 (AR6 regions, SSP5-8.5 by 2080)", pd.read_csv(fut / "region_rate_change_ssp585_2080.csv"))
+    add_sheet("Fig3_overlap", "Source data for Figure 3 (hazard overlap ratios)", pd.read_csv(fut / "hazard_overlap_ratio.csv"))
+    add_sheet("Fig4_budget", "Source data for Figure 4 (isolation removed against budget)", pd.read_csv(ada / "isolation_removed_by_budget.csv"))
+    add_sheet("Fig4_countries", "Source data for Figure 4 (treatment by country)", pd.read_csv(ada / "treatment_by_country.csv"))
     add_sheet("EDFig1", "Source data for Extended Data Fig. 1 (n = 246 tiles)", tiles[["tile_id", "lon", "lat", "network_km", "rf_mean_val_km", "eq_val_km", "combined_val_km", "dominant_trigger"]])
     add_sheet("EDFig2", "Source data for Extended Data Fig. 2 (34 Nirandjan curves)", curves)
     add_sheet("EDFig3", "Source data for Extended Data Fig. 3 (HC3 OLS regressions)", reg)
     add_sheet("EDFig4", "Source data for Extended Data Fig. 4 (LISA clusters, n = 214)", lisa)
-    add_sheet("EDFig5", "Source data for Extended Data Fig. 5 (Cluster scaling & detours)", ct[["iso3", "income_group", "bridge_hazard_ratio", "exp_iso_pop_500k_dual", "exp_iso_pop_500k_10yr", "exp_iso_pop_500k_50yr", "median_detour_affected_top10pct", "p90_detour_affected_top10pct"]])
+    add_sheet("EDFig5_clusters", "Source data for Extended Data Fig. 5 (isolation under event clusters by income group)", pd.read_csv(topo / "cluster_isolation_by_income.csv"))
+    add_sheet("EDFig5_countries", "Source data for Extended Data Fig. 5 (hazard ratio and detours on strategic roads)", pd.read_csv(topo / "strategic_hazard_ratio_and_detours.csv"))
     add_sheet("EDFig6", "Source data for Extended Data Fig. 6 (Pyro-geomorphic cascades, material)", casc[casc["level"] == "material"])
     add_sheet("EDFig7", "Source data for Extended Data Fig. 7 (Spatial block CV)", cv)
-    add_sheet("EDFig8", "Source data for Extended Data Fig. 8 (Top 250 bottlenecks)", bot)
+    add_sheet("EDFig8", "Source data for Extended Data Fig. 8 (isolating links, five road classes)", links[links["scenario"] == "five_classes"])
 
     WB_OUT.parent.mkdir(parents=True, exist_ok=True)
     wb.save(WB_OUT)

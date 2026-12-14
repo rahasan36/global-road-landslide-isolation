@@ -1,15 +1,15 @@
 item,content,script,inputs
 Figure 1,Landslide exposure and direct damage on the road network,figures/Fig1_dual_trigger_damage/make_fig1_dual_trigger_damage.py,_exposure/country_exposure.csv; _exposure/class_exposure.csv; _damage/global_mc_shared.npy; _damage/global_mc_indep.npy; results.json
-Figure 2,Single-access links and urban isolation,figures/Fig2_topological_isolation/make_fig2_topological_isolation.py,_topology/country_topology_isolation.csv; _topology/global_bottleneck_links_top250.csv; _damage/country_damage.csv; results.json
-Figure 3,Projected change in landslide rate and overlap with other hazards,figures/Fig3_future_cascades/make_fig3_future_cascades.py,_future/future_country_scenarios.csv; _future/future_ar6_scenarios.csv; results.json
-Figure 4,Isolation removed by stabilization and bypass investment,figures/Fig4_adaptation_frontier/make_fig4_adaptation_frontier.py,_topology/adaptation_frontier_curve.csv; _topology/adaptation_by_country.csv; results.json
+Figure 2,Road links that isolate urban centers,figures/Fig2_isolation_links/make_fig2_isolation_links.py,_topology_all_centers/isolation_links.csv; _topology_all_centers/isolation_by_country.csv; data/interim/corridor_insets_five_class (not included)
+Figure 3,Projected change in landslide rate and overlap with other hazards,figures/Fig3_climate_landslide_rate/make_fig3_climate_landslide_rate.py,_future_all_centers/country_rate_change_ssp585_2080.csv; _future_all_centers/added_isolation_by_scenario.csv; _future_all_centers/region_rate_change_ssp585_2080.csv; _future_all_centers/hazard_overlap_ratio.csv
+Figure 4,Isolation removed by bypass and stabilization of isolating links,figures/Fig4_link_treatment/make_fig4_link_treatment.py,_adaptation_all_centers/isolation_removed_by_budget.csv; _adaptation_all_centers/treatment_by_country.csv
 Extended Data Fig. 1,Landslide rates by tile and latitude,figures/EDFig1_tile_geography/make_edfig1_tile_geography.py,_exposure/tile_landslide.csv
 Extended Data Fig. 2,Road vulnerability curves and parameter sensitivity,figures/EDFig2_vulnerability_sensitivity/make_edfig2_vulnerability_sensitivity.py,_damage/nirandjan_landslide_curves.csv; results.json
 Extended Data Fig. 3,Exposure and damage burden by income group,figures/EDFig3_burden_equity/make_edfig3_burden_equity.py,_damage/country_damage.csv; _damage/income_tests.csv; _damage/burden_regression.csv
 Extended Data Fig. 4,Spatial clusters of landslide intensity and damage burden,figures/EDFig4_spatial_clustering/make_edfig4_spatial_clustering.py,_damage/lisa_countries.csv; results.json
-Extended Data Fig. 5,"Clustered failures, hazard ratio and detours",figures/EDFig5_extreme_clusters_detours/make_edfig5_extreme_clusters_detours.py,_topology/country_topology_isolation.csv; _validation/flood_detour_ref.csv; results.json
+Extended Data Fig. 5,"Clustered failures, hazard ratio and detours",figures/EDFig5_clusters_hazard_ratio_detours/make_edfig5_clusters_hazard_ratio_detours.py,_topology_all_centers/cluster_isolation_by_income.csv; _topology_all_centers/strategic_hazard_ratio_and_detours.csv
 Extended Data Fig. 6,Road at landslide and wildfire hazard together,figures/EDFig6_pyro_geomorphic_corridors/make_edfig6_pyro_geomorphic_corridors.py,_future/cascades_pyro_cryo.csv
 Extended Data Fig. 7,"Hazard layer agreement, network completeness and held-out validation",figures/EDFig7_validation_completeness/make_edfig7_validation_completeness.py,_validation/model_cross_checks.csv; _validation/spatial_block_cv.csv; results.json
-Extended Data Fig. 8,Single-access links that isolate the most people,figures/EDFig8_bottleneck_profiles/make_edfig8_bottleneck_profiles.py,_topology/global_bottleneck_links_top250.csv
-Extended Data Table 1,Global summary statistics,figures/EDTable1_global_summary/make_edtable1_global_summary.py,supplementary_tables/Table_S1_global_summary.csv
-Extended Data Table 2,Sensitivity and validation,figures/EDTable2_robustness/make_edtable2_robustness.py,results.json
+Extended Data Fig. 8,Links that isolate the most people,figures/EDFig8_isolating_links/make_edfig8_isolating_links.py,_topology_all_centers/isolation_links.csv
+Extended Data Table 1,Global summary statistics,figures/EDTables_summary_sensitivity/make_extended_data_tables.py,headline_values.csv; results.json
+Extended Data Table 2,Sensitivity and validation,figures/EDTables_summary_sensitivity/make_extended_data_tables.py,headline_values.csv; results.json

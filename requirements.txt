@@ -11,3 +11,9 @@ libpysal
 esda
 openpyxl
 pyyaml
+rasterio
+duckdb
+python-igraph
+pyshp
+pyogrio
+affine

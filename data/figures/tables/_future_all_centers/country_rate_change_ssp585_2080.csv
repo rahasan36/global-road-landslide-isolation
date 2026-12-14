@@ -1,0 +1,215 @@
+iso3,income_group,rate_change_pct,minimal_baseline
+ABW,High income,0.0,True
+AFG,Low income,20.23958258793931,False
+AGO,Lower middle income,30.39633498313292,True
+AIA,High income,33.525213796878504,True
+ALB,Upper middle income,25.44989604524479,False
+ALD,Unclassified,44.10279336828337,True
+AND,High income,26.690460354413243,True
+ARE,High income,27.26280910587756,False
+ARG,Upper middle income,36.950131242875045,True
+ARM,Upper middle income,31.48505677065866,False
+ATG,High income,0.0,True
+AUS,High income,34.04935176408475,False
+AUT,High income,40.36368255376858,False
+AZE,Upper middle income,28.931322963665615,False
+BDI,Low income,43.8223243406715,False
+BEL,High income,40.23394355716873,False
+BEN,Lower middle income,44.09323007121349,True
+BFA,Low income,44.03919473235749,True
+BGD,Lower middle income,55.109338249500766,False
+BGR,High income,24.852652350861906,False
+BHR,High income,0.0,True
+BHS,High income,36.35202619622752,True
+BIH,Upper middle income,26.7852637260128,False
+BLM,High income,33.376528096075795,True
+BLR,Upper middle income,0.0,True
+BLZ,Upper middle income,33.061095946390886,True
+BOL,Lower middle income,37.85620651864925,False
+BRA,Upper middle income,40.02783151361559,False
+BRN,High income,47.68816052785451,True
+BTN,Lower middle income,52.763015599018,False
+BWA,Upper middle income,26.632069680720317,True
+CAF,Low income,47.22863785933716,True
+CAN,High income,50.27466390684919,True
+CHE,High income,40.39140357118819,False
+CHL,High income,10.51883269523592,False
+CHN,Upper middle income,37.488591017615605,False
+CIV,Lower middle income,44.07573826612144,True
+CMR,Lower middle income,47.30406533364737,False
+CNM,Unclassified,23.37654804176958,True
+COD,Low income,45.95129701374703,True
+COG,Lower middle income,47.44414090906827,True
+COL,Upper middle income,44.32674290204289,False
+COM,Lower middle income,33.52521379687849,False
+CRI,High income,10.124305202469117,False
+CUB,Upper middle income,31.08544981925793,False
+CUW,High income,23.780757079657704,True
+CYM,High income,0.0,True
+CYN,Unclassified,25.03372086513514,True
+CYP,High income,23.980923291250424,False
+CZE,High income,40.34136573764797,False
+DEU,High income,40.73352261380925,False
+DJI,Lower middle income,54.2902429407588,True
+DMA,Upper middle income,31.63237125925197,True
+DNK,High income,44.102793368283365,True
+DOM,Upper middle income,27.16001187949968,False
+DZA,Upper middle income,34.9008402977736,False
+ECU,Upper middle income,35.51194970492533,False
+EGY,Lower middle income,37.65184079290633,True
+ERI,Low income,44.01652962444403,True
+ESB,Unclassified,0.0,True
+ESP,High income,26.84986272275989,False
+EST,High income,0.0,True
+ETH,Low income,55.02910247206202,False
+FIN,High income,44.10279336828339,True
+FLK,High income,13.784693183598646,True
+FRA,High income,37.78130791836311,False
+GAB,Upper middle income,47.644619653455024,False
+GBR,High income,43.971128461681495,True
+GEO,Upper middle income,31.08358344410516,False
+GGY,High income,40.50373913210719,True
+GHA,Lower middle income,43.64343548738483,True
+GIB,High income,26.79367532556056,True
+GIN,Lower middle income,44.03010047071309,False
+GMB,Low income,0.0,True
+GNB,Low income,0.0,True
+GNQ,Upper middle income,47.47366027173236,False
+GRC,High income,21.60914675739385,False
+GRD,Upper middle income,27.93364832390842,True
+GRL,High income,62.809719097422175,True
+GTM,Upper middle income,28.362986380672528,False
+GUY,High income,47.7554996577688,True
+HKG,High income,51.52639104919641,False
+HND,Lower middle income,31.94060710555935,False
+HRV,High income,33.34921433618379,False
+HTI,Lower middle income,33.18117656248115,False
+HUN,High income,39.63836556604327,True
+IDN,Upper middle income,46.46744576424532,False
+IMN,High income,44.102793368283386,True
+IND,Lower middle income,52.59796070200113,False
+IRL,High income,44.102793368283386,True
+IRN,Upper middle income,18.966143455591368,False
+IRQ,Upper middle income,24.6984600640517,False
+ISL,High income,26.42340107270162,False
+ISR,High income,25.230173498102893,False
+ITA,High income,29.55217507442245,False
+JAM,Upper middle income,31.73658472820739,False
+JEY,High income,40.50373913210719,True
+JOR,Upper middle income,28.762915331563963,False
+JPN,High income,37.88556577236167,False
+KAB,Unclassified,0.0,True
+KAS,Unclassified,55.89542205694572,True
+KAZ,Upper middle income,10.004281481445734,True
+KEN,Lower middle income,46.73739671858004,False
+KGZ,Lower middle income,6.274617745744586,False
+KHM,Lower middle income,47.776612501171485,False
+KNA,High income,12.53131252619361,True
+KOR,High income,51.51668473606716,False
+KOS,Upper middle income,25.62470748669493,True
+KWT,High income,0.0,True
+LAO,Lower middle income,49.02176987718429,False
+LBN,Lower middle income,23.145761006638928,False
+LBR,Low income,44.10205173670124,False
+LBY,Upper middle income,36.59769186885268,True
+LCA,Upper middle income,31.054991672201368,True
+LIE,High income,40.347048953359135,True
+LKA,Upper middle income,55.35333693956462,True
+LSO,Lower middle income,33.45704848519996,True
+LTU,High income,0.0,True
+LUX,High income,40.49975574604157,True
+LVA,High income,0.0,True
+MAC,High income,51.526391049196405,True
+MAF,High income,33.5252137968785,True
+MAR,Lower middle income,32.475778868042106,True
+MCO,High income,26.787532693688803,True
+MDA,Upper middle income,13.47802346703028,True
+MDG,Low income,36.9782685957695,False
+MDV,Upper middle income,0.0,True
+MEX,Upper middle income,17.623303615219783,False
+MKD,Upper middle income,24.66295658615296,True
+MLI,Low income,41.43834042863741,True
+MLT,High income,26.400733810158552,True
+MMR,Lower middle income,47.80499247009031,False
+MNE,Upper middle income,25.652068052907744,False
+MNG,Upper middle income,24.95381154749828,True
+MOZ,Low income,33.41633904431761,True
+MRT,Lower middle income,40.50373913210719,True
+MSR,High income,28.84752431863849,True
+MUS,Upper middle income,44.10279336828337,True
+MWI,Low income,33.71888804952515,True
+MYS,Upper middle income,47.74587110155906,False
+NAM,Lower middle income,23.593343937685724,True
+NER,Low income,41.25336330462379,True
+NGA,Lower middle income,44.26242751132678,True
+NIC,Lower middle income,29.586667905774327,False
+NLD,High income,38.9673527467087,True
+NOR,High income,44.00727343602378,False
+NPL,Lower middle income,29.19177317424961,False
+NZL,High income,12.07687507501332,False
+OMN,High income,41.80463092730719,False
+PAK,Lower middle income,44.62261463241779,False
+PAN,High income,28.5164855268986,False
+PER,Upper middle income,25.96517036897106,False
+PHL,Upper middle income,46.59852090523182,False
+PNG,Lower middle income,38.493348310265965,False
+POL,High income,40.25798740730888,True
+PRI,High income,31.85624561700299,False
+PRK,Low income,51.49811594765148,False
+PRT,High income,26.54903387555814,False
+PRY,Upper middle income,43.89383093040311,True
+PSX,Lower middle income,24.045126761150765,False
+QAT,High income,46.98725943123925,True
+ROU,High income,32.46082280915323,False
+RUS,High income,38.7518238982635,True
+RWA,Low income,43.929132012299135,False
+SAH,Unclassified,0.0,True
+SAU,High income,50.232216292691824,True
+SDN,Low income,45.29196783149998,True
+SDS,Low income,53.67158803529171,True
+SEN,Lower middle income,42.37285221457688,True
+SGP,High income,47.74910498553352,True
+SLB,Lower middle income,38.237675326883895,True
+SLE,Low income,44.06975897933492,False
+SLV,Upper middle income,27.087318324724347,False
+SMR,High income,25.28620651828768,True
+SOL,Unclassified,54.82084323188999,True
+SOM,Low income,52.695732714051886,True
+SPM,High income,0.0,True
+SRB,Upper middle income,28.61529003709868,False
+STP,Lower middle income,44.10279336828339,True
+SUR,Upper middle income,47.77661250117151,True
+SVK,High income,40.26101724160733,False
+SVN,High income,39.775254779820266,False
+SWE,High income,44.10115936247412,True
+SWZ,Lower middle income,33.27057815637298,True
+SXM,High income,33.5252137968785,True
+SYR,Low income,23.184277985648475,False
+TCA,High income,0.0,True
+TCD,Low income,43.706987257457655,True
+TGO,Lower middle income,43.82200306122087,True
+THA,Upper middle income,47.84317054910685,False
+TJK,Lower middle income,10.109057666000531,False
+TKM,Upper middle income,22.84912455560216,True
+TLS,Lower middle income,47.00933927446437,False
+TTO,High income,37.54899948452596,True
+TUN,Lower middle income,25.53439298811112,True
+TUR,Upper middle income,10.669730974488775,False
+TWN,High income,37.0599100631182,False
+TZA,Lower middle income,41.84737469875396,True
+UGA,Low income,45.73919982487344,True
+UKR,Upper middle income,40.21337269914908,True
+URY,High income,44.10279336828337,True
+USA,High income,25.531562348324574,False
+USG,Unclassified,33.02274125023162,True
+UZB,Lower middle income,7.382775682850009,False
+VCT,Upper middle income,32.91141076759574,True
+VEN,Lower middle income,42.62950976632479,False
+VGB,High income,33.348682994722644,True
+VIR,High income,33.220915739994815,True
+VNM,Upper middle income,49.16273072637588,False
+WSB,Unclassified,19.303824515128863,True
+YEM,Low income,51.35993156401006,False
+ZAF,Upper middle income,28.57471162913501,True
+ZMB,Lower middle income,31.29409769205988,True
+ZWE,Lower middle income,33.29968293015726,True

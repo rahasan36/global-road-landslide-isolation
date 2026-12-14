@@ -1,0 +1,7 @@
+hazard,overlap_ratio
+"Drought, high class",1.2225
+"Drought, material class",1.0733
+"Wildfire, material class",1.0074
+"Extreme heat, material class",0.616
+"River flood, material class",0.3098
+"Coastal flood, material class",0.1194
