@@ -1,0 +1,145 @@
+level,cells,countries,cells_with_isolation,reading,term,estimate,low_95,high_95,p_value
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",log_closures_per_100_km,4.147466137117457,3.911830154391168,4.383102119843745,8.703795155731502e-261
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_closures_per_100_km,0.6798438441272048,0.6299605892135406,0.729727099040869,3.43683647655748e-157
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",no_alternative_share,0.831020955232314,0.6914352750953009,0.9706066353693271,1.8440730001624074e-31
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",no_alternative_share,0.5048476557529271,0.4605264515916916,0.5491688599141626,2.0997631599228765e-110
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",log_km_per_1000_residents,0.29713608045747714,0.038359293101743075,0.5559128678132113,0.024417503757766093
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_km_per_1000_residents,0.0028892134794506583,-0.1059662950458755,0.11174472200477682,0.9585120925782484
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",major_road_share,0.003561329259769724,-0.12394584447150787,0.13106850299104733,0.9563435123545643
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",major_road_share,0.05531516465245955,0.015979697343146457,0.09465063196177265,0.0058480339759472005
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",unpaved_share,-0.168694216550029,-0.31313695582349527,-0.02425147727656274,0.02207727740365195
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",unpaved_share,0.004736650407674313,-0.03396589274229523,0.043439193557643856,0.8104293322208775
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",log_residents,0.1298693617678979,-0.15835211286514264,0.41809083640093847,0.37716183668981484
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_residents,-0.14393095870677733,-0.25309281078244145,-0.034769106631113225,0.009759626547744676
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",log_gdp_per_person,-0.29917842546336565,-0.5293061161218213,-0.06905073480490997,0.010832414158223268
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_gdp_per_person,-0.10927175636097025,-0.24405033392532643,0.025506821203385932,0.11205110084776751
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",government_effectiveness,-0.2186796405532774,-0.4443021482782737,0.006942867171718881,0.05747881987388877
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",government_effectiveness,-0.07536989291155295,-0.18991387380162825,0.03917408797852234,0.19717029456974555
+5000,12077,176,5015,"any isolation in the cell (logit, per standard deviation)",pseudo R squared,0.705436343746705,,,
+5000,12077,176,5015,"log10 person-days per 1,000 residents where isolated (per standard deviation)",R squared,0.6828148838990182,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",hazard alone,0.3498089385744044,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",hazard added to the others,0.3581338151128709,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",network alone,0.3187572919729248,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",network added to the others,0.14304889659934428,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",residents alone,0.062395605203679816,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",residents added to the others,0.00384849340851523,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",country alone,0.01663495562340289,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",country added to the others,0.01394622495440312,,,
+5000,12077,176,5015,"variance of log10 person-days per 1,000 residents where isolated",country of the cell alone,0.23312180165884777,,,
+5000,12077,176,5015,random forest on countries held out,R squared,0.8235532297373053,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when log_closures_per_100_km is shuffled,1.3029701290793188,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when no_alternative_share is shuffled,0.22656076710121753,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when log_km_per_1000_residents is shuffled,0.0017475458198823635,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when major_road_share is shuffled,0.0020270608650649093,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when unpaved_share is shuffled,0.00030000763431399237,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when log_residents is shuffled,0.0005930095601757213,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when log_gdp_per_person is shuffled,0.00983797569264623,,,
+5000,12077,176,5015,random forest on countries held out,loss of R squared when government_effectiveness is shuffled,0.00258961575880535,,,
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",log_closures_per_100_km,4.146957228334458,3.8897269755857224,4.404187481083193,3.969483514827049e-219
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_closures_per_100_km,0.6612283448364195,0.600550580403741,0.7219061092690979,3.253462547763142e-101
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",no_alternative_share,0.8323892206731206,0.6793919637401971,0.9853864776060441,1.5116689238427403e-26
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",no_alternative_share,0.5437991939913815,0.4959454431899817,0.5916529447927814,6.815076720992335e-110
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",log_km_per_1000_residents,0.10625873676318694,-0.14300959981689354,0.3555270733432674,0.40343714581548296
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_km_per_1000_residents,-0.06012254641598301,-0.17818460901745165,0.05793951618548561,0.3182297163103528
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",major_road_share,0.026140210295890195,-0.09547521843339982,0.1477556390251802,0.6735522963354842
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",major_road_share,0.04677734895773613,0.006130608598920381,0.08742408931655188,0.024097032313230047
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",unpaved_share,-0.12347981682134691,-0.2741342428283407,0.02717460918564689,0.10817916610833729
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",unpaved_share,0.008060152827473776,-0.030123501956743945,0.0462438076116915,0.6790740452319555
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",log_residents,0.00688891748786294,-0.27393756388966406,0.28771539886539,0.9616527892729418
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_residents,-0.1953075082420248,-0.31424040421322735,-0.07637461227082226,0.0012882460491530244
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",log_gdp_per_person,-0.28174552850727835,-0.4991411401211314,-0.06434991689342529,0.011081422518470089
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_gdp_per_person,-0.12548955404360987,-0.2655141214500069,0.014535013362787175,0.07900081297469017
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",government_effectiveness,-0.22253651838522298,-0.455180415422049,0.01010737865160305,0.060818596823197416
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",government_effectiveness,-0.059387162848595125,-0.17613875519346953,0.05736442949627927,0.3187837895940807
+25000,11925,176,5000,"any isolation in the cell (logit, per standard deviation)",pseudo R squared,0.7034842506762755,,,
+25000,11925,176,5000,"log10 person-days per 1,000 residents where isolated (per standard deviation)",R squared,0.674659456829464,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",hazard alone,0.3074526327895354,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",hazard added to the others,0.31712124945656384,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",network alone,0.35112828664123996,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",network added to the others,0.16280708394525234,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",residents alone,0.06842245467645902,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",residents added to the others,0.0063224898121944095,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",country alone,0.018722697167849245,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",country added to the others,0.013182048098569488,,,
+25000,11925,176,5000,"variance of log10 person-days per 1,000 residents where isolated",country of the cell alone,0.2375398626409937,,,
+25000,11925,176,5000,random forest on countries held out,R squared,0.8122146551605105,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when log_closures_per_100_km is shuffled,1.2912532946946873,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when no_alternative_share is shuffled,0.25025672940636046,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when log_km_per_1000_residents is shuffled,0.00011170726538165088,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when major_road_share is shuffled,0.001527639875880804,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when unpaved_share is shuffled,6.537952999411176e-05,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when log_residents is shuffled,0.0016486887817723783,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when log_gdp_per_person is shuffled,0.01127205003161736,,,
+25000,11925,176,5000,random forest on countries held out,loss of R squared when government_effectiveness is shuffled,0.002624021214526491,,,
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",log_closures_per_100_km,4.072475138443533,3.838597078521005,4.306353198366061,2.7886736467354503e-255
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_closures_per_100_km,0.6384649649224288,0.5611053046453844,0.7158246251994731,7.450248028071005e-59
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",no_alternative_share,0.8425441061653158,0.689611869877049,0.9954763424535826,3.519375391298228e-27
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",no_alternative_share,0.5415577221372485,0.4993570799449917,0.5837583643295053,1.3412941267882767e-139
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",log_km_per_1000_residents,0.03302948801881791,-0.23641687679251114,0.30247585283014694,0.8101303612942353
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_km_per_1000_residents,-0.12081013018483332,-0.254417880809931,0.012797620440264376,0.07635658401804662
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",major_road_share,0.0620594122917361,-0.035655033012704035,0.15977385759617624,0.21320801741549
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",major_road_share,0.05738898205133912,0.018825190422424427,0.09595277368025382,0.003537168252994569
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",unpaved_share,-0.1328446042040753,-0.2726766185553719,0.006987410147221318,0.06259963370995768
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",unpaved_share,0.011740966397999236,-0.027861552445211643,0.051343485241210116,0.5611926698693541
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",log_residents,-0.0477725371770696,-0.3645327633259465,0.2689876889718073,0.767540083885973
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_residents,-0.2577713946307714,-0.407272845926019,-0.1082699433355239,0.0007264874578740789
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",log_gdp_per_person,-0.2715360303106564,-0.48800030125165017,-0.05507175936966255,0.013947672532968433
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_gdp_per_person,-0.09093150755001228,-0.2612179745617585,0.07935495946173393,0.2952823041593249
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",government_effectiveness,-0.2522435577035574,-0.482350255016911,-0.022136860390203822,0.0316726599763787
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",government_effectiveness,-0.0902356161749409,-0.2325757298330955,0.05210449748321368,0.2140496365323299
+50000,11847,176,4986,"any isolation in the cell (logit, per standard deviation)",pseudo R squared,0.6960574214826587,,,
+50000,11847,176,4986,"log10 person-days per 1,000 residents where isolated (per standard deviation)",R squared,0.6455101826488416,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",hazard alone,0.2621902264697443,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",hazard added to the others,0.2884822157711534,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",network alone,0.3505290856802502,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",network added to the others,0.16746631165027182,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",residents alone,0.0748421592528824,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",residents added to the others,0.01053577226031499,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",country alone,0.019386115306316065,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",country added to the others,0.012471413273320131,,,
+50000,11847,176,4986,"variance of log10 person-days per 1,000 residents where isolated",country of the cell alone,0.239706095358175,,,
+50000,11847,176,4986,random forest on countries held out,R squared,0.7909013002309595,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when log_closures_per_100_km is shuffled,1.2178601763140122,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when no_alternative_share is shuffled,0.27485737006337824,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when log_km_per_1000_residents is shuffled,0.0031934529544391087,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when major_road_share is shuffled,0.004007000598376456,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when unpaved_share is shuffled,-0.0004834504446895949,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when log_residents is shuffled,0.0038689495610993154,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when log_gdp_per_person is shuffled,0.012044287059545328,,,
+50000,11847,176,4986,random forest on countries held out,loss of R squared when government_effectiveness is shuffled,0.003663968509134698,,,
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",log_closures_per_100_km,4.010963398029909,3.7890378741596176,4.2328889219002,7.465945090748474e-275
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_closures_per_100_km,0.6084240497738364,0.5278536294171084,0.6889944701305643,1.4521762277389186e-49
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",no_alternative_share,0.8682864754788814,0.6763666680941561,1.0602062828636065,7.494182048965822e-19
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",no_alternative_share,0.5202317699489362,0.4544052973932271,0.5860582425046452,4.0687629627530747e-54
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",log_km_per_1000_residents,-0.05790024803882741,-0.3403447274426322,0.2245442313649774,0.687841100899198
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_km_per_1000_residents,-0.1359802804876215,-0.2581312240883217,-0.013829336886921353,0.0291197491660282
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",major_road_share,0.13217249828117908,0.00773161778518941,0.2566133787771687,0.03736638803849239
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",major_road_share,0.07379352762844413,0.018729798121909016,0.12885725713497925,0.008623222617141069
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",unpaved_share,-0.027220796776192047,-0.19022378010629093,0.13578218655390684,0.7434367941960349
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",unpaved_share,0.03468758493545007,-0.03351402807913413,0.10288919795003428,0.318839892235005
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",log_residents,-0.04692616990236793,-0.377083669960044,0.28323133015530816,0.7805710532143827
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_residents,-0.2634833373392838,-0.4072626626580655,-0.11970401202050213,0.00032847837468407906
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",log_gdp_per_person,-0.1043134677328143,-0.33060966682006077,0.12198273135443219,0.3662792862782399
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",log_gdp_per_person,-0.05811587836416857,-0.20181990216578144,0.08558814543744431,0.4279897417668329
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",government_effectiveness,-0.3987211755532422,-0.6148971191053935,-0.182545232001091,0.00030033095397383793
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",government_effectiveness,-0.15098342343092036,-0.27378821825240485,-0.028178628609435874,0.015965871398014034
+500000,11473,176,4801,"any isolation in the cell (logit, per standard deviation)",pseudo R squared,0.6866240937136044,,,
+500000,11473,176,4801,"log10 person-days per 1,000 residents where isolated (per standard deviation)",R squared,0.5986311014881147,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",hazard alone,0.20872902569542306,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",hazard added to the others,0.2613474617101177,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",network alone,0.3259089467265911,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",network added to the others,0.1595174946194715,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",residents alone,0.07048379452844078,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",residents added to the others,0.011131131764939184,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",country alone,0.03488566020102479,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",country added to the others,0.01810464283834834,,,
+500000,11473,176,4801,"variance of log10 person-days per 1,000 residents where isolated",country of the cell alone,0.2595124678850901,,,
+500000,11473,176,4801,random forest on countries held out,R squared,0.7568958768190489,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when log_closures_per_100_km is shuffled,1.1973523631261758,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when no_alternative_share is shuffled,0.24965585560987913,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when log_km_per_1000_residents is shuffled,0.0021259312762095164,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when major_road_share is shuffled,0.006091403728202835,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when unpaved_share is shuffled,0.0017401412934358663,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when log_residents is shuffled,0.0077412721406111724,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when log_gdp_per_person is shuffled,0.013885895546507663,,,
+500000,11473,176,4801,random forest on countries held out,loss of R squared when government_effectiveness is shuffled,0.005579151462636468,,,

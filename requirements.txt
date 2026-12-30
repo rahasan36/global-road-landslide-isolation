@@ -17,3 +17,6 @@ python-igraph
 pyshp
 pyogrio
 affine
+numba
+scikit-learn
+osmium

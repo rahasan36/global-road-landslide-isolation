@@ -21,7 +21,6 @@ data/ancillary/tile_extents.geojson
 data/ancillary/U1_urban_centers.csv
 data/ancillary/*.xlsx
 outputs/
-manuscript/
 scratch/
 logs/
 _to_delete/

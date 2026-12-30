@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Code for: Landslide isolation concentrates on single-access mountain roads"
+title: "Code for: Incomplete road maps misdirect adaptation to landslide isolation"
 type: software
 authors:
   - family-names: Ahasan
@@ -12,8 +12,8 @@ license: CC-BY-NC-ND-4.0
 keywords:
   - landslides
   - road networks
-  - network redundancy
-  - urban isolation
+  - network completeness
+  - isolation
+  - rural access
   - infrastructure risk
   - climate adaptation
-  - mountain regions

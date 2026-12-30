@@ -22,3 +22,6 @@ dependencies:
   - pyshp>=2.3
   - pyogrio>=0.10
   - affine>=2.4
+  - numba
+  - scikit-learn
+  - pyosmium

@@ -1,0 +1,4 @@
+iso3,stretches_checked,largest_gap_residents,residents_behind_bridge_search,residents_behind_removal,cells_checked,cells_within_5_km_as_run_pct,cells_within_5_km_of_nearest_node_pct,cells_where_the_two_differ,median_km_to_attachment_point,median_km_to_nearest_node,largest_gap_between_two_runs_person_days
+TJK,399,0.0,8398803.0,8398803.0,2000,95.5,94.85,13,0.45012141554088664,0.5308764274212471,0.0
+NPL,400,0.0,15192678.0,15192678.0,2000,93.05,93.05,2,0.528262423224107,0.5955825336503069,0.0
+MDG,400,0.0,20631161.0,20631161.0,2000,75.25,73.8,33,1.8500942103496092,2.08057191962639,0.0
